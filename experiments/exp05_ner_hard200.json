@@ -137,6 +137,28 @@
       100
     ]
   },
+  "leak_variant": {
+    "base": [
+      145,
+      277
+    ],
+    "other_label": [
+      191,
+      200
+    ],
+    "other_format": [
+      336,
+      462
+    ],
+    "unseen_word": [
+      280,
+      284
+    ],
+    "other_phrase": [
+      91,
+      91
+    ]
+  },
   "det": {
     "birth_date": [
       20,

@@ -49,3 +49,8 @@ def report(r):
     m = r["months"]
     print(f"\nErvaring in maanden: exact juist {m['exact_orig']}/{m['n']} (origineel), "
           f"{m['exact_san']}/{m['n']} (opgeschoond); gem. fout {m['mae_orig']:.1f} / {m['mae_san']:.1f} maanden")
+    if r.get("leak_variant"):
+        lv = r["leak_variant"]
+        dump("RECALL per variant (hoe de waarde afwijkt van de regexlijsten)",
+             [("variant", 0), ("n", 5), ("recall", 9)],
+             [(v, lv[v][1], pct(lv[v][1] - lv[v][0], lv[v][1])) for v in sorted(lv)])

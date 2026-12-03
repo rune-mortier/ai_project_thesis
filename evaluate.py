@@ -1,11 +1,11 @@
-"""
-Evaluatie van een opschoner tegen de ground truth: recall, precision, over-redactie en
-verlies aan bruikbare informatie (maanden ervaring, skills, talen, opleiding, functies).
-De rapportage staat in eval_report.py.
+"""Meet een opschoner tegen de ground truth.
 
-Gebruik:
-  python evaluate.py --data data/synthetic_100 --method regex
-  python evaluate.py --data data/synthetic_100 --method ner --out experiments/exp02_ner_100.json
+Per cv: wat lekt er nog (recall), wat is ten onrechte gewist (precision, over-redactie)
+en wat gaat er verloren aan bruikbare info (skills, talen, opleiding, functies, maanden).
+De tabellen staan in eval_report.py.
+
+Gebruik: python evaluate.py --data data/hard_200 --method regex --out experiments/exp04.json
+         (optioneel: --limit 20, --show-leaks)
 """
 import argparse
 import json
@@ -21,12 +21,22 @@ NOW_IDX = 2026 * 12 + 10  # november 2026 = TODAY in de generator
 JOB_RX = re.compile(r"\((\d{2})/(\d{4}) - (?:(\d{2})/(\d{4})|heden|present)\)")
 
 
+def new():
+    """Teller per sleutel: [treffers, totaal]."""
+    return defaultdict(lambda: [0, 0])
+
+
+def tally(store, key, hit):
+    store[key][1] += 1
+    store[key][0] += bool(hit)
+
+
 def norm(t):
     return re.sub(r"\s+", " ", t).strip().lower()
 
 
 def spans_of(value, text):
-    """Alle posities waar een waarde in de tekst voorkomt (witruimte-onafhankelijk)."""
+    """Alle posities waar een waarde in de tekst staat (witruimte-onafhankelijk)."""
     pat = r"\s+".join(map(re.escape, value.split()))
     return [(m.start(), m.end()) for m in re.finditer(pat, text, flags=re.I)]
 
@@ -36,26 +46,22 @@ def overlap(a, b):
 
 
 def partial_leak(value, text):
-    """Minstens de helft van de tokens van de waarde staat er nog in.
-
-    Zonder deze maatstaf telt een detectie die enkel de gemeente uit een adres haalt als
-    'geen lek', omdat de volledige adresstring dan toch verdwenen is.
-    """
+    """Minstens de helft van de woorden van de waarde staat er nog in."""
     toks = [w for w in re.findall(r"\w+", norm(value)) if len(w) > 1]
     return bool(toks) and sum(w in norm(text) for w in toks) / len(toks) >= 0.5
 
 
-def cleaners(method):
-    """(detect, sanitize) voor de gekozen methode: regex, ner of hybrid."""
-    if method == "regex":
-        from regex_baseline import detect, sanitize
-        return detect, sanitize
-    from ner_baseline import detect, sanitize
-    return partial(detect, method=method), sanitize
+def lang_masked(clean, truth):
+    """Opgeschoonde tekst zonder de taalvermeldingen, zodat de taal 'Nederlands'
+    niet als lek van de nationaliteit 'Nederlands' telt."""
+    t = norm(clean)
+    for x in truth["utility"]["languages"]:
+        t = t.replace(norm(f"{x['lang']} ({x['level']})"), " ")
+    return t
 
 
 def extract_months(text):
-    """Totaal aantal maanden ervaring, uit de periodes tussen haakjes na elke functie."""
+    """Totaal aantal maanden ervaring uit de periodes tussen haakjes na elke functie."""
     total, n = 0, 0
     for m in JOB_RX.finditer(text):
         start = int(m.group(2)) * 12 + int(m.group(1)) - 1
@@ -66,113 +72,111 @@ def extract_months(text):
 
 
 def utility_scores(text, truth):
-    """Per soort (skill, language, education, job) het aandeel feiten dat terug te vinden is."""
-    u, t, found = truth["utility"], norm(text), defaultdict(lambda: [0, 0])
+    """Per soort (skill, language, education, job) hoeveel feiten nog in de tekst staan."""
+    u, t, found = truth["utility"], norm(text), new()
     items = ([("skill", s) for s in u["skills"]]
              + [("language", f"{x['lang']} ({x['level']})") for x in u["languages"]]
              + [("education", e) for e in u["education"]]
              + [("job", f"{j['title']} - {j['company']}") for j in u["jobs"]])
     for kind, val in items:
-        found[kind][1] += 1
-        found[kind][0] += norm(val) in t
+        tally(found, kind, norm(val) in t)
     return found, extract_months(text)
 
 
-def lang_masked(clean, truth):
-    """Genormaliseerde opgeschoonde tekst waarin de taalvermeldingen ('Dutch (native)') zijn
-    weggehaald. Zo telt de taal 'Nederlands' niet als lek van de nationaliteit 'Nederlands'."""
-    t = norm(clean)
-    for x in truth["utility"]["languages"]:
-        t = t.replace(norm(f"{x['lang']} ({x['level']})"), " ")
-    return t
+def get_cleaner(method):
+    """(detect, sanitize) voor regex, ner, hybrid, llm of hybrid_llm."""
+    if method == "regex":
+        from regex_baseline import detect, sanitize
+        return detect, sanitize
+    if method in ("llm", "hybrid_llm"):
+        from llm_baseline import detect
+    else:
+        from ner_baseline import detect
+    from ner_baseline import sanitize
+    return partial(detect, method=method), sanitize
 
 
-def evaluate(data_dir, show_leaks=False, method="regex"):
-    def cnt():
-        return defaultdict(lambda: [0, 0])
+def evaluate(data_dir, method="regex", limit=None, show_leaks=False):
+    detect, sanitize = get_cleaner(method)
+    leak, group, part, indirect, variant, det = (new() for _ in range(6))
+    util = {"orig": new(), "san": new()}
+    months = {"orig": [0, 0], "san": [0, 0]}  # [aantal exact juist, som van de fouten]
+    removed = wrong = n_cv = 0
+    leaks = []
 
-    leak, leak_group, leak_partial, leak_indirect, det = cnt(), cnt(), cnt(), cnt(), cnt()
-    util_orig, util_san = cnt(), cnt()
-    chars_removed = chars_wrong = n_cv = 0
-    months_ok, months_err = {"orig": 0, "san": 0}, {"orig": 0, "san": 0}
-    leaks, detect_fn, sanitize_fn = [], *cleaners(method)
-
-    for jpath in sorted(Path(data_dir).glob("cv_*.json")):
-        dpath = jpath.with_suffix(".docx")
-        if not dpath.exists():
+    for jpath in sorted(Path(data_dir).glob("cv_*.json"))[:limit]:
+        docx = jpath.with_suffix(".docx")
+        if not docx.exists():
             print(f"! geen docx bij {jpath.name}, overgeslagen")
             continue
         truth = json.loads(jpath.read_text(encoding="utf-8"))
-        text = docx_text(dpath)
-        dets = detect_fn(text)
-        clean = sanitize_fn(text, dets)
-        clean_chk = lang_masked(clean, truth)  # lekcontrole zonder de talensectie
-        has_pic = docx_has_picture(dpath)
+        text = docx_text(docx)
+        dets = detect(text)
+        clean = sanitize(text, dets)
+        check = lang_masked(clean, truth)
+        has_pic = docx_has_picture(docx)
         n_cv += 1
-        gt_spans = []  # (start, einde, categorie)
+        gt_spans = []  # (start, einde, categorie) van de echte gevoelige waarden
 
-        # 1. recall / lekmeting, 1b. gedeeltelijk lek en direct vs. indirect
+        # 1. recall: staat de gevoelige waarde nog in de opgeschoonde tekst?
         for item in truth["sensitive"]:
-            cat, val, grp = item["category"], item["value"], item["group"]
-            if cat == "photo":
-                if has_pic is None:
-                    continue  # niet te meten op een tekstexport
-                # een tekstgebaseerde opschoner kan geen foto verwijderen: enkel apart
-                # bijhouden, niet in de groepstotalen (anders verdrinkt 'special' erin)
-                leak[cat][1] += 1; leak[cat][0] += 1
+            cat, val = item["category"], item["value"]
+            if cat == "photo":  # tekstopschoning kan geen foto verwijderen: apart houden
+                if has_pic is not None:
+                    tally(leak, cat, True)
                 continue
-            leaked = norm(val) in clean_chk
-            leak[cat][1] += 1; leak[cat][0] += leaked
-            leak_group[grp][1] += 1; leak_group[grp][0] += leaked
+            leaked = norm(val) in check
+            tally(leak, cat, leaked)
+            tally(group, item["group"], leaked)
+            tally(variant, item.get("variant", "base"), leaked)
+            tally(indirect, "indirect" if item.get("indirect") else "direct", leaked)
+            tally(part, cat, partial_leak(val, check))
             gt_spans += [(*sp, cat) for sp in spans_of(val, text)]
             if leaked:
                 leaks.append((truth["id"], cat, val))
-            leak_partial[cat][1] += 1
-            leak_partial[cat][0] += partial_leak(val, clean_chk)
-            kind = "indirect" if item.get("indirect") else "direct"
-            leak_indirect[kind][1] += 1; leak_indirect[kind][0] += leaked
 
-        # 2. precision
+        # 2. precision en over-redactie: raakt elke detectie een echte gevoelige waarde?
         for s, e, cat, _ in dets:
             if cat == "name":
                 continue  # titel-heuristiek, apart rapporteren is niet zinvol
-            det[cat][1] += 1
-            det[cat][0] += any(overlap((s, e), (a, b)) and c == cat for a, b, c in gt_spans)
-            chars_removed += e - s
+            tally(det, cat, any(overlap((s, e), (a, b)) and c == cat for a, b, c in gt_spans))
+            removed += e - s
             if not any(overlap((s, e), (a, b)) for a, b, _ in gt_spans):
-                chars_wrong += e - s
+                wrong += e - s
 
-        # 3. verlies aan bruikbare informatie
-        for label, txt, store in (("orig", text, util_orig), ("san", clean, util_san)):
-            found, months = utility_scores(txt, truth)
-            for k, (f, t) in found.items():
-                store[k][0] += f; store[k][1] += t
-            gt = truth["utility"]["total_months"]
-            months_ok[label] += months == gt
-            months_err[label] += abs((months or 0) - gt)
+        # 3. bruikbare informatie: voor en na het opschonen
+        gt_months = truth["utility"]["total_months"]
+        for label, txt in (("orig", text), ("san", clean)):
+            found, m = utility_scores(txt, truth)
+            for kind, (f, t) in found.items():
+                util[label][kind][0] += f
+                util[label][kind][1] += t
+            months[label][0] += m == gt_months
+            months[label][1] += abs((m or 0) - gt_months)
 
-    res = {"n_cv": n_cv, "method": method, "leak": leak, "leak_group": leak_group,
-           "leak_partial": leak_partial, "leak_indirect": leak_indirect, "det": det,
-           "over_redaction": chars_wrong / chars_removed if chars_removed else 0.0,
-           "util_orig": util_orig, "util_san": util_san,
-           "months": {"n": n_cv, "exact_orig": months_ok["orig"], "exact_san": months_ok["san"],
-                      "mae_orig": months_err["orig"] / max(n_cv, 1),
-                      "mae_san": months_err["san"] / max(n_cv, 1)}}
     if show_leaks:
         print("\nLekken (cv, categorie, waarde):")
         for row in leaks:
             print("  ", row)
-    return res
+    n = max(n_cv, 1)
+    return {"n_cv": n_cv, "method": method, "leak": leak, "leak_group": group,
+            "leak_partial": part, "leak_indirect": indirect, "leak_variant": variant, "det": det,
+            "over_redaction": wrong / removed if removed else 0.0,
+            "util_orig": util["orig"], "util_san": util["san"],
+            "months": {"n": n_cv, "exact_orig": months["orig"][0], "exact_san": months["san"][0],
+                       "mae_orig": months["orig"][1] / n, "mae_san": months["san"][1] / n}}
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--data", default="data/synthetic")
+    ap.add_argument("--method", default="regex",
+                    choices=("regex", "ner", "hybrid", "llm", "hybrid_llm"))
+    ap.add_argument("--limit", type=int, help="enkel de eerste N cv's")
     ap.add_argument("--show-leaks", action="store_true")
-    ap.add_argument("--method", default="regex", choices=("regex", "ner", "hybrid"))
     ap.add_argument("--out", help="schrijf ruwe resultaten naar JSON")
     a = ap.parse_args()
-    r = evaluate(a.data, a.show_leaks, a.method)
+    r = evaluate(a.data, a.method, a.limit, a.show_leaks)
     report(r)
     if a.out:
         Path(a.out).write_text(json.dumps(r, indent=2, ensure_ascii=False), encoding="utf-8")

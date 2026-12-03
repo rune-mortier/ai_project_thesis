@@ -137,6 +137,28 @@
       100
     ]
   },
+  "leak_variant": {
+    "base": [
+      0,
+      277
+    ],
+    "other_label": [
+      0,
+      200
+    ],
+    "other_format": [
+      285,
+      462
+    ],
+    "unseen_word": [
+      277,
+      284
+    ],
+    "other_phrase": [
+      78,
+      91
+    ]
+  },
   "det": {
     "email": [
       200,
