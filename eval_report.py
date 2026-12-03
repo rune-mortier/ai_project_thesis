@@ -39,7 +39,8 @@ def report(r):
     dump("PRECISION per categorie (detecties die een echte gevoelige waarde raken)",
          [("categorie", 0), ("detecties", 10), ("juist", 7), ("precision", 11)],
          [(c, n, ok, pct(ok, n)) for c, (ok, n) in sorted(r["det"].items())])
-    print(f"\nOver-redactie (weggehaalde tekens die niet gevoelig waren): {100 * r['over_redaction']:.1f}%")
+    print(f"Over-redactie op tekenniveau (ook extra tekst rond een echte waarde): "
+          f"{100 * r.get('over_redaction_chars', 0):.1f}%")
 
     dump("BRUIKBARE INFORMATIE (aandeel feiten dat in de tekst terug te vinden is)",
          [("soort", 0), ("origineel", 11), ("opgeschoond", 13), ("verlies", 9)],

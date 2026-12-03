@@ -101,7 +101,7 @@ def evaluate(data_dir, method="regex", limit=None, show_leaks=False):
     leak, group, part, indirect, variant, det = (new() for _ in range(6))
     util = {"orig": new(), "san": new()}
     months = {"orig": [0, 0], "san": [0, 0]}  # [aantal exact juist, som van de fouten]
-    removed = wrong = n_cv = 0
+    removed = wrong = extra = n_cv = 0
     leaks = []
 
     for jpath in sorted(Path(data_dir).glob("cv_*.json"))[:limit]:
@@ -136,11 +136,13 @@ def evaluate(data_dir, method="regex", limit=None, show_leaks=False):
                 leaks.append((truth["id"], cat, val))
 
         # 2. precision en over-redactie: raakt elke detectie een echte gevoelige waarde?
+        covered = {i for a, b, _ in gt_spans for i in range(a, b)}  # posities van echte waarden
         for s, e, cat, _ in dets:
             if cat == "name":
                 continue  # titel-heuristiek, apart rapporteren is niet zinvol
             tally(det, cat, any(overlap((s, e), (a, b)) and c == cat for a, b, c in gt_spans))
             removed += e - s
+            extra += sum(i not in covered for i in range(s, e))  # gewist maar niet gevoelig
             if not any(overlap((s, e), (a, b)) for a, b, _ in gt_spans):
                 wrong += e - s
 
@@ -161,7 +163,7 @@ def evaluate(data_dir, method="regex", limit=None, show_leaks=False):
     n = max(n_cv, 1)
     return {"n_cv": n_cv, "method": method, "leak": leak, "leak_group": group,
             "leak_partial": part, "leak_indirect": indirect, "leak_variant": variant, "det": det,
-            "over_redaction": wrong / removed if removed else 0.0,
+            "over_redaction_chars": extra / removed if removed else 0.0,
             "util_orig": util["orig"], "util_san": util["san"],
             "months": {"n": n_cv, "exact_orig": months["orig"][0], "exact_san": months["san"][0],
                        "mae_orig": months["orig"][1] / n, "mae_san": months["san"][1] / n}}
