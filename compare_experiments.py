@@ -42,13 +42,14 @@ def row(path, r):
         "over-redactie": f"{100 * r.get('over_redaction_chars', r.get('over_redaction', 0)):.1f}%",
         "maanden juist": f"{months['exact_san']}/{months['n']}",
         "skills verloren": skill_loss,
-        "bestand": path.name,
         "functies verloren": f"{100 * (r['util_orig']['job'][0] - r['util_san']['job'][0]) / r['util_orig']['job'][1]:.1f}pt",
+        "bestand": path.name,
     }
 
 
 COLUMNS = ["methode", "cv's", "recall", "special", "discrim.", "identifier", "direct",
-           "indirect", "precision", "over-redactie", "maanden juist", "skills verloren", "bestand"]
+           "indirect", "precision", "over-redactie", "maanden juist", "skills verloren",
+           "functies verloren", "bestand"]
 
 
 def markdown(rows):
