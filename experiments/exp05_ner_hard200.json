@@ -160,6 +160,10 @@
     ]
   },
   "det": {
+    "name": [
+      130,
+      195
+    ],
     "birth_date": [
       20,
       20
@@ -169,7 +173,7 @@
       208
     ]
   },
-  "over_redaction": 0.265424430641822,
+  "over_redaction_chars": 0.17835935781834175,
   "util_orig": {
     "skill": [
       889,

@@ -58,7 +58,7 @@ def llm_spans(text):
         val, cat = str(it.get("text", "")).strip(), it.get("category")
         if cat in CATS and len(val) > 1:
             pat = r"\s+".join(map(re.escape, val.split()))
-            found = {(m.start(), m.end(), cat) for m in re.finditer(pat, text)}
+            found = {(m.start(), m.end(), cat) for m in re.finditer(pat, text, flags=re.I)}
             if not found:
                 print("! niet in cv:", repr(val))
             spans |= found

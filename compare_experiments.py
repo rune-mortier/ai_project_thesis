@@ -39,10 +39,11 @@ def row(path, r):
         "direct": pct(direct[1] - direct[0], direct[1]),
         "indirect": pct(indir[1] - indir[0], indir[1]),
         "precision": pct(det_ok, det_n),
-        "over-redactie": f"{100 * r['over_redaction']:.1f}%",
+        "over-redactie": f"{100 * r.get('over_redaction_chars', r.get('over_redaction', 0)):.1f}%",
         "maanden juist": f"{months['exact_san']}/{months['n']}",
         "skills verloren": skill_loss,
         "bestand": path.name,
+        "functies verloren": f"{100 * (r['util_orig']['job'][0] - r['util_san']['job'][0]) / r['util_orig']['job'][1]:.1f}pt",
     }
 
 

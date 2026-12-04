@@ -138,8 +138,6 @@ def evaluate(data_dir, method="regex", limit=None, show_leaks=False):
         # 2. precision en over-redactie: raakt elke detectie een echte gevoelige waarde?
         covered = {i for a, b, _ in gt_spans for i in range(a, b)}  # posities van echte waarden
         for s, e, cat, _ in dets:
-            if cat == "name":
-                continue  # titel-heuristiek, apart rapporteren is niet zinvol
             tally(det, cat, any(overlap((s, e), (a, b)) and c == cat for a, b, c in gt_spans))
             removed += e - s
             extra += sum(i not in covered for i in range(s, e))  # gewist maar niet gevoelig
