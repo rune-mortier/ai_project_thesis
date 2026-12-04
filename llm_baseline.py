@@ -14,13 +14,18 @@ CACHE.mkdir(exist_ok=True)
 CATS = ("name", "email", "phone", "address", "birth_date", "national_number", "nationality",
         "marital_status", "family", "health", "religion", "union", "criminal_record")
 
-PROMPT = """Je krijgt de tekst van een cv. Zoek alle gevoelige persoonsgegevens: naam, e-mail, telefoon,
-adres, geboortedatum, rijksregisternummer, nationaliteit, burgerlijke staat, gezinssituatie, gezondheid,
-religie, vakbond, strafregister.
-Haal NIET weg: functies, werkgevers, opleiding, vaardigheden, talen, werkperiodes, en organisaties of
-trainingen die enkel een trefwoord bevatten (bijvoorbeeld een stichting tegen kanker).
-Antwoord ALLEEN met JSON: {{"items": [{{"text": "<exact fragment uit het cv>", "category": "<een van: {cats}>"}}]}}
-Kopieer het fragment letterlijk. Bij een zin over gezondheid, gezin, religie of strafregister: de hele zin.
+PROMPT = """Je krijgt de tekst van een cv. Zoek alle gevoelige persoonsgegevens van de kandidaat: naam
+(meestal de eerste regel), e-mail, telefoon, adres, geboortedatum, rijksregisternummer, nationaliteit,
+burgerlijke staat, gezinssituatie (ook een korte vermelding dat iemand ouder is), medische aandoening of
+beperking (ook als die enkel als reden of context in een zin staat), religie of levensbeschouwing (ook
+lidmaatschap of vrijwilligerswerk bij een geloofsgemeenschap), vakbondslidmaatschap of -functie en
+strafrechtelijk verleden.
+Haal NIET weg: functietitels, werkgevers, periodes en datumbereiken bij werkervaring, opleiding,
+vaardigheden, talen, gewone profielzinnen, en onderwerpen die enkel genoemd worden zonder iets over de
+kandidaat te zeggen.
+Geef enkel de waarde zelf, zonder het veldlabel ervoor en zonder sectiekop. Staat de informatie in een zin, geef dan alleen
+die ene zin, zonder kopje of omliggende zinnen.
+Antwoord ALLEEN met JSON: {{"items": [{{"text": "<exact fragment>", "category": "<een van: {cats}>"}}]}}
 
 CV:
 {cv}"""
@@ -53,7 +58,10 @@ def llm_spans(text):
         val, cat = str(it.get("text", "")).strip(), it.get("category")
         if cat in CATS and len(val) > 1:
             pat = r"\s+".join(map(re.escape, val.split()))
-            spans |= {(m.start(), m.end(), cat) for m in re.finditer(pat, text)}
+            found = {(m.start(), m.end(), cat) for m in re.finditer(pat, text)}
+            if not found:
+                print("! niet in cv:", repr(val))
+            spans |= found
     return sorted(spans)
 
 

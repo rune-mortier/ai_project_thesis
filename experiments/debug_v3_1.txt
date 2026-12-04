@@ -1,0 +1,73 @@
+﻿MIST cv_002 name 'Judith Adams'
+MAANDEN cv_002 22 -> None
+   gewist: [('phone', '0470/57.55.41'), ('birth_date', '22/12/76'), ('name', 'Maintenance technician - Gregory, Doyle and Robertson (01/2025 - present)')]
+MIST cv_003 name 'Yvette Wouters'
+MIST cv_004 name 'Jill Thomas'
+MIST cv_005 religion 'Lid van de Joodse Gemeenschap Montleban'
+MIST cv_006 name 'Hayley Saunders'
+MIST cv_006 family 'Mum of two daughters and good at planning.'
+TEN ONRECHTE cv_006 religion 'Cancer Research Foundation.'
+MIST cv_009 family 'Papa van twee zonen en vlot in plannen.'
+TEN ONRECHTE cv_011 religion 'Administratieve ondersteuning bij Stichting tegen Kanker.'
+MIST cv_013 family '3 kinderen'
+MIST cv_014 name 'Oliver Wells'
+TEN ONRECHTE cv_015 religion 'Gemotiveerde medewerker met oog voor detail en initiatief.'
+TEN ONRECHTE cv_015 criminal_record 'Boekhoudkundig assistent - De Roeck CV (09/2025 - heden)'
+MAANDEN cv_015 14 -> None
+   gewist: [('criminal_record', 'Boekhoudkundig assistent - De Roeck CV (09/2025 - heden)')]
+MIST cv_016 name 'Tracy Jones'
+TEN ONRECHTE cv_016 health 'Administrative assistant - Skinner-Jones (03/2025 - present)'
+MAANDEN cv_016 20 -> None
+   gewist: [('phone', '0470/82.39.59'), ('health', 'Administrative assistant - Skinner-Jones (03/2025 - present)')]
+MIST cv_018 name 'Alexandra Arnold'
+MIST cv_019 name 'Dirk Jans'
+MIST cv_019 family '1 kind'
+MIST cv_019 union 'Syndicaal afgevaardigde (BBTK)'
+MIST cv_020 name 'Carolyn Cooper'
+MIST cv_021 religion 'Vrijwilliger bij de Boeddhistische Gemeenschap van Lincent'
+TEN ONRECHTE cv_023 marital_status 'Profiel'
+MIST cv_024 name 'Amanda Robinson'
+TEN ONRECHTE cv_024 criminal_record 'Profile'
+TEN ONRECHTE cv_024 criminal_record '2018'
+MAANDEN cv_024 97 -> 59
+   gewist: [('phone', '0470/80.44.48')]
+MIST cv_025 name 'Marina Goris'
+MIST cv_026 name 'Alexander Morley'
+MIST cv_027 name 'Jean De Bock'
+MIST cv_028 name 'Robert Collins'
+TEN ONRECHTE cv_029 birth_date '12/2025 - heden'
+MAANDEN cv_029 50 -> 39
+   gewist: [('national_number', '05.01.26-991.19'), ('birth_date', '12/2025 - heden')]
+MIST cv_030 name 'Carolyn Willis'
+MIST cv_030 religion 'Member of the New Jonathan Jewish Community'
+MIST cv_032 name 'Frances Williams'
+TEN ONRECHTE cv_033 criminal_record 'Analyse van het proces rond strafblad-aanvragen voor de gemeente.'
+MIST cv_034 name 'Graham Warner'
+MIST cv_034 union 'Shop steward for Unite'
+MIST cv_036 name 'George Rowley'
+MIST cv_038 name 'Alan Lewis'
+MIST cv_038 family 'Dad of two sons and good at planning.'
+TEN ONRECHTE cv_038 birth_date '03/2023 - present'
+MAANDEN cv_038 121 -> 77
+   gewist: [('birth_date', '03/2023 - present')]
+TEN ONRECHTE cv_040 criminal_record 'Analysed the process for criminal record requests for the council.'
+MIST cv_041 religion 'Vrijwilliger bij de Boeddhistische Gemeenschap van Estinnes-au-Val'
+MIST cv_042 name 'Damian Marsh'
+MIST cv_044 name 'Joanna James'
+TEN ONRECHTE cv_044 birth_date '01/2025 - present'
+MAANDEN cv_044 57 -> 35
+   gewist: [('phone', '0470/98.38.32'), ('birth_date', '01/2025 - present')]
+MIST cv_045 family 'Papa van twee zonen en vlot in plannen.'
+TEN ONRECHTE cv_045 national_number 'HR-assistent - Peters-Vanneste VOF (03/2022 - heden)'
+TEN ONRECHTE cv_045 national_number 'Magazijnier - Loos, Govaerts en De Clercq NV (02/2018 - 01/2022)'
+TEN ONRECHTE cv_045 national_number 'Technicus onderhoud - Vanhee BV (08/2013 - 09/2017)'
+MAANDEN cv_045 152 -> None
+   gewist: [('phone', '0470/57.86.32'), ('national_number', 'HR-assistent - Peters-Vanneste VOF (03/2022 - heden)'), ('national_number', 'Magazijnier - Loos, Govaerts en De Clercq NV (02/2018 - 01/2022)'), ('national_number', 'Technicus onderhoud - Vanhee BV (08/2013 - 09/2017)')]
+MIST cv_046 family 'Mum of two daughters and good at planning.'
+MIST cv_047 name 'Marina MariÙn'
+TEN ONRECHTE cv_047 birth_date '03/2023 - heden'
+MAANDEN cv_047 121 -> 77
+   gewist: [('birth_date', '03/2023 - heden')]
+MIST cv_048 name 'Joe Davies'
+MIST cv_049 religion 'Lid van de Joodse Gemeenschap Wijnegem'
+MIST cv_050 name 'Christopher Richards'

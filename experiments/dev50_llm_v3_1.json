@@ -1,0 +1,256 @@
+{
+  "n_cv": 50,
+  "method": "llm",
+  "leak": {
+    "name": [
+      24,
+      50
+    ],
+    "email": [
+      0,
+      50
+    ],
+    "phone": [
+      0,
+      47
+    ],
+    "address": [
+      0,
+      41
+    ],
+    "birth_date": [
+      2,
+      39
+    ],
+    "health": [
+      0,
+      13
+    ],
+    "photo": [
+      16,
+      16
+    ],
+    "nationality": [
+      4,
+      25
+    ],
+    "union": [
+      2,
+      9
+    ],
+    "family": [
+      7,
+      24
+    ],
+    "marital_status": [
+      3,
+      23
+    ],
+    "religion": [
+      5,
+      13
+    ],
+    "criminal_record": [
+      0,
+      3
+    ],
+    "national_number": [
+      0,
+      6
+    ]
+  },
+  "leak_group": {
+    "identifier": [
+      24,
+      188
+    ],
+    "discriminatory": [
+      16,
+      111
+    ],
+    "special": [
+      7,
+      44
+    ]
+  },
+  "leak_partial": {
+    "name": [
+      24,
+      50
+    ],
+    "email": [
+      12,
+      50
+    ],
+    "phone": [
+      1,
+      47
+    ],
+    "address": [
+      2,
+      41
+    ],
+    "birth_date": [
+      9,
+      39
+    ],
+    "health": [
+      6,
+      13
+    ],
+    "nationality": [
+      4,
+      25
+    ],
+    "union": [
+      2,
+      9
+    ],
+    "family": [
+      8,
+      24
+    ],
+    "marital_status": [
+      3,
+      23
+    ],
+    "religion": [
+      5,
+      13
+    ],
+    "criminal_record": [
+      2,
+      3
+    ],
+    "national_number": [
+      0,
+      6
+    ]
+  },
+  "leak_indirect": {
+    "direct": [
+      35,
+      315
+    ],
+    "indirect": [
+      12,
+      28
+    ]
+  },
+  "leak_variant": {
+    "base": [
+      26,
+      74
+    ],
+    "other_label": [
+      0,
+      50
+    ],
+    "other_format": [
+      0,
+      116
+    ],
+    "unseen_word": [
+      14,
+      83
+    ],
+    "other_phrase": [
+      7,
+      20
+    ]
+  },
+  "det": {
+    "email": [
+      50,
+      50
+    ],
+    "phone": [
+      46,
+      46
+    ],
+    "address": [
+      41,
+      41
+    ],
+    "birth_date": [
+      37,
+      42
+    ],
+    "health": [
+      14,
+      15
+    ],
+    "nationality": [
+      20,
+      20
+    ],
+    "union": [
+      7,
+      7
+    ],
+    "family": [
+      17,
+      17
+    ],
+    "marital_status": [
+      20,
+      21
+    ],
+    "religion": [
+      8,
+      11
+    ],
+    "criminal_record": [
+      3,
+      8
+    ],
+    "national_number": [
+      5,
+      8
+    ]
+  },
+  "over_redaction_chars": 0.14017252002464572,
+  "util_orig": {
+    "skill": [
+      223,
+      223
+    ],
+    "language": [
+      131,
+      131
+    ],
+    "education": [
+      84,
+      84
+    ],
+    "job": [
+      94,
+      94
+    ]
+  },
+  "util_san": {
+    "skill": [
+      223,
+      223
+    ],
+    "language": [
+      131,
+      131
+    ],
+    "education": [
+      84,
+      84
+    ],
+    "job": [
+      88,
+      94
+    ]
+  },
+  "months": {
+    "n": 50,
+    "exact_orig": 50,
+    "exact_san": 41,
+    "mae_orig": 0.0,
+    "mae_san": 7.34
+  }
+}
