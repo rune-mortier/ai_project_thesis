@@ -1,0 +1,30 @@
+{
+  "arm": "spam_enron_veilig",
+  "data": "data/mails_100",
+  "n": 100,
+  "binary": true,
+  "soll_in_spam": 0,
+  "spam_in_spam": 8,
+  "spam_te_controleren": 6,
+  "spam_gemist": 0,
+  "spam_precision": 1.0,
+  "per_klasse": {
+    "sollicitatie": {
+      "niet_spam": 54,
+      "te_controleren": 4
+    },
+    "spam": {
+      "spam": 8,
+      "te_controleren": 6
+    },
+    "overig": {
+      "niet_spam": 13,
+      "te_controleren": 1
+    },
+    "te_controleren": {
+      "niet_spam": 9,
+      "te_controleren": 5
+    }
+  },
+  "fouten": []
+}

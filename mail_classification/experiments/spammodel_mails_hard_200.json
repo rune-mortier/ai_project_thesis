@@ -1,0 +1,328 @@
+{
+  "arm": "spammodel",
+  "data": "data/mails_hard_200",
+  "n": 200,
+  "binary": true,
+  "soll_als_spam": 56,
+  "spam_gemist": 0,
+  "spam_precision": 0.3111111111111111,
+  "spam_recall": 1.0,
+  "per_klasse_als_spam": {
+    "sollicitatie": 56,
+    "spam": 28,
+    "overig": 6,
+    "te_controleren": 0
+  },
+  "fouten": [
+    [
+      "mail_003.json",
+      "sollicitatie",
+      "Evy heeft je bericht beantwoord"
+    ],
+    [
+      "mail_005.json",
+      "sollicitatie",
+      "Profiel beschikbaar"
+    ],
+    [
+      "mail_006.json",
+      "sollicitatie",
+      "Profile proposal: Susan Cartwright"
+    ],
+    [
+      "mail_007.json",
+      "sollicitatie",
+      "Inzending S88186"
+    ],
+    [
+      "mail_011.json",
+      "overig",
+      "Factuur juli"
+    ],
+    [
+      "mail_017.json",
+      "sollicitatie",
+      "Rose heeft je bericht beantwoord"
+    ],
+    [
+      "mail_018.json",
+      "sollicitatie",
+      "Declan Gray applied for HR support internship"
+    ],
+    [
+      "mail_019.json",
+      "sollicitatie",
+      "Opvolging V-2026-01"
+    ],
+    [
+      "mail_020.json",
+      "sollicitatie",
+      "Candidate Administrative assistant - Philip Wallace"
+    ],
+    [
+      "mail_021.json",
+      "sollicitatie",
+      "Inzending S48982"
+    ],
+    [
+      "mail_031.json",
+      "sollicitatie",
+      "Marc Baele heeft gesolliciteerd voor Stage HR-ondersteuning"
+    ],
+    [
+      "mail_033.json",
+      "sollicitatie",
+      "Profiel beschikbaar"
+    ],
+    [
+      "mail_035.json",
+      "sollicitatie",
+      "Inzending S45560"
+    ],
+    [
+      "mail_036.json",
+      "sollicitatie",
+      "Submission S33552"
+    ],
+    [
+      "mail_045.json",
+      "sollicitatie",
+      "FW: Sollicitatie Administratief medewerker - Danny Luyten"
+    ],
+    [
+      "mail_048.json",
+      "sollicitatie",
+      "Follow-up V-2026-04"
+    ],
+    [
+      "mail_049.json",
+      "sollicitatie",
+      "Inzending S33366"
+    ],
+    [
+      "mail_059.json",
+      "sollicitatie",
+      "Laura heeft je bericht beantwoord"
+    ],
+    [
+      "mail_060.json",
+      "sollicitatie",
+      "FW: Hayley Brown"
+    ],
+    [
+      "mail_061.json",
+      "sollicitatie",
+      "Opvolging V-2026-03"
+    ],
+    [
+      "mail_063.json",
+      "sollicitatie",
+      "Nieuwe sollicitatie via de jobsite - V-2026-01"
+    ],
+    [
+      "mail_064.json",
+      "sollicitatie",
+      "Submission S83307"
+    ],
+    [
+      "mail_073.json",
+      "sollicitatie",
+      "Marie-Jeanne heeft je bericht beantwoord"
+    ],
+    [
+      "mail_074.json",
+      "sollicitatie",
+      "Clifford Taylor applied for HR support internship"
+    ],
+    [
+      "mail_075.json",
+      "sollicitatie",
+      "Voorstel profiel: Marc Van Hove"
+    ],
+    [
+      "mail_076.json",
+      "sollicitatie",
+      "Follow-up V-2026-02"
+    ],
+    [
+      "mail_077.json",
+      "sollicitatie",
+      "Nieuwe sollicitatie via de jobsite - V-2026-01"
+    ],
+    [
+      "mail_078.json",
+      "sollicitatie",
+      "Submission S74454"
+    ],
+    [
+      "mail_089.json",
+      "sollicitatie",
+      "Voorstel profiel: Patrick Verboven"
+    ],
+    [
+      "mail_090.json",
+      "sollicitatie",
+      "Candidate Maintenance technician - Melanie Murray"
+    ],
+    [
+      "mail_091.json",
+      "sollicitatie",
+      "Inzending S71064"
+    ],
+    [
+      "mail_103.json",
+      "sollicitatie",
+      "Voorstel profiel: Kathy Vermeersch"
+    ],
+    [
+      "mail_104.json",
+      "sollicitatie",
+      "Candidate Flexi-job warehouse - Jane Walker"
+    ],
+    [
+      "mail_105.json",
+      "sollicitatie",
+      "Inzending S71116"
+    ],
+    [
+      "mail_106.json",
+      "sollicitatie",
+      "Submission S62876"
+    ],
+    [
+      "mail_109.json",
+      "overig",
+      "Factuur juni"
+    ],
+    [
+      "mail_115.json",
+      "sollicitatie",
+      "Yvonne Verboven heeft gesolliciteerd voor Technieker onderho"
+    ],
+    [
+      "mail_117.json",
+      "sollicitatie",
+      "Profiel beschikbaar"
+    ],
+    [
+      "mail_119.json",
+      "sollicitatie",
+      "Inzending S14564"
+    ],
+    [
+      "mail_120.json",
+      "sollicitatie",
+      "Submission S54061"
+    ],
+    [
+      "mail_124.json",
+      "overig",
+      "Invoice April"
+    ],
+    [
+      "mail_129.json",
+      "sollicitatie",
+      "FW: Dany Smet"
+    ],
+    [
+      "mail_131.json",
+      "sollicitatie",
+      "Profiel beschikbaar"
+    ],
+    [
+      "mail_132.json",
+      "sollicitatie",
+      "Follow-up V-2026-02"
+    ],
+    [
+      "mail_133.json",
+      "sollicitatie",
+      "Nieuwe sollicitatie via de jobsite - V-2026-03"
+    ],
+    [
+      "mail_138.json",
+      "overig",
+      "Invoice March"
+    ],
+    [
+      "mail_145.json",
+      "sollicitatie",
+      "Opvolging V-2026-04"
+    ],
+    [
+      "mail_146.json",
+      "sollicitatie",
+      "Follow-up V-2026-02"
+    ],
+    [
+      "mail_147.json",
+      "sollicitatie",
+      "Inzending S94695"
+    ],
+    [
+      "mail_159.json",
+      "sollicitatie",
+      "Opvolging V-2026-03"
+    ],
+    [
+      "mail_161.json",
+      "sollicitatie",
+      "Inzending S39360"
+    ],
+    [
+      "mail_166.json",
+      "overig",
+      "Invoice November"
+    ],
+    [
+      "mail_169.json",
+      "sollicitatie",
+      "Kandidatuur Flexi-job magazijn (V-2026-04)"
+    ],
+    [
+      "mail_171.json",
+      "sollicitatie",
+      "FW: Christa Huybrechts"
+    ],
+    [
+      "mail_173.json",
+      "sollicitatie",
+      "Profiel beschikbaar"
+    ],
+    [
+      "mail_174.json",
+      "sollicitatie",
+      "Follow-up V-2026-01"
+    ],
+    [
+      "mail_175.json",
+      "sollicitatie",
+      "Nieuwe sollicitatie via de jobsite - V-2026-04"
+    ],
+    [
+      "mail_187.json",
+      "sollicitatie",
+      "Voorstel profiel: Christine Vermeulen"
+    ],
+    [
+      "mail_188.json",
+      "sollicitatie",
+      "Follow-up V-2026-02"
+    ],
+    [
+      "mail_189.json",
+      "sollicitatie",
+      "Nieuwe sollicitatie via de jobsite - V-2026-02"
+    ],
+    [
+      "mail_190.json",
+      "sollicitatie",
+      "Submission S60049"
+    ],
+    [
+      "mail_193.json",
+      "overig",
+      "Factuur januari"
+    ]
+  ]
+}

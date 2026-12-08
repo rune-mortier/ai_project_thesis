@@ -15,14 +15,20 @@ from pathlib import Path
 LABELS = ["sollicitatie", "spam", "overig", "te_controleren"]
 
 
-def load_arms():
-    arms = {}
-    try:
-        from mail_regex import classify as regex_classify
-        arms["regex"] = regex_classify
-    except ImportError:
-        pass
-    return arms
+BINARY_ARMS = {"spam_enron", "spam_enron_veilig"}   # armen met uitkomst spam / niet_spam (/ te_controleren)
+
+
+def get_arm(naam):
+    if naam == "regex":
+        from mail_regex import classify
+        return classify
+    if naam == "spam_enron":
+        from mail_spam_model import classify
+        return classify
+    if naam == "spam_enron_veilig":
+        from mail_spam_model import classify_veilig
+        return classify_veilig
+    sys.exit(f"Onbekende arm {naam!r}. Beschikbaar: regex, spam_enron, spam_enron_veilig")
 
 
 def load_set(folder):
@@ -58,6 +64,36 @@ def metrics(rows):
     out["spam_in_inbox_soll"] = cm["spam"]["sollicitatie"]
     out["te_controleren_totaal"] = sum(cm[t]["te_controleren"] for t in LABELS)
     return out
+
+
+def binary_report(items, preds, naam, data):
+    """Uitkomst per mail: spam / te_controleren / niet_spam. Waarheid: label == spam."""
+    uitkomst = lambda p: p if p in ("spam", "te_controleren") else "niet_spam"
+    per_label = {l: Counter() for l in LABELS}
+    for f, mail, truth in items:
+        per_label[truth["label"]][uitkomst(preds[f])] += 1
+    tp = per_label["spam"]["spam"]
+    tc = per_label["spam"]["te_controleren"]
+    fn = per_label["spam"]["niet_spam"]
+    fp = sum(per_label[l]["spam"] for l in LABELS if l != "spam")
+    prec = tp / (tp + fp) if tp + fp else None
+    rec = tp / (tp + tc + fn) if tp + tc + fn else None
+    print(f"\n=== {naam} op {Path(data).name} (n={len(items)}) ===")
+    print(f"Sollicitaties in de spammap: {per_label['sollicitatie']['spam']} van "
+          f"{sum(per_label['sollicitatie'].values())}   (eis: 0)")
+    print(f"Spam in de spammap: {tp}, bij te_controleren (HR ziet het): {tc}, "
+          f"gemist (doorgelaten): {fn}   van {tp + tc + fn}")
+    print(f"Spam-precision in de spammap: {pct(prec)}")
+    print("\nWaar elke uitkomst valt, per echte klasse")
+    print(f"  {'':16}{'spam':>6}{'te_contr.':>11}{'niet_spam':>11}")
+    for l in LABELS:
+        c = per_label[l]
+        print(f"  {l:16}{c['spam']:>6}{c['te_controleren']:>11}{c['niet_spam']:>11}")
+    return {"arm": naam, "data": data, "n": len(items), "binary": True,
+            "soll_in_spam": per_label["sollicitatie"]["spam"],
+            "spam_in_spam": tp, "spam_te_controleren": tc, "spam_gemist": fn,
+            "spam_precision": prec,
+            "per_klasse": {l: dict(per_label[l]) for l in LABELS}}
 
 
 def pct(x):
@@ -96,12 +132,26 @@ def main():
         preds = json.loads(Path(a.pred).read_text(encoding="utf-8"))
         naam = Path(a.pred).stem
     else:
-        arms = load_arms()
-        if a.arm not in arms:
-            sys.exit(f"Onbekende arm {a.arm!r}. Beschikbaar: {list(arms)}")
+        arm = get_arm(a.arm)
         # classifier krijgt ENKEL het mail-deel
-        preds = {f: arms[a.arm](mail) for f, mail, _ in items}
+        preds = {f: arm(mail) for f, mail, _ in items}
         naam = a.arm
+
+    if a.arm in BINARY_ARMS:
+        res = binary_report(items, preds, naam, a.data)
+        wrong = [(f, t["label"], str(m.get("subject", ""))[:60]) for f, m, t in items
+                 if (preds[f] == "spam" and t["label"] != "spam")
+                 or (preds[f] not in ("spam", "te_controleren") and t["label"] == "spam")]
+        if wrong and a.fouten:
+            print(f"\nEerste {min(a.fouten, len(wrong))} fouten (bestand, echte klasse, onderwerp)")
+            for f, l, subj in wrong[:a.fouten]:
+                print(f"  {f}: {l} [{preds[f]}] {subj}")
+        Path(a.out).mkdir(exist_ok=True)
+        pad = Path(a.out) / f"{naam}_{Path(a.data).name}{('_' + a.tag) if a.tag else ''}.json"
+        res["fouten"] = [list(x) for x in wrong]
+        pad.write_text(json.dumps(res, indent=2, ensure_ascii=False), encoding="utf-8")
+        print(f"\nResultaat opgeslagen in {pad}")
+        return
 
     rows, fouten = [], []
     for f, mail, truth in items:

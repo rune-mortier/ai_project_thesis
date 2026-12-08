@@ -6,7 +6,16 @@ Zet nooit echte headers in de repo; de test onderaan gebruikt enkel fictieve waa
 """
 import re
 
-BEKENDE_DOMEINEN = {"linkedin.com", "jobsbycrops.be", "synergie.be"}  # aanvullen met lijst van Crops
+# Vooraf bepaalde lijst van bekende afzenders; vervangen door de lijst van Crops zodra die er is.
+# Interimkantoren = die van de generator (OFFICES), crops.be = interne collega's.
+BEKENDE_DOMEINEN = {"linkedin.com", "jobsbycrops.be", "crops.be",
+                    "synergie.be", "talentbruginterim.be", "werkpuntselectie.be", "flexpartners.be"}
+
+
+def sender_domain(from_field):
+    """'Naam <a@b.be>' of 'a@b.be' -> 'b.be' (kleine letters, leeg bij niets)."""
+    m = re.search(r"@([\w.-]+)", str(from_field or ""))
+    return m.group(1).lower() if m else ""
 
 
 def _get(h, name):

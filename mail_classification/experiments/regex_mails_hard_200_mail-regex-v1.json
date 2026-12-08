@@ -1,0 +1,1037 @@
+{
+  "arm": "regex",
+  "data": "data/mails_hard_200",
+  "tag": "mail-regex-v1",
+  "n": 200,
+  "per_klasse": {
+    "sollicitatie": {
+      "support": 116,
+      "precision": 0.6851851851851852,
+      "recall": 0.31896551724137934
+    },
+    "spam": {
+      "support": 28,
+      "precision": 0.24,
+      "recall": 0.21428571428571427
+    },
+    "overig": {
+      "support": 28,
+      "precision": 0.13636363636363635,
+      "recall": 0.21428571428571427
+    },
+    "te_controleren": {
+      "support": 28,
+      "precision": 0.16883116883116883,
+      "recall": 0.4642857142857143
+    }
+  },
+  "accuracy": 0.31,
+  "confusion": {
+    "sollicitatie": {
+      "sollicitatie": 37,
+      "spam": 19,
+      "overig": 21,
+      "te_controleren": 39
+    },
+    "spam": {
+      "sollicitatie": 1,
+      "spam": 6,
+      "overig": 2,
+      "te_controleren": 19
+    },
+    "overig": {
+      "sollicitatie": 16,
+      "spam": 0,
+      "overig": 6,
+      "te_controleren": 6
+    },
+    "te_controleren": {
+      "sollicitatie": 0,
+      "spam": 0,
+      "overig": 15,
+      "te_controleren": 13
+    }
+  },
+  "soll_in_spam": 19,
+  "soll_gemist": 79,
+  "soll_te_controleren": 39,
+  "spam_in_inbox_soll": 1,
+  "te_controleren_totaal": 77,
+  "per_structuur": {
+    "direct": 0.4,
+    "forwarded": 0.26666666666666666,
+    "office": 0.2857142857142857,
+    "chatbot": 0.32142857142857145,
+    "spam": 0.21428571428571427,
+    "overig": 0.21428571428571427,
+    "ambigu": 0.4642857142857143
+  },
+  "fouten": [
+    [
+      "mail_003.json",
+      "sollicitatie",
+      "overig",
+      "forwarded",
+      "Evy heeft je bericht beantwoord"
+    ],
+    [
+      "mail_004.json",
+      "sollicitatie",
+      "spam",
+      "forwarded",
+      "FW: Kieran Anderson"
+    ],
+    [
+      "mail_005.json",
+      "sollicitatie",
+      "overig",
+      "office",
+      "Profiel beschikbaar"
+    ],
+    [
+      "mail_007.json",
+      "sollicitatie",
+      "te_controleren",
+      "chatbot",
+      "Inzending S88186"
+    ],
+    [
+      "mail_009.json",
+      "spam",
+      "te_controleren",
+      "spam",
+      "Professionele cv-service voor uw kandidaten"
+    ],
+    [
+      "mail_010.json",
+      "spam",
+      "te_controleren",
+      "spam",
+      "Interview training for your staff: 50% off"
+    ],
+    [
+      "mail_011.json",
+      "overig",
+      "te_controleren",
+      "overig",
+      "Factuur juli"
+    ],
+    [
+      "mail_012.json",
+      "overig",
+      "sollicitatie",
+      "overig",
+      "Withdrawing my application"
+    ],
+    [
+      "mail_016.json",
+      "sollicitatie",
+      "spam",
+      "direct",
+      "Interested in your team"
+    ],
+    [
+      "mail_017.json",
+      "sollicitatie",
+      "te_controleren",
+      "forwarded",
+      "Rose heeft je bericht beantwoord"
+    ],
+    [
+      "mail_019.json",
+      "sollicitatie",
+      "te_controleren",
+      "office",
+      "Opvolging V-2026-01"
+    ],
+    [
+      "mail_021.json",
+      "sollicitatie",
+      "overig",
+      "chatbot",
+      "Inzending S48982"
+    ],
+    [
+      "mail_022.json",
+      "sollicitatie",
+      "overig",
+      "chatbot",
+      "Submission S71398"
+    ],
+    [
+      "mail_023.json",
+      "spam",
+      "te_controleren",
+      "spam",
+      "Professionele cv-service voor uw kandidaten"
+    ],
+    [
+      "mail_025.json",
+      "overig",
+      "sollicitatie",
+      "overig",
+      "Vraag over de vacature Technieker onderhoud"
+    ],
+    [
+      "mail_028.json",
+      "te_controleren",
+      "overig",
+      "ambigu",
+      "Hello"
+    ],
+    [
+      "mail_029.json",
+      "sollicitatie",
+      "te_controleren",
+      "direct",
+      "Re: jullie oproep"
+    ],
+    [
+      "mail_030.json",
+      "sollicitatie",
+      "spam",
+      "direct",
+      "Re: your post"
+    ],
+    [
+      "mail_032.json",
+      "sollicitatie",
+      "spam",
+      "forwarded",
+      "Conor replied to your message"
+    ],
+    [
+      "mail_033.json",
+      "sollicitatie",
+      "te_controleren",
+      "office",
+      "Profiel beschikbaar"
+    ],
+    [
+      "mail_034.json",
+      "sollicitatie",
+      "overig",
+      "office",
+      "Profile available"
+    ],
+    [
+      "mail_035.json",
+      "sollicitatie",
+      "overig",
+      "chatbot",
+      "Inzending S45560"
+    ],
+    [
+      "mail_036.json",
+      "sollicitatie",
+      "te_controleren",
+      "chatbot",
+      "Submission S33552"
+    ],
+    [
+      "mail_037.json",
+      "spam",
+      "te_controleren",
+      "spam",
+      "Professionele cv-service voor uw kandidaten"
+    ],
+    [
+      "mail_038.json",
+      "spam",
+      "te_controleren",
+      "spam",
+      "Professional CV service for your candidates"
+    ],
+    [
+      "mail_040.json",
+      "overig",
+      "sollicitatie",
+      "overig",
+      "Question about the Administrative assistant vacancy"
+    ],
+    [
+      "mail_042.json",
+      "te_controleren",
+      "overig",
+      "ambigu",
+      "FW: list"
+    ],
+    [
+      "mail_043.json",
+      "sollicitatie",
+      "te_controleren",
+      "direct",
+      "Interesse in jullie team"
+    ],
+    [
+      "mail_046.json",
+      "sollicitatie",
+      "spam",
+      "forwarded",
+      "Gregory replied to your message"
+    ],
+    [
+      "mail_047.json",
+      "sollicitatie",
+      "overig",
+      "office",
+      "Profiel beschikbaar"
+    ],
+    [
+      "mail_048.json",
+      "sollicitatie",
+      "te_controleren",
+      "office",
+      "Follow-up V-2026-04"
+    ],
+    [
+      "mail_049.json",
+      "sollicitatie",
+      "te_controleren",
+      "chatbot",
+      "Inzending S33366"
+    ],
+    [
+      "mail_051.json",
+      "spam",
+      "sollicitatie",
+      "spam",
+      "Exclusief: voordelige bedrijfsabonnementen"
+    ],
+    [
+      "mail_052.json",
+      "spam",
+      "te_controleren",
+      "spam",
+      "Professional CV service for your candidates"
+    ],
+    [
+      "mail_053.json",
+      "overig",
+      "sollicitatie",
+      "overig",
+      "Intrekking sollicitatie"
+    ],
+    [
+      "mail_054.json",
+      "overig",
+      "sollicitatie",
+      "overig",
+      "Withdrawing my application"
+    ],
+    [
+      "mail_055.json",
+      "te_controleren",
+      "overig",
+      "ambigu",
+      "FW: lijst"
+    ],
+    [
+      "mail_057.json",
+      "sollicitatie",
+      "te_controleren",
+      "direct",
+      "Re: jullie oproep"
+    ],
+    [
+      "mail_058.json",
+      "sollicitatie",
+      "overig",
+      "direct",
+      "Hello"
+    ],
+    [
+      "mail_059.json",
+      "sollicitatie",
+      "te_controleren",
+      "forwarded",
+      "Laura heeft je bericht beantwoord"
+    ],
+    [
+      "mail_060.json",
+      "sollicitatie",
+      "spam",
+      "forwarded",
+      "FW: Hayley Brown"
+    ],
+    [
+      "mail_061.json",
+      "sollicitatie",
+      "te_controleren",
+      "office",
+      "Opvolging V-2026-03"
+    ],
+    [
+      "mail_062.json",
+      "sollicitatie",
+      "te_controleren",
+      "office",
+      "Profile available"
+    ],
+    [
+      "mail_064.json",
+      "sollicitatie",
+      "overig",
+      "chatbot",
+      "Submission S83307"
+    ],
+    [
+      "mail_065.json",
+      "spam",
+      "overig",
+      "spam",
+      "Uw factuur is vervallen - betaal nu"
+    ],
+    [
+      "mail_066.json",
+      "spam",
+      "te_controleren",
+      "spam",
+      "Interview training for your staff: 50% off"
+    ],
+    [
+      "mail_067.json",
+      "overig",
+      "sollicitatie",
+      "overig",
+      "Status van mijn sollicitatie"
+    ],
+    [
+      "mail_068.json",
+      "overig",
+      "sollicitatie",
+      "overig",
+      "Question about the HR support internship vacancy"
+    ],
+    [
+      "mail_069.json",
+      "te_controleren",
+      "overig",
+      "ambigu",
+      "FW: lijst"
+    ],
+    [
+      "mail_071.json",
+      "sollicitatie",
+      "overig",
+      "direct",
+      "Interesse in jullie team"
+    ],
+    [
+      "mail_072.json",
+      "sollicitatie",
+      "spam",
+      "direct",
+      "Re: your post"
+    ],
+    [
+      "mail_073.json",
+      "sollicitatie",
+      "overig",
+      "forwarded",
+      "Marie-Jeanne heeft je bericht beantwoord"
+    ],
+    [
+      "mail_076.json",
+      "sollicitatie",
+      "overig",
+      "office",
+      "Follow-up V-2026-02"
+    ],
+    [
+      "mail_078.json",
+      "sollicitatie",
+      "te_controleren",
+      "chatbot",
+      "Submission S74454"
+    ],
+    [
+      "mail_079.json",
+      "spam",
+      "te_controleren",
+      "spam",
+      "Sollicitatietraining voor uw medewerkers: -50%"
+    ],
+    [
+      "mail_080.json",
+      "spam",
+      "te_controleren",
+      "spam",
+      "Professional CV service for your candidates"
+    ],
+    [
+      "mail_081.json",
+      "overig",
+      "sollicitatie",
+      "overig",
+      "Status van mijn sollicitatie"
+    ],
+    [
+      "mail_083.json",
+      "te_controleren",
+      "overig",
+      "ambigu",
+      "FW: lijst"
+    ],
+    [
+      "mail_087.json",
+      "sollicitatie",
+      "te_controleren",
+      "forwarded",
+      "FW: Jeroen Verhaegen"
+    ],
+    [
+      "mail_088.json",
+      "sollicitatie",
+      "spam",
+      "forwarded",
+      "FW: Paula Hancock"
+    ],
+    [
+      "mail_091.json",
+      "sollicitatie",
+      "overig",
+      "chatbot",
+      "Inzending S71064"
+    ],
+    [
+      "mail_092.json",
+      "sollicitatie",
+      "overig",
+      "chatbot",
+      "Submission S67307"
+    ],
+    [
+      "mail_093.json",
+      "spam",
+      "overig",
+      "spam",
+      "Uw factuur is vervallen - betaal nu"
+    ],
+    [
+      "mail_094.json",
+      "spam",
+      "te_controleren",
+      "spam",
+      "Interview training for your staff: 50% off"
+    ],
+    [
+      "mail_095.json",
+      "overig",
+      "sollicitatie",
+      "overig",
+      "Intrekking sollicitatie"
+    ],
+    [
+      "mail_096.json",
+      "overig",
+      "sollicitatie",
+      "overig",
+      "Status of my application"
+    ],
+    [
+      "mail_097.json",
+      "te_controleren",
+      "overig",
+      "ambigu",
+      "Hallo"
+    ],
+    [
+      "mail_100.json",
+      "sollicitatie",
+      "spam",
+      "direct",
+      "Re: your post"
+    ],
+    [
+      "mail_101.json",
+      "sollicitatie",
+      "te_controleren",
+      "forwarded",
+      "Luc heeft je bericht beantwoord"
+    ],
+    [
+      "mail_102.json",
+      "sollicitatie",
+      "spam",
+      "forwarded",
+      "Phillip replied to your message"
+    ],
+    [
+      "mail_105.json",
+      "sollicitatie",
+      "overig",
+      "chatbot",
+      "Inzending S71116"
+    ],
+    [
+      "mail_106.json",
+      "sollicitatie",
+      "te_controleren",
+      "chatbot",
+      "Submission S62876"
+    ],
+    [
+      "mail_107.json",
+      "spam",
+      "te_controleren",
+      "spam",
+      "Verhoog uw omzet met 300% - gratis offerte"
+    ],
+    [
+      "mail_108.json",
+      "spam",
+      "te_controleren",
+      "spam",
+      "Interview training for your staff: 50% off"
+    ],
+    [
+      "mail_109.json",
+      "overig",
+      "te_controleren",
+      "overig",
+      "Factuur juni"
+    ],
+    [
+      "mail_111.json",
+      "te_controleren",
+      "overig",
+      "ambigu",
+      "FW: lijst"
+    ],
+    [
+      "mail_114.json",
+      "sollicitatie",
+      "spam",
+      "direct",
+      "Interested in your team"
+    ],
+    [
+      "mail_117.json",
+      "sollicitatie",
+      "te_controleren",
+      "office",
+      "Profiel beschikbaar"
+    ],
+    [
+      "mail_118.json",
+      "sollicitatie",
+      "te_controleren",
+      "office",
+      "Profile available"
+    ],
+    [
+      "mail_119.json",
+      "sollicitatie",
+      "te_controleren",
+      "chatbot",
+      "Inzending S14564"
+    ],
+    [
+      "mail_120.json",
+      "sollicitatie",
+      "overig",
+      "chatbot",
+      "Submission S54061"
+    ],
+    [
+      "mail_121.json",
+      "spam",
+      "te_controleren",
+      "spam",
+      "Vacature plaatsen? Bereik 50 jobsites in één klik"
+    ],
+    [
+      "mail_123.json",
+      "overig",
+      "sollicitatie",
+      "overig",
+      "Vraag over de vacature Flexi-job magazijn"
+    ],
+    [
+      "mail_124.json",
+      "overig",
+      "te_controleren",
+      "overig",
+      "Invoice April"
+    ],
+    [
+      "mail_125.json",
+      "te_controleren",
+      "overig",
+      "ambigu",
+      "FW: lijst"
+    ],
+    [
+      "mail_126.json",
+      "te_controleren",
+      "overig",
+      "ambigu",
+      "Hello"
+    ],
+    [
+      "mail_127.json",
+      "sollicitatie",
+      "te_controleren",
+      "direct",
+      "Hallo"
+    ],
+    [
+      "mail_128.json",
+      "sollicitatie",
+      "spam",
+      "direct",
+      "Interested in your team"
+    ],
+    [
+      "mail_129.json",
+      "sollicitatie",
+      "te_controleren",
+      "forwarded",
+      "FW: Dany Smet"
+    ],
+    [
+      "mail_130.json",
+      "sollicitatie",
+      "spam",
+      "forwarded",
+      "FW: Jordan Fletcher"
+    ],
+    [
+      "mail_131.json",
+      "sollicitatie",
+      "te_controleren",
+      "office",
+      "Profiel beschikbaar"
+    ],
+    [
+      "mail_132.json",
+      "sollicitatie",
+      "te_controleren",
+      "office",
+      "Follow-up V-2026-02"
+    ],
+    [
+      "mail_135.json",
+      "spam",
+      "te_controleren",
+      "spam",
+      "Sollicitatietraining voor uw medewerkers: -50%"
+    ],
+    [
+      "mail_137.json",
+      "overig",
+      "sollicitatie",
+      "overig",
+      "Intrekking sollicitatie"
+    ],
+    [
+      "mail_138.json",
+      "overig",
+      "te_controleren",
+      "overig",
+      "Invoice March"
+    ],
+    [
+      "mail_141.json",
+      "sollicitatie",
+      "te_controleren",
+      "direct",
+      "Hallo"
+    ],
+    [
+      "mail_142.json",
+      "sollicitatie",
+      "overig",
+      "direct",
+      "Hello"
+    ],
+    [
+      "mail_143.json",
+      "sollicitatie",
+      "te_controleren",
+      "forwarded",
+      "Ingrid heeft je bericht beantwoord"
+    ],
+    [
+      "mail_144.json",
+      "sollicitatie",
+      "spam",
+      "forwarded",
+      "FW: Nigel Townsend"
+    ],
+    [
+      "mail_145.json",
+      "sollicitatie",
+      "overig",
+      "office",
+      "Opvolging V-2026-04"
+    ],
+    [
+      "mail_146.json",
+      "sollicitatie",
+      "te_controleren",
+      "office",
+      "Follow-up V-2026-02"
+    ],
+    [
+      "mail_147.json",
+      "sollicitatie",
+      "te_controleren",
+      "chatbot",
+      "Inzending S94695"
+    ],
+    [
+      "mail_148.json",
+      "sollicitatie",
+      "te_controleren",
+      "chatbot",
+      "Submission S81408"
+    ],
+    [
+      "mail_149.json",
+      "spam",
+      "te_controleren",
+      "spam",
+      "Professionele cv-service voor uw kandidaten"
+    ],
+    [
+      "mail_151.json",
+      "overig",
+      "sollicitatie",
+      "overig",
+      "Status van mijn sollicitatie"
+    ],
+    [
+      "mail_152.json",
+      "overig",
+      "sollicitatie",
+      "overig",
+      "Question about the HR support internship vacancy"
+    ],
+    [
+      "mail_153.json",
+      "te_controleren",
+      "overig",
+      "ambigu",
+      "FW: lijst"
+    ],
+    [
+      "mail_154.json",
+      "te_controleren",
+      "overig",
+      "ambigu",
+      "Hello"
+    ],
+    [
+      "mail_156.json",
+      "sollicitatie",
+      "spam",
+      "direct",
+      "Interested in your team"
+    ],
+    [
+      "mail_157.json",
+      "sollicitatie",
+      "te_controleren",
+      "forwarded",
+      "Paulien heeft je bericht beantwoord"
+    ],
+    [
+      "mail_158.json",
+      "sollicitatie",
+      "spam",
+      "forwarded",
+      "FW: Marion Warner"
+    ],
+    [
+      "mail_159.json",
+      "sollicitatie",
+      "te_controleren",
+      "office",
+      "Opvolging V-2026-03"
+    ],
+    [
+      "mail_160.json",
+      "sollicitatie",
+      "te_controleren",
+      "office",
+      "Profile available"
+    ],
+    [
+      "mail_161.json",
+      "sollicitatie",
+      "overig",
+      "chatbot",
+      "Inzending S39360"
+    ],
+    [
+      "mail_162.json",
+      "sollicitatie",
+      "te_controleren",
+      "chatbot",
+      "Submission S91964"
+    ],
+    [
+      "mail_163.json",
+      "spam",
+      "te_controleren",
+      "spam",
+      "Uw factuur is vervallen - betaal nu"
+    ],
+    [
+      "mail_164.json",
+      "spam",
+      "te_controleren",
+      "spam",
+      "Professional CV service for your candidates"
+    ],
+    [
+      "mail_166.json",
+      "overig",
+      "te_controleren",
+      "overig",
+      "Invoice November"
+    ],
+    [
+      "mail_167.json",
+      "te_controleren",
+      "overig",
+      "ambigu",
+      "FW: lijst"
+    ],
+    [
+      "mail_168.json",
+      "te_controleren",
+      "overig",
+      "ambigu",
+      "FW: list"
+    ],
+    [
+      "mail_170.json",
+      "sollicitatie",
+      "te_controleren",
+      "direct",
+      "Hello"
+    ],
+    [
+      "mail_171.json",
+      "sollicitatie",
+      "te_controleren",
+      "forwarded",
+      "FW: Christa Huybrechts"
+    ],
+    [
+      "mail_172.json",
+      "sollicitatie",
+      "spam",
+      "forwarded",
+      "FW: Jenna Fitzgerald"
+    ],
+    [
+      "mail_173.json",
+      "sollicitatie",
+      "overig",
+      "office",
+      "Profiel beschikbaar"
+    ],
+    [
+      "mail_174.json",
+      "sollicitatie",
+      "te_controleren",
+      "office",
+      "Follow-up V-2026-01"
+    ],
+    [
+      "mail_177.json",
+      "spam",
+      "te_controleren",
+      "spam",
+      "Sollicitatietraining voor uw medewerkers: -50%"
+    ],
+    [
+      "mail_180.json",
+      "overig",
+      "sollicitatie",
+      "overig",
+      "Status of my application"
+    ],
+    [
+      "mail_181.json",
+      "te_controleren",
+      "overig",
+      "ambigu",
+      "FW: lijst"
+    ],
+    [
+      "mail_182.json",
+      "te_controleren",
+      "overig",
+      "ambigu",
+      "Hello"
+    ],
+    [
+      "mail_183.json",
+      "sollicitatie",
+      "te_controleren",
+      "direct",
+      "Hallo"
+    ],
+    [
+      "mail_186.json",
+      "sollicitatie",
+      "spam",
+      "forwarded",
+      "Colin replied to your message"
+    ],
+    [
+      "mail_188.json",
+      "sollicitatie",
+      "overig",
+      "office",
+      "Follow-up V-2026-02"
+    ],
+    [
+      "mail_190.json",
+      "sollicitatie",
+      "te_controleren",
+      "chatbot",
+      "Submission S60049"
+    ],
+    [
+      "mail_191.json",
+      "spam",
+      "te_controleren",
+      "spam",
+      "Sollicitatietraining voor uw medewerkers: -50%"
+    ],
+    [
+      "mail_193.json",
+      "overig",
+      "te_controleren",
+      "overig",
+      "Factuur januari"
+    ],
+    [
+      "mail_194.json",
+      "overig",
+      "sollicitatie",
+      "overig",
+      "Withdrawing my application"
+    ],
+    [
+      "mail_197.json",
+      "sollicitatie",
+      "te_controleren",
+      "direct",
+      "Re: jullie oproep"
+    ],
+    [
+      "mail_200.json",
+      "sollicitatie",
+      "spam",
+      "forwarded",
+      "Joel replied to your message"
+    ]
+  ]
+}

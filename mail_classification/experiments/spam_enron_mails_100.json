@@ -1,0 +1,68 @@
+{
+  "arm": "spam_enron",
+  "data": "data/mails_100",
+  "n": 100,
+  "binary": true,
+  "soll_als_spam": 4,
+  "spam_gemist": 0,
+  "spam_precision": 0.5833333333333334,
+  "spam_recall": 1.0,
+  "per_klasse_als_spam": {
+    "sollicitatie": 4,
+    "spam": 14,
+    "overig": 1,
+    "te_controleren": 5
+  },
+  "fouten": [
+    [
+      "mail_003.json",
+      "sollicitatie",
+      "Greet De Laet heeft gesolliciteerd voor Administratief medew"
+    ],
+    [
+      "mail_014.json",
+      "te_controleren",
+      "(no subject)"
+    ],
+    [
+      "mail_045.json",
+      "sollicitatie",
+      "Fran Verstraete heeft gesolliciteerd voor Administratief med"
+    ],
+    [
+      "mail_055.json",
+      "te_controleren",
+      "(geen onderwerp)"
+    ],
+    [
+      "mail_056.json",
+      "te_controleren",
+      "(no subject)"
+    ],
+    [
+      "mail_069.json",
+      "te_controleren",
+      "(geen onderwerp)"
+    ],
+    [
+      "mail_071.json",
+      "sollicitatie",
+      "Spontane sollicitatie"
+    ],
+    [
+      "mail_081.json",
+      "overig",
+      "Factuur april"
+    ],
+    [
+      "mail_083.json",
+      "te_controleren",
+      "(geen onderwerp)"
+    ],
+    [
+      "mail_089.json",
+      "sollicitatie",
+      "Voorstel profiel: Peter Hermans"
+    ]
+  ]
+}

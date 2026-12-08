@@ -1,0 +1,138 @@
+{
+  "arm": "spam_enron",
+  "data": "data/mails_hard_200",
+  "n": 200,
+  "binary": true,
+  "soll_als_spam": 13,
+  "spam_gemist": 2,
+  "spam_precision": 0.5416666666666666,
+  "spam_recall": 0.9285714285714286,
+  "per_klasse_als_spam": {
+    "sollicitatie": 13,
+    "spam": 26,
+    "overig": 0,
+    "te_controleren": 9
+  },
+  "fouten": [
+    [
+      "mail_001.json",
+      "sollicitatie",
+      "Spontane sollicitatie"
+    ],
+    [
+      "mail_014.json",
+      "te_controleren",
+      "(no subject)"
+    ],
+    [
+      "mail_021.json",
+      "sollicitatie",
+      "Inzending S48982"
+    ],
+    [
+      "mail_024.json",
+      "spam",
+      "Post your job vacancy on 50 job boards"
+    ],
+    [
+      "mail_027.json",
+      "te_controleren",
+      "(geen onderwerp)"
+    ],
+    [
+      "mail_033.json",
+      "sollicitatie",
+      "Profiel beschikbaar"
+    ],
+    [
+      "mail_041.json",
+      "te_controleren",
+      "(geen onderwerp)"
+    ],
+    [
+      "mail_070.json",
+      "te_controleren",
+      "(no subject)"
+    ],
+    [
+      "mail_071.json",
+      "sollicitatie",
+      "Interesse in jullie team"
+    ],
+    [
+      "mail_085.json",
+      "sollicitatie",
+      "Spontane sollicitatie"
+    ],
+    [
+      "mail_089.json",
+      "sollicitatie",
+      "Voorstel profiel: Patrick Verboven"
+    ],
+    [
+      "mail_098.json",
+      "te_controleren",
+      "(no subject)"
+    ],
+    [
+      "mail_112.json",
+      "te_controleren",
+      "(no subject)"
+    ],
+    [
+      "mail_117.json",
+      "sollicitatie",
+      "Profiel beschikbaar"
+    ],
+    [
+      "mail_131.json",
+      "sollicitatie",
+      "Profiel beschikbaar"
+    ],
+    [
+      "mail_140.json",
+      "te_controleren",
+      "(no subject)"
+    ],
+    [
+      "mail_150.json",
+      "spam",
+      "Post your job vacancy on 50 job boards"
+    ],
+    [
+      "mail_161.json",
+      "sollicitatie",
+      "Inzending S39360"
+    ],
+    [
+      "mail_171.json",
+      "sollicitatie",
+      "FW: Christa Huybrechts"
+    ],
+    [
+      "mail_173.json",
+      "sollicitatie",
+      "Profiel beschikbaar"
+    ],
+    [
+      "mail_187.json",
+      "sollicitatie",
+      "Voorstel profiel: Christine Vermeulen"
+    ],
+    [
+      "mail_195.json",
+      "te_controleren",
+      "(geen onderwerp)"
+    ],
+    [
+      "mail_196.json",
+      "te_controleren",
+      "(no subject)"
+    ],
+    [
+      "mail_199.json",
+      "sollicitatie",
+      "FW: Sollicitatie Technieker onderhoud - Chantal Vleugels"
+    ]
+  ]
+}

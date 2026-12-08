@@ -1,0 +1,47 @@
+{
+  "arm": "spam_enron_veilig",
+  "data": "data/mails_hard_200",
+  "n": 200,
+  "binary": true,
+  "soll_in_spam": 1,
+  "spam_in_spam": 20,
+  "spam_te_controleren": 6,
+  "spam_gemist": 2,
+  "spam_precision": 0.9523809523809523,
+  "per_klasse": {
+    "sollicitatie": {
+      "te_controleren": 12,
+      "niet_spam": 103,
+      "spam": 1
+    },
+    "spam": {
+      "spam": 20,
+      "niet_spam": 2,
+      "te_controleren": 6
+    },
+    "overig": {
+      "niet_spam": 28
+    },
+    "te_controleren": {
+      "niet_spam": 19,
+      "te_controleren": 9
+    }
+  },
+  "fouten": [
+    [
+      "mail_024.json",
+      "spam",
+      "Post your job vacancy on 50 job boards"
+    ],
+    [
+      "mail_071.json",
+      "sollicitatie",
+      "Interesse in jullie team"
+    ],
+    [
+      "mail_150.json",
+      "spam",
+      "Post your job vacancy on 50 job boards"
+    ]
+  ]
+}

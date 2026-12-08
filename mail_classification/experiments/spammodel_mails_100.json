@@ -1,0 +1,248 @@
+{
+  "arm": "spammodel",
+  "data": "data/mails_100",
+  "n": 100,
+  "binary": true,
+  "soll_als_spam": 36,
+  "spam_gemist": 0,
+  "spam_precision": 0.23333333333333334,
+  "spam_recall": 1.0,
+  "per_klasse_als_spam": {
+    "sollicitatie": 36,
+    "spam": 14,
+    "overig": 10,
+    "te_controleren": 0
+  },
+  "fouten": [
+    [
+      "mail_003.json",
+      "sollicitatie",
+      "Greet De Laet heeft gesolliciteerd voor Administratief medew"
+    ],
+    [
+      "mail_004.json",
+      "sollicitatie",
+      "Mark Day applied for Administrative assistant"
+    ],
+    [
+      "mail_005.json",
+      "sollicitatie",
+      "Kandidaat Flexi-job magazijn - Steven Wouters"
+    ],
+    [
+      "mail_006.json",
+      "sollicitatie",
+      "Candidate Administrative assistant - Craig Martin"
+    ],
+    [
+      "mail_007.json",
+      "sollicitatie",
+      "Nieuwe sollicitatie via de jobsite - V-2026-01"
+    ],
+    [
+      "mail_012.json",
+      "overig",
+      "Invoice October"
+    ],
+    [
+      "mail_015.json",
+      "sollicitatie",
+      "Sollicitatie Flexi-job magazijn"
+    ],
+    [
+      "mail_018.json",
+      "sollicitatie",
+      "Jessica Reynolds applied for Flexi-job warehouse"
+    ],
+    [
+      "mail_019.json",
+      "sollicitatie",
+      "Kandidaat Administratief medewerker - Benjamin De Smet"
+    ],
+    [
+      "mail_020.json",
+      "sollicitatie",
+      "Candidate Administrative assistant - Harry Fowler"
+    ],
+    [
+      "mail_021.json",
+      "sollicitatie",
+      "Nieuwe sollicitatie via de jobsite - V-2026-03"
+    ],
+    [
+      "mail_022.json",
+      "sollicitatie",
+      "New application via the job site - V-2026-04"
+    ],
+    [
+      "mail_025.json",
+      "overig",
+      "Factuur september"
+    ],
+    [
+      "mail_031.json",
+      "sollicitatie",
+      "FW: Sollicitatie Technieker onderhoud - Johan Moens"
+    ],
+    [
+      "mail_032.json",
+      "sollicitatie",
+      "Maurice Webb applied for HR support internship"
+    ],
+    [
+      "mail_033.json",
+      "sollicitatie",
+      "Kandidaat Administratief medewerker - Lutgardis Van Damme"
+    ],
+    [
+      "mail_034.json",
+      "sollicitatie",
+      "Candidate HR support internship - Stanley Francis"
+    ],
+    [
+      "mail_035.json",
+      "sollicitatie",
+      "Nieuwe sollicitatie via de jobsite - V-2026-01"
+    ],
+    [
+      "mail_039.json",
+      "overig",
+      "Factuur januari"
+    ],
+    [
+      "mail_040.json",
+      "overig",
+      "Invoice October"
+    ],
+    [
+      "mail_045.json",
+      "sollicitatie",
+      "Fran Verstraete heeft gesolliciteerd voor Administratief med"
+    ],
+    [
+      "mail_046.json",
+      "sollicitatie",
+      "Graham Hayes applied for Administrative assistant"
+    ],
+    [
+      "mail_047.json",
+      "sollicitatie",
+      "Kandidaat Stage HR-ondersteuning - Nathan De Cuyper"
+    ],
+    [
+      "mail_048.json",
+      "sollicitatie",
+      "Profile proposal: Max Griffin"
+    ],
+    [
+      "mail_049.json",
+      "sollicitatie",
+      "Nieuwe sollicitatie via de jobsite - V-2026-01"
+    ],
+    [
+      "mail_053.json",
+      "overig",
+      "Factuur januari"
+    ],
+    [
+      "mail_054.json",
+      "overig",
+      "Invoice November"
+    ],
+    [
+      "mail_059.json",
+      "sollicitatie",
+      "Leen Demeyere heeft gesolliciteerd voor Stage HR-ondersteuni"
+    ],
+    [
+      "mail_061.json",
+      "sollicitatie",
+      "Voorstel profiel: Valérie Verboven"
+    ],
+    [
+      "mail_062.json",
+      "sollicitatie",
+      "Candidate Administrative assistant - William Watts"
+    ],
+    [
+      "mail_063.json",
+      "sollicitatie",
+      "Nieuwe sollicitatie via de jobsite - V-2026-02"
+    ],
+    [
+      "mail_068.json",
+      "overig",
+      "Invoice March"
+    ],
+    [
+      "mail_073.json",
+      "sollicitatie",
+      "FW: Sollicitatie Technieker onderhoud - Maria Janssen"
+    ],
+    [
+      "mail_074.json",
+      "sollicitatie",
+      "Ashleigh Atkinson applied for HR support internship"
+    ],
+    [
+      "mail_075.json",
+      "sollicitatie",
+      "Voorstel profiel: Ayoub Michiels"
+    ],
+    [
+      "mail_076.json",
+      "sollicitatie",
+      "Profile proposal: Jeffrey Brady"
+    ],
+    [
+      "mail_077.json",
+      "sollicitatie",
+      "Nieuwe sollicitatie via de jobsite - V-2026-03"
+    ],
+    [
+      "mail_081.json",
+      "overig",
+      "Factuur april"
+    ],
+    [
+      "mail_082.json",
+      "overig",
+      "Invoice February"
+    ],
+    [
+      "mail_087.json",
+      "sollicitatie",
+      "FW: Sollicitatie Administratief medewerker - Ferre Renders"
+    ],
+    [
+      "mail_088.json",
+      "sollicitatie",
+      "Ashley Carter applied for Maintenance technician"
+    ],
+    [
+      "mail_089.json",
+      "sollicitatie",
+      "Voorstel profiel: Peter Hermans"
+    ],
+    [
+      "mail_090.json",
+      "sollicitatie",
+      "Profile proposal: Laura Taylor"
+    ],
+    [
+      "mail_091.json",
+      "sollicitatie",
+      "Nieuwe sollicitatie via de jobsite - V-2026-02"
+    ],
+    [
+      "mail_095.json",
+      "overig",
+      "Factuur augustus"
+    ],
+    [
+      "mail_099.json",
+      "sollicitatie",
+      "Sollicitatie Stage HR-ondersteuning"
+    ]
+  ]
+}
