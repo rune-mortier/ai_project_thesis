@@ -1,9 +1,5 @@
 # LOG – Mailclassificatie, stap 1: spam / geen spam met een bestaand model
 
-Datum: 2026-12-08 · Project: Crops, blok "AI Classificatie" · Data: synthetisch (mail_generator.py)
-
-> Nog in te vullen of te controleren door jou staat tussen [haakjes].
-
 ## Vraag
 
 Kan een bestaand, voorgetraind spammodel (geen eigen model trainen) mails als spam of geen spam labelen,
@@ -12,7 +8,6 @@ verwijderd of in spam (Q02), en minstens 95% juiste labels voor de volledige cla
 
 ## Verwachting vooraf
 
-[Controleer of dit klopt met wat jij verwachtte.]
 - Een bestaand spammodel vindt de gewone spam goed.
 - Het grootste risico is dat het ook echte sollicitaties als spam ziet.
 
