@@ -1,0 +1,246 @@
+{
+  "arm": "regex",
+  "data": "data/mails_100",
+  "tag": "",
+  "n": 100,
+  "per_klasse": {
+    "sollicitatie": {
+      "support": 58,
+      "precision": 0.9508196721311475,
+      "recall": 1.0
+    },
+    "spam": {
+      "support": 14,
+      "precision": 1.0,
+      "recall": 0.2857142857142857
+    },
+    "overig": {
+      "support": 14,
+      "precision": 0.2857142857142857,
+      "recall": 0.2857142857142857
+    },
+    "te_controleren": {
+      "support": 14,
+      "precision": 0.42857142857142855,
+      "recall": 0.6428571428571429
+    }
+  },
+  "accuracy": 0.75,
+  "confusion": {
+    "sollicitatie": {
+      "sollicitatie": 58,
+      "spam": 0,
+      "overig": 0,
+      "te_controleren": 0
+    },
+    "spam": {
+      "sollicitatie": 1,
+      "spam": 4,
+      "overig": 5,
+      "te_controleren": 4
+    },
+    "overig": {
+      "sollicitatie": 2,
+      "spam": 0,
+      "overig": 4,
+      "te_controleren": 8
+    },
+    "te_controleren": {
+      "sollicitatie": 0,
+      "spam": 0,
+      "overig": 5,
+      "te_controleren": 9
+    }
+  },
+  "soll_in_spam": 0,
+  "soll_gemist": 0,
+  "soll_te_controleren": 0,
+  "spam_in_inbox_soll": 1,
+  "te_controleren_totaal": 21,
+  "per_structuur": {
+    "direct": 1.0,
+    "forwarded": 1.0,
+    "office": 1.0,
+    "chatbot": 1.0,
+    "spam": 0.2857142857142857,
+    "overig": 0.2857142857142857,
+    "ambigu": 0.6428571428571429
+  },
+  "fouten": [
+    [
+      "mail_009.json",
+      "spam",
+      "overig",
+      "spam",
+      "Exclusief: voordelige bedrijfsabonnementen"
+    ],
+    [
+      "mail_010.json",
+      "spam",
+      "overig",
+      "spam",
+      "Your invoice is overdue - pay now"
+    ],
+    [
+      "mail_012.json",
+      "overig",
+      "te_controleren",
+      "overig",
+      "Invoice October"
+    ],
+    [
+      "mail_023.json",
+      "spam",
+      "overig",
+      "spam",
+      "Uw factuur is vervallen - betaal nu"
+    ],
+    [
+      "mail_024.json",
+      "spam",
+      "te_controleren",
+      "spam",
+      "Your invoice is overdue - pay now"
+    ],
+    [
+      "mail_025.json",
+      "overig",
+      "sollicitatie",
+      "overig",
+      "Factuur september"
+    ],
+    [
+      "mail_028.json",
+      "te_controleren",
+      "overig",
+      "ambigu",
+      "Hello"
+    ],
+    [
+      "mail_037.json",
+      "spam",
+      "te_controleren",
+      "spam",
+      "Verhoog uw omzet met 300% - gratis offerte"
+    ],
+    [
+      "mail_039.json",
+      "overig",
+      "te_controleren",
+      "overig",
+      "Factuur januari"
+    ],
+    [
+      "mail_040.json",
+      "overig",
+      "te_controleren",
+      "overig",
+      "Invoice October"
+    ],
+    [
+      "mail_041.json",
+      "te_controleren",
+      "overig",
+      "ambigu",
+      "Hallo"
+    ],
+    [
+      "mail_051.json",
+      "spam",
+      "overig",
+      "spam",
+      "Exclusief: voordelige bedrijfsabonnementen"
+    ],
+    [
+      "mail_053.json",
+      "overig",
+      "te_controleren",
+      "overig",
+      "Factuur januari"
+    ],
+    [
+      "mail_054.json",
+      "overig",
+      "te_controleren",
+      "overig",
+      "Invoice November"
+    ],
+    [
+      "mail_065.json",
+      "spam",
+      "te_controleren",
+      "spam",
+      "Verhoog uw omzet met 300% - gratis offerte"
+    ],
+    [
+      "mail_066.json",
+      "spam",
+      "overig",
+      "spam",
+      "Your invoice is overdue - pay now"
+    ],
+    [
+      "mail_068.json",
+      "overig",
+      "te_controleren",
+      "overig",
+      "Invoice March"
+    ],
+    [
+      "mail_070.json",
+      "te_controleren",
+      "overig",
+      "ambigu",
+      "Hello"
+    ],
+    [
+      "mail_079.json",
+      "spam",
+      "sollicitatie",
+      "spam",
+      "Uw factuur is vervallen - betaal nu"
+    ],
+    [
+      "mail_081.json",
+      "overig",
+      "te_controleren",
+      "overig",
+      "Factuur april"
+    ],
+    [
+      "mail_082.json",
+      "overig",
+      "te_controleren",
+      "overig",
+      "Invoice February"
+    ],
+    [
+      "mail_093.json",
+      "spam",
+      "te_controleren",
+      "spam",
+      "Uw factuur is vervallen - betaal nu"
+    ],
+    [
+      "mail_095.json",
+      "overig",
+      "sollicitatie",
+      "overig",
+      "Factuur augustus"
+    ],
+    [
+      "mail_097.json",
+      "te_controleren",
+      "overig",
+      "ambigu",
+      "Hallo"
+    ],
+    [
+      "mail_098.json",
+      "te_controleren",
+      "overig",
+      "ambigu",
+      "FW: list"
+    ]
+  ]
+}
