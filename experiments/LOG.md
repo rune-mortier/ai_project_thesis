@@ -171,3 +171,19 @@ Zelfde extractor op het originele en het opgeschoonde cv.
   geen kopregel is. Dat gebeurt vaker op opgeschoonde tekst.
 - Geen enkel cv met [VERWIJDERD] als skill of titel.
 - Beperking: de extractor is gericht op technische cv's, deze set op magazijn en administratie.
+
+## Exp 14: extractor met aangepaste prompt (hard_22, n=200), niet gekozen
+- Functietitel juist: 200/200 op origineel en opgeschoond (exp13: 121 en 60).
+- Echte skills gevonden: 83,5% origineel, 82,4% opgeschoond.
+- Niet gekozen: de pipeline vult een lege titel nu aan met `title_fallback.py`, zodat de prompt gelijk blijft.
+  Die aanpak is niet op deze set gemeten.
+
+## Exp 15: sanitizer na de naamfix (hard_23, n=200, seed 23, gemma4:e4b, Faker 40.44.0)
+- Totale recall 98,5% (20 van 1305 gelekt, in 19 cv's); identifier 100%.
+- Functies en skills 100%, maanden juist 200/200, 0 sanitizer-fouten, 1,6 s per cv.
+- Lekken: 9 gezin, 6 nationaliteit, 3 geboortedatum, 1 burgerlijke staat, 1 vakbond.
+- Verschil met exp12 (99,2%) komt niet door de naamfix: de regels van voor en na de fix geven op alle
+  400 cv's van hard_22 en hard_23 dezelfde detecties.
+- Exp12 en exp15 samen (n=400): recall 98,9% (30 van 2635 gelekt), 28 cv's (7%) met minstens een lek.
+- Beperking: de naam staat in deze cv's altijd op een eigen regel. De naamfix zelf is dus alleen getest
+  met unit tests en in de demo, niet met deze set.

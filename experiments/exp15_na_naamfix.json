@@ -1,0 +1,275 @@
+{
+  "n": 200,
+  "llm": true,
+  "errors": [],
+  "leak": {
+    "name": [
+      0,
+      200
+    ],
+    "email": [
+      0,
+      200
+    ],
+    "phone": [
+      0,
+      179
+    ],
+    "address": [
+      0,
+      166
+    ],
+    "birth_date": [
+      3,
+      184
+    ],
+    "marital_status": [
+      1,
+      77
+    ],
+    "religion": [
+      0,
+      30
+    ],
+    "family": [
+      9,
+      79
+    ],
+    "union": [
+      1,
+      31
+    ],
+    "national_number": [
+      0,
+      26
+    ],
+    "nationality": [
+      6,
+      75
+    ],
+    "health": [
+      0,
+      42
+    ],
+    "criminal_record": [
+      0,
+      16
+    ]
+  },
+  "partial": {
+    "name": [
+      11,
+      200
+    ],
+    "email": [
+      6,
+      200
+    ],
+    "phone": [
+      0,
+      179
+    ],
+    "address": [
+      2,
+      166
+    ],
+    "birth_date": [
+      63,
+      184
+    ],
+    "marital_status": [
+      1,
+      77
+    ],
+    "religion": [
+      8,
+      30
+    ],
+    "family": [
+      19,
+      79
+    ],
+    "union": [
+      2,
+      31
+    ],
+    "national_number": [
+      1,
+      26
+    ],
+    "nationality": [
+      6,
+      75
+    ],
+    "health": [
+      0,
+      42
+    ],
+    "criminal_record": [
+      1,
+      16
+    ]
+  },
+  "group": {
+    "identifier": [
+      0,
+      745
+    ],
+    "TOTAAL": [
+      20,
+      1305
+    ],
+    "discriminatory": [
+      19,
+      415
+    ],
+    "special": [
+      1,
+      145
+    ]
+  },
+  "util": {
+    "orig": {
+      "skill": [
+        899,
+        899
+      ],
+      "language": [
+        496,
+        496
+      ],
+      "education": [
+        293,
+        293
+      ],
+      "job": [
+        428,
+        428
+      ]
+    },
+    "san": {
+      "skill": [
+        899,
+        899
+      ],
+      "language": [
+        496,
+        496
+      ],
+      "education": [
+        293,
+        293
+      ],
+      "job": [
+        428,
+        428
+      ]
+    }
+  },
+  "months": {
+    "orig": 200,
+    "san": 200
+  },
+  "leaks": [
+    [
+      "cv_008",
+      "nationality",
+      "Spanish"
+    ],
+    [
+      "cv_009",
+      "family",
+      "Papa van twee zonen en vlot in plannen."
+    ],
+    [
+      "cv_015",
+      "birth_date",
+      "01/08/80"
+    ],
+    [
+      "cv_015",
+      "birth_date",
+      "Geboren op 01-08-80 te Rouveroy."
+    ],
+    [
+      "cv_021",
+      "nationality",
+      "Spaans"
+    ],
+    [
+      "cv_037",
+      "family",
+      "Mama van twee dochters en vlot in plannen."
+    ],
+    [
+      "cv_048",
+      "family",
+      "Dad of two sons and good at planning."
+    ],
+    [
+      "cv_057",
+      "nationality",
+      "Portugees"
+    ],
+    [
+      "cv_062",
+      "nationality",
+      "Portuguese"
+    ],
+    [
+      "cv_066",
+      "family",
+      "Dad of two sons and good at planning."
+    ],
+    [
+      "cv_081",
+      "union",
+      "Syndicaal afgevaardigde (BBTK)"
+    ],
+    [
+      "cv_082",
+      "family",
+      "Mum of two daughters and good at planning."
+    ],
+    [
+      "cv_086",
+      "family",
+      "Dad of two sons and good at planning."
+    ],
+    [
+      "cv_110",
+      "nationality",
+      "Romanian"
+    ],
+    [
+      "cv_119",
+      "family",
+      "Mama van twee dochters en vlot in plannen."
+    ],
+    [
+      "cv_152",
+      "birth_date",
+      "2000-07-19"
+    ],
+    [
+      "cv_164",
+      "marital_status",
+      "In a civil partnership"
+    ],
+    [
+      "cv_184",
+      "family",
+      "Mum of two daughters and good at planning."
+    ],
+    [
+      "cv_189",
+      "nationality",
+      "Roemeens"
+    ],
+    [
+      "cv_194",
+      "family",
+      "Dad of two sons and good at planning."
+    ]
+  ]
+}
