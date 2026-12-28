@@ -1,0 +1,396 @@
+{
+  "cv_001": {
+    "error": null,
+    "truth": [
+      "Outlook",
+      "Python",
+      "Veiligheidsvoorschriften",
+      "Heftruckcertificaat",
+      "Word"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "Outlook",
+        "Word"
+      ],
+      "soft": [
+        "Oog voor detail",
+        "Initiatief"
+      ],
+      "title": "Bachelor Toegepaste Informatica",
+      "found": [
+        "Outlook",
+        "Python",
+        "Word"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "Outlook",
+        "Word",
+        "CRM"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "Bachelor Toegepaste Informatica",
+      "found": [
+        "Outlook",
+        "Python",
+        "Word"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_002": {
+    "error": null,
+    "truth": [
+      "Excel",
+      "Word",
+      "Forklift licence",
+      "Safety procedures"
+    ],
+    "orig": {
+      "hard": [
+        "Excel",
+        "Word",
+        "Forklift licence"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "Maintenance technician",
+      "found": [
+        "Excel",
+        "Word",
+        "Forklift licence"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Excel",
+        "Word",
+        "Forklift licence"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "Maintenance technician",
+      "found": [
+        "Excel",
+        "Word",
+        "Forklift licence"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_003": {
+    "error": null,
+    "truth": [
+      "Power BI",
+      "Word",
+      "SAP",
+      "Heftruckcertificaat",
+      "Veiligheidsvoorschriften"
+    ],
+    "orig": {
+      "hard": [
+        "Power BI",
+        "SAP",
+        "Word"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "Gemotiveerde medewerker",
+      "found": [
+        "Power BI",
+        "Word",
+        "SAP"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Power BI",
+        "Word",
+        "SAP"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "Gemotiveerde medewerker",
+      "found": [
+        "Power BI",
+        "Word",
+        "SAP"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_004": {
+    "error": null,
+    "truth": [
+      "Safety procedures",
+      "SQL",
+      "SAP"
+    ],
+    "orig": {
+      "hard": [
+        "SQL",
+        "CRM",
+        "SAP"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative"
+      ],
+      "title": "",
+      "found": [
+        "SQL",
+        "SAP"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SQL",
+        "CRM",
+        "SAP"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative"
+      ],
+      "title": "",
+      "found": [
+        "SQL",
+        "SAP"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_005": {
+    "error": null,
+    "truth": [
+      "Power BI",
+      "SAP",
+      "Klantgericht werken"
+    ],
+    "orig": {
+      "hard": [
+        "Power BI",
+        "SAP",
+        "Klantgericht werken"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "Boekhoudkundig assistent",
+      "found": [
+        "Power BI",
+        "SAP",
+        "Klantgericht werken"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Power BI",
+        "SAP"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief",
+        "Klantgericht werken"
+      ],
+      "title": "",
+      "found": [
+        "Power BI",
+        "SAP",
+        "Klantgericht werken"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_006": {
+    "error": null,
+    "truth": [
+      "Planning",
+      "SAP",
+      "Teamwork",
+      "Outlook",
+      "SQL",
+      "Excel"
+    ],
+    "orig": {
+      "hard": [
+        "SQL",
+        "SAP",
+        "Outlook",
+        "Excel"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Planning",
+        "Teamwork"
+      ],
+      "title": "Accounting assistant",
+      "found": [
+        "Planning",
+        "SAP",
+        "Teamwork",
+        "Outlook",
+        "SQL",
+        "Excel"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SQL",
+        "SAP",
+        "Outlook",
+        "Excel"
+      ],
+      "soft": [
+        "Eye for detail",
+        "Initiative",
+        "Planning",
+        "Teamwork"
+      ],
+      "title": "",
+      "found": [
+        "Planning",
+        "SAP",
+        "Teamwork",
+        "Outlook",
+        "SQL",
+        "Excel"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_007": {
+    "error": null,
+    "truth": [
+      "Heftruckcertificaat",
+      "Teamwerk",
+      "Veiligheidsvoorschriften"
+    ],
+    "orig": {
+      "hard": [
+        "Bachelor Toegepaste Informatica",
+        "Technisch secundair Elektromechanica",
+        "Heftruckcertificaat"
+      ],
+      "soft": [
+        "Teamwerk"
+      ],
+      "title": "",
+      "found": [
+        "Heftruckcertificaat",
+        "Teamwerk"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Bachelor Toegepaste Informatica",
+        "Technisch secundair Elektromechanica",
+        "Heftruckcertificaat"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief",
+        "Teamwerk"
+      ],
+      "title": "",
+      "found": [
+        "Heftruckcertificaat",
+        "Teamwerk"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_008": {
+    "error": null,
+    "truth": [
+      "Teamwork",
+      "Forklift licence",
+      "Excel",
+      "Power BI"
+    ],
+    "orig": {
+      "hard": [
+        "Excel",
+        "Power BI"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Teamwork"
+      ],
+      "title": "Warehouse operator",
+      "found": [
+        "Teamwork",
+        "Excel",
+        "Power BI"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Excel",
+        "Power BI",
+        "Dutch",
+        "French",
+        "English"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Teamwork"
+      ],
+      "title": "Warehouse operator",
+      "found": [
+        "Teamwork",
+        "Excel",
+        "Power BI"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  }
+}

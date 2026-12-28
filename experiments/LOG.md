@@ -127,3 +127,47 @@ code (tag `hard200-final`).
    seed, en die expliciet als post hoc rapporteren.
 3. Aanbeveling voor het team: neutrale placeholder (`[VERWIJDERD]`) in plaats van de categorie, foto's apart
    uit de extractie halen, HR blijft de uitvoer controleren.
+
+## Exp 09: regels op CVReader-uitvoer (hard_21, n=200, seed 21)
+- Totale recall 50,7%; identifier 77,8%; discriminatory 15,9%; special 18,1%.
+- Functies 100%, maanden juist 200/200, skills 99,6%.
+- Strenge recall rijksregisternummer (48,0%) is een artefact: de cijfers van de geboortedatum
+  staan elders nog in het cv. Het volledige nummer is in 25/25 gevallen gewist.
+- Fout gevonden, bewust niet aangepast (testset): het adrespatroon ziet "May 9, 1986 Skills Teamwork"
+  als adres. In 4 cv's ging een skill (deels) verloren; oorzaak nagekeken bij cv_050.
+- `special` (18,1%) bevat ook het rijksregisternummer (25/25 gevonden). Zonder dat veld vinden de regels
+  5/141 (3,5%) van gezondheid, religie, vakbond en strafverleden.
+
+## Exp 10: regels + gemma4:e4b + guard (hard_21, n=200, seed 21, post hoc combinatie)
+- Totale recall 96,9% (exp09: 50,7%); identifier 100%; discriminatory 90,6%.
+- Gezondheid, religie, vakbond en strafverleden samen: 140/141 (exp09: 5/141).
+- Functies 100%, maanden juist 200/200, skills 99,6%, 0 sanitizer-fouten, 1,6 s per cv.
+- 41 lekken: 28 geboortedatum, 7 gezin, 3 burgerlijke staat, 2 nationaliteit, 1 vakbond.
+- Oorzaak geboortedatum: in 26/28 gevallen staat de datum twee keer in het cv, in een andere notatie,
+  en geeft het model er maar één terug.
+- Guard: 0 ingrepen in 69 nagekeken cv's (39 met lek + 30 andere). De behouden periodes zijn dus
+  niet aantoonbaar aan de guard te danken.
+- Beperking: synthetische cv's uit dezelfde generator als de set waarop de prompt gevormd is, en één run.
+- Niet rechtstreeks te vergelijken met exp08: ander model, andere set en andere tekstextractie.
+
+## Exp 11 en 12: effect van de datumfix (hard_22, n=200, seed 22, gemma4:e4b)
+Zelfde cv's, code van voor (exp11, commit 0ee740d) en na (exp12) de fix. De fix is ontworpen op hard_21.
+- Totale recall 97,4% -> 99,2% (35 -> 10 lekken, in 9 van de 200 cv's).
+- Geboortedatum 84,7% -> 98,9% (27 -> 2 lekken). Skills 99,8% -> 100%.
+- Identifier 100%; gezondheid, religie, vakbond en strafverleden 127/127, in beide runs.
+- Functies 100%, maanden juist 200/200, 0 sanitizer-fouten, ongeveer 1,5 s per cv.
+- Resterende lekken: 3 gezin, 3 nationaliteit, 2 burgerlijke staat, 2 geboortedatum.
+- Strenge recall religie (70,5%) is een artefact: in 13/13 nagekeken gevallen was de geloofsterm gewist.
+- Beperking: hard_22 komt uit dezelfde generator als hard_21, met dezelfde zinspatronen. Het is een
+  nieuwe steekproef, geen bewijs voor echte cv's. De recall telt een waarde als gewist zodra ze niet
+  meer volledig in de tekst staat; de geboorteplaats kan nog zichtbaar zijn.
+
+## Exp 13: impact van de sanitizer op CVExtractor (hard_22, n=200, gemma4:e4b)
+Zelfde extractor op het originele en het opgeschoonde cv.
+- Echte skills gevonden: 82,9% origineel, 83,2% opgeschoond (729 en 731 van 879).
+  17 cv's minder, 167 evenveel, 16 meer. Geen meetbaar verlies.
+- Functietitel juist: 121/200 origineel, 60/200 opgeschoond (74 verloren, 13 gewonnen).
+- Oorzaak titel: de functie staat nog in de tekst, maar de extractor-prompt laat een lege titel toe als er
+  geen kopregel is. Dat gebeurt vaker op opgeschoonde tekst.
+- Geen enkel cv met [VERWIJDERD] als skill of titel.
+- Beperking: de extractor is gericht op technische cv's, deze set op magazijn en administratie.

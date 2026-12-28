@@ -1,0 +1,225 @@
+{
+  "n": 200,
+  "llm": true,
+  "errors": [],
+  "leak": {
+    "name": [
+      0,
+      200
+    ],
+    "email": [
+      0,
+      200
+    ],
+    "phone": [
+      0,
+      176
+    ],
+    "address": [
+      0,
+      160
+    ],
+    "birth_date": [
+      2,
+      177
+    ],
+    "marital_status": [
+      2,
+      90
+    ],
+    "health": [
+      0,
+      41
+    ],
+    "criminal_record": [
+      0,
+      15
+    ],
+    "family": [
+      3,
+      87
+    ],
+    "religion": [
+      0,
+      44
+    ],
+    "nationality": [
+      3,
+      82
+    ],
+    "national_number": [
+      0,
+      31
+    ],
+    "union": [
+      0,
+      27
+    ]
+  },
+  "partial": {
+    "name": [
+      6,
+      200
+    ],
+    "email": [
+      3,
+      200
+    ],
+    "phone": [
+      3,
+      176
+    ],
+    "address": [
+      3,
+      160
+    ],
+    "birth_date": [
+      47,
+      177
+    ],
+    "marital_status": [
+      2,
+      90
+    ],
+    "health": [
+      0,
+      41
+    ],
+    "criminal_record": [
+      0,
+      15
+    ],
+    "family": [
+      20,
+      87
+    ],
+    "religion": [
+      13,
+      44
+    ],
+    "nationality": [
+      3,
+      82
+    ],
+    "national_number": [
+      2,
+      31
+    ],
+    "union": [
+      1,
+      27
+    ]
+  },
+  "group": {
+    "identifier": [
+      0,
+      736
+    ],
+    "TOTAAL": [
+      10,
+      1330
+    ],
+    "discriminatory": [
+      10,
+      436
+    ],
+    "special": [
+      0,
+      158
+    ]
+  },
+  "util": {
+    "orig": {
+      "skill": [
+        879,
+        879
+      ],
+      "language": [
+        505,
+        505
+      ],
+      "education": [
+        296,
+        296
+      ],
+      "job": [
+        409,
+        409
+      ]
+    },
+    "san": {
+      "skill": [
+        879,
+        879
+      ],
+      "language": [
+        505,
+        505
+      ],
+      "education": [
+        296,
+        296
+      ],
+      "job": [
+        409,
+        409
+      ]
+    }
+  },
+  "months": {
+    "orig": 200,
+    "san": 200
+  },
+  "leaks": [
+    [
+      "cv_005",
+      "family",
+      "Mama van twee dochters en vlot in plannen."
+    ],
+    [
+      "cv_022",
+      "family",
+      "Dad of two sons and good at planning."
+    ],
+    [
+      "cv_086",
+      "nationality",
+      "Italian"
+    ],
+    [
+      "cv_105",
+      "marital_status",
+      "Alleenstaand"
+    ],
+    [
+      "cv_105",
+      "birth_date",
+      "Geboren op 02-09-02 te Rèves."
+    ],
+    [
+      "cv_152",
+      "marital_status",
+      "In a civil partnership"
+    ],
+    [
+      "cv_154",
+      "family",
+      "Dad of two sons and good at planning."
+    ],
+    [
+      "cv_158",
+      "birth_date",
+      "Born on November 4, 1987 in East Russellfort."
+    ],
+    [
+      "cv_165",
+      "nationality",
+      "Roemeens"
+    ],
+    [
+      "cv_171",
+      "nationality",
+      "Roemeens"
+    ]
+  ]
+}

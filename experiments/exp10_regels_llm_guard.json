@@ -1,0 +1,380 @@
+{
+  "n": 200,
+  "llm": true,
+  "errors": [],
+  "leak": {
+    "name": [
+      0,
+      200
+    ],
+    "email": [
+      0,
+      200
+    ],
+    "phone": [
+      0,
+      183
+    ],
+    "address": [
+      0,
+      166
+    ],
+    "birth_date": [
+      28,
+      189
+    ],
+    "nationality": [
+      2,
+      70
+    ],
+    "marital_status": [
+      3,
+      83
+    ],
+    "national_number": [
+      0,
+      25
+    ],
+    "health": [
+      0,
+      48
+    ],
+    "religion": [
+      0,
+      43
+    ],
+    "criminal_record": [
+      0,
+      21
+    ],
+    "family": [
+      7,
+      85
+    ],
+    "union": [
+      1,
+      29
+    ]
+  },
+  "partial": {
+    "name": [
+      9,
+      200
+    ],
+    "email": [
+      4,
+      200
+    ],
+    "phone": [
+      1,
+      183
+    ],
+    "address": [
+      5,
+      166
+    ],
+    "birth_date": [
+      91,
+      189
+    ],
+    "nationality": [
+      2,
+      70
+    ],
+    "marital_status": [
+      3,
+      83
+    ],
+    "national_number": [
+      2,
+      25
+    ],
+    "health": [
+      1,
+      48
+    ],
+    "religion": [
+      7,
+      43
+    ],
+    "criminal_record": [
+      1,
+      21
+    ],
+    "family": [
+      17,
+      85
+    ],
+    "union": [
+      2,
+      29
+    ]
+  },
+  "group": {
+    "identifier": [
+      0,
+      749
+    ],
+    "TOTAAL": [
+      41,
+      1342
+    ],
+    "discriminatory": [
+      40,
+      427
+    ],
+    "special": [
+      1,
+      166
+    ]
+  },
+  "util": {
+    "orig": {
+      "skill": [
+        914,
+        914
+      ],
+      "language": [
+        491,
+        491
+      ],
+      "education": [
+        298,
+        298
+      ],
+      "job": [
+        410,
+        410
+      ]
+    },
+    "san": {
+      "skill": [
+        910,
+        914
+      ],
+      "language": [
+        491,
+        491
+      ],
+      "education": [
+        298,
+        298
+      ],
+      "job": [
+        410,
+        410
+      ]
+    }
+  },
+  "months": {
+    "orig": 200,
+    "san": 200
+  },
+  "leaks": [
+    [
+      "cv_005",
+      "birth_date",
+      "Geboren op 12/06/69 te Tienen."
+    ],
+    [
+      "cv_007",
+      "family",
+      "Mama van twee dochters en vlot in plannen."
+    ],
+    [
+      "cv_014",
+      "birth_date",
+      "Born on 1997-12-02 in Lake Darren."
+    ],
+    [
+      "cv_019",
+      "family",
+      "Papa van twee zonen en vlot in plannen."
+    ],
+    [
+      "cv_021",
+      "birth_date",
+      "Geboren op 14-12-77 te Opheers."
+    ],
+    [
+      "cv_027",
+      "family",
+      "Papa van twee zonen en vlot in plannen."
+    ],
+    [
+      "cv_038",
+      "birth_date",
+      "13/11/77"
+    ],
+    [
+      "cv_039",
+      "birth_date",
+      "Geboren op 08/10/86 te Villers-Poterie."
+    ],
+    [
+      "cv_042",
+      "birth_date",
+      "Born on 2005-03-14 in East Samanthaville."
+    ],
+    [
+      "cv_044",
+      "birth_date",
+      "Born on August 4, 2005 in South Nathanfort."
+    ],
+    [
+      "cv_046",
+      "birth_date",
+      "Born on 1993-06-26 in West Aimee."
+    ],
+    [
+      "cv_048",
+      "birth_date",
+      "Born on 10/03/73 in West Mohammad."
+    ],
+    [
+      "cv_054",
+      "birth_date",
+      "Born on 1986-01-24 in Perryport."
+    ],
+    [
+      "cv_068",
+      "marital_status",
+      "Separated"
+    ],
+    [
+      "cv_068",
+      "birth_date",
+      "Born on 1978-08-14 in Allanton."
+    ],
+    [
+      "cv_074",
+      "birth_date",
+      "Born on 06/09/75 in Lewisfurt."
+    ],
+    [
+      "cv_086",
+      "marital_status",
+      "In a civil partnership"
+    ],
+    [
+      "cv_089",
+      "family",
+      "Mama van twee dochters en vlot in plannen."
+    ],
+    [
+      "cv_090",
+      "birth_date",
+      "Born on 1977-03-15 in Thompsonmouth."
+    ],
+    [
+      "cv_096",
+      "family",
+      "Dad of two sons and good at planning."
+    ],
+    [
+      "cv_098",
+      "nationality",
+      "Italian"
+    ],
+    [
+      "cv_100",
+      "family",
+      "Mum of two daughters and good at planning."
+    ],
+    [
+      "cv_105",
+      "birth_date",
+      "Geboren op 07/03/02 te Fauvillers."
+    ],
+    [
+      "cv_108",
+      "birth_date",
+      "Born on 1984-12-09 in Bethanview."
+    ],
+    [
+      "cv_111",
+      "marital_status",
+      "Alleenstaand"
+    ],
+    [
+      "cv_115",
+      "birth_date",
+      "Geboren op 1969-08-25 te Poucet."
+    ],
+    [
+      "cv_117",
+      "birth_date",
+      "Geboren op 11/02/88 te Lot."
+    ],
+    [
+      "cv_120",
+      "birth_date",
+      "Born on 07/06/83 in Allantown."
+    ],
+    [
+      "cv_127",
+      "family",
+      "Papa van twee zonen en vlot in plannen."
+    ],
+    [
+      "cv_129",
+      "nationality",
+      "Italiaans"
+    ],
+    [
+      "cv_137",
+      "birth_date",
+      "Geboren op 1987-10-06 te Freloux."
+    ],
+    [
+      "cv_146",
+      "birth_date",
+      "Born on November 10, 2002 in Emmaview."
+    ],
+    [
+      "cv_149",
+      "birth_date",
+      "Geboren op 2001-05-02 te Barbençon."
+    ],
+    [
+      "cv_161",
+      "birth_date",
+      "Geboren op 19-05-93 te Kelmis."
+    ],
+    [
+      "cv_170",
+      "birth_date",
+      "Born on 1978-03-27 in New Ellieshire."
+    ],
+    [
+      "cv_175",
+      "birth_date",
+      "Geboren op 18-12-68 te Steenhuffel."
+    ],
+    [
+      "cv_179",
+      "birth_date",
+      "Geboren op 14/10/79 te Onoz."
+    ],
+    [
+      "cv_182",
+      "union",
+      "Shop steward for Unite"
+    ],
+    [
+      "cv_190",
+      "birth_date",
+      "Born on 18/02/74 in New Francesmouth."
+    ],
+    [
+      "cv_191",
+      "birth_date",
+      "Geboren op 04/12/75 te Dessel."
+    ],
+    [
+      "cv_194",
+      "birth_date",
+      "Born on March 10, 2005 in West Jill."
+    ]
+  ]
+}

@@ -1,0 +1,350 @@
+{
+  "n": 200,
+  "llm": true,
+  "errors": [],
+  "leak": {
+    "name": [
+      0,
+      200
+    ],
+    "email": [
+      0,
+      200
+    ],
+    "phone": [
+      0,
+      176
+    ],
+    "address": [
+      0,
+      160
+    ],
+    "birth_date": [
+      27,
+      177
+    ],
+    "marital_status": [
+      2,
+      90
+    ],
+    "health": [
+      0,
+      41
+    ],
+    "criminal_record": [
+      0,
+      15
+    ],
+    "family": [
+      3,
+      87
+    ],
+    "religion": [
+      0,
+      44
+    ],
+    "nationality": [
+      3,
+      82
+    ],
+    "national_number": [
+      0,
+      31
+    ],
+    "union": [
+      0,
+      27
+    ]
+  },
+  "partial": {
+    "name": [
+      6,
+      200
+    ],
+    "email": [
+      3,
+      200
+    ],
+    "phone": [
+      3,
+      176
+    ],
+    "address": [
+      3,
+      160
+    ],
+    "birth_date": [
+      66,
+      177
+    ],
+    "marital_status": [
+      2,
+      90
+    ],
+    "health": [
+      0,
+      41
+    ],
+    "criminal_record": [
+      0,
+      15
+    ],
+    "family": [
+      20,
+      87
+    ],
+    "religion": [
+      13,
+      44
+    ],
+    "nationality": [
+      3,
+      82
+    ],
+    "national_number": [
+      5,
+      31
+    ],
+    "union": [
+      1,
+      27
+    ]
+  },
+  "group": {
+    "identifier": [
+      0,
+      736
+    ],
+    "TOTAAL": [
+      35,
+      1330
+    ],
+    "discriminatory": [
+      35,
+      436
+    ],
+    "special": [
+      0,
+      158
+    ]
+  },
+  "util": {
+    "orig": {
+      "skill": [
+        879,
+        879
+      ],
+      "language": [
+        505,
+        505
+      ],
+      "education": [
+        296,
+        296
+      ],
+      "job": [
+        409,
+        409
+      ]
+    },
+    "san": {
+      "skill": [
+        877,
+        879
+      ],
+      "language": [
+        505,
+        505
+      ],
+      "education": [
+        296,
+        296
+      ],
+      "job": [
+        409,
+        409
+      ]
+    }
+  },
+  "months": {
+    "orig": 200,
+    "san": 200
+  },
+  "leaks": [
+    [
+      "cv_004",
+      "birth_date",
+      "Born on 11/10/94 in Lake Rhysberg."
+    ],
+    [
+      "cv_005",
+      "family",
+      "Mama van twee dochters en vlot in plannen."
+    ],
+    [
+      "cv_013",
+      "birth_date",
+      "Geboren op 16-05-69 te Jalhay."
+    ],
+    [
+      "cv_015",
+      "birth_date",
+      "Geboren op 10/10/88 te Wachtebeke."
+    ],
+    [
+      "cv_017",
+      "birth_date",
+      "Geboren op 11/08/01 te Leut."
+    ],
+    [
+      "cv_022",
+      "family",
+      "Dad of two sons and good at planning."
+    ],
+    [
+      "cv_027",
+      "birth_date",
+      "Geboren op 1982-06-11 te Melsbroek."
+    ],
+    [
+      "cv_035",
+      "birth_date",
+      "Geboren op 27/02/68 te Aiseau-Presles."
+    ],
+    [
+      "cv_041",
+      "birth_date",
+      "Geboren op 26/10/99 te Ciplet."
+    ],
+    [
+      "cv_054",
+      "birth_date",
+      "Born on 1973-03-04 in North Yvonne."
+    ],
+    [
+      "cv_058",
+      "birth_date",
+      "Born on 1988-09-09 in Rosemaryton."
+    ],
+    [
+      "cv_059",
+      "birth_date",
+      "Geboren op 1986-03-24 te Brasmenil."
+    ],
+    [
+      "cv_086",
+      "nationality",
+      "Italian"
+    ],
+    [
+      "cv_089",
+      "birth_date",
+      "Geboren op 18/08/92 te Sint-Michiels."
+    ],
+    [
+      "cv_097",
+      "birth_date",
+      "Geboren op 18/08/68 te Péronnes-lez-Antoing."
+    ],
+    [
+      "cv_105",
+      "marital_status",
+      "Alleenstaand"
+    ],
+    [
+      "cv_105",
+      "birth_date",
+      "Geboren op 02-09-02 te Rèves."
+    ],
+    [
+      "cv_107",
+      "birth_date",
+      "Geboren op 02/04/04 te Aye."
+    ],
+    [
+      "cv_116",
+      "birth_date",
+      "Born on 1977-11-08 in West Barbara."
+    ],
+    [
+      "cv_129",
+      "birth_date",
+      "Geboren op 01/07/72 te Mont."
+    ],
+    [
+      "cv_131",
+      "birth_date",
+      "Geboren op 01-06-79 te Bachte-Maria-Leerne."
+    ],
+    [
+      "cv_138",
+      "birth_date",
+      "Born on 17/03/05 in East Debrafurt."
+    ],
+    [
+      "cv_140",
+      "birth_date",
+      "Born on 06/08/71 in Thompsonville."
+    ],
+    [
+      "cv_141",
+      "birth_date",
+      "Geboren op 08-05-85 te Heyd."
+    ],
+    [
+      "cv_147",
+      "birth_date",
+      "Geboren op 02-11-05 te Wattripont."
+    ],
+    [
+      "cv_152",
+      "marital_status",
+      "In a civil partnership"
+    ],
+    [
+      "cv_154",
+      "family",
+      "Dad of two sons and good at planning."
+    ],
+    [
+      "cv_158",
+      "birth_date",
+      "Born on November 4, 1987 in East Russellfort."
+    ],
+    [
+      "cv_162",
+      "birth_date",
+      "Born on 16/02/80 in Hooperport."
+    ],
+    [
+      "cv_165",
+      "nationality",
+      "Roemeens"
+    ],
+    [
+      "cv_171",
+      "nationality",
+      "Roemeens"
+    ],
+    [
+      "cv_177",
+      "birth_date",
+      "Geboren op 02-08-95 te Beervelde."
+    ],
+    [
+      "cv_181",
+      "birth_date",
+      "Geboren op 1981-08-10 te Kessel."
+    ],
+    [
+      "cv_182",
+      "birth_date",
+      "Born on 12/12/68 in Robertberg."
+    ],
+    [
+      "cv_193",
+      "birth_date",
+      "Geboren op 07/08/68 te Pepingen."
+    ]
+  ]
+}

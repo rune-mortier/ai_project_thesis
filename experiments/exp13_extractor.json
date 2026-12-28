@@ -1,0 +1,10343 @@
+{
+  "cv_001": {
+    "error": null,
+    "truth": [
+      "Python",
+      "SAP",
+      "SQL",
+      "Word"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "SAP",
+        "SQL",
+        "Word"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "HR-assistent",
+      "found": [
+        "Python",
+        "SAP",
+        "SQL",
+        "Word"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "SAP",
+        "SQL",
+        "Word"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "HR-assistent",
+      "found": [
+        "Python",
+        "SAP",
+        "SQL",
+        "Word"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_002": {
+    "error": null,
+    "truth": [
+      "Power BI",
+      "Safety procedures",
+      "SQL"
+    ],
+    "orig": {
+      "hard": [
+        "Power BI",
+        "SQL",
+        "German",
+        "Dutch",
+        "English"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "",
+      "found": [
+        "Power BI",
+        "SQL"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Power BI",
+        "SQL"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "Warehouse operator",
+      "found": [
+        "Power BI",
+        "SQL"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_003": {
+    "error": null,
+    "truth": [
+      "Teamwerk",
+      "Excel",
+      "Word"
+    ],
+    "orig": {
+      "hard": [
+        "Excel",
+        "Word",
+        "CRM"
+      ],
+      "soft": [
+        "Teamwerk",
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "N/A",
+      "found": [
+        "Teamwerk",
+        "Excel",
+        "Word"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Excel",
+        "Word",
+        "CRM"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief",
+        "Teamwerk"
+      ],
+      "title": "HR-assistent",
+      "found": [
+        "Teamwerk",
+        "Excel",
+        "Word"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_004": {
+    "error": null,
+    "truth": [
+      "Customer focus",
+      "Outlook",
+      "Forklift licence",
+      "Excel",
+      "SQL",
+      "Word"
+    ],
+    "orig": {
+      "hard": [
+        "SQL",
+        "Excel",
+        "Outlook",
+        "Word"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Customer focus"
+      ],
+      "title": "HR assistant",
+      "found": [
+        "Customer focus",
+        "Outlook",
+        "Excel",
+        "SQL",
+        "Word"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SQL",
+        "Excel",
+        "Outlook",
+        "Word"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative",
+        "Customer focus"
+      ],
+      "title": "Motivated employee",
+      "found": [
+        "Customer focus",
+        "Outlook",
+        "Excel",
+        "SQL",
+        "Word"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_005": {
+    "error": null,
+    "truth": [
+      "Heftruckcertificaat",
+      "Power BI",
+      "Outlook",
+      "Teamwerk",
+      "Klantgericht werken"
+    ],
+    "orig": {
+      "hard": [
+        "Power BI",
+        "Outlook",
+        "CRM"
+      ],
+      "soft": [
+        "Initiatief",
+        "Oog voor detail",
+        "Teamwerk",
+        "Klantgericht werken"
+      ],
+      "title": "",
+      "found": [
+        "Power BI",
+        "Outlook",
+        "Teamwerk",
+        "Klantgericht werken"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Power BI",
+        "Outlook",
+        "CRM",
+        "Heftruckcertificaat"
+      ],
+      "soft": [
+        "Oog voor detail",
+        "Initiatief",
+        "Teamwerk",
+        "Klantgericht werken"
+      ],
+      "title": "N/A",
+      "found": [
+        "Heftruckcertificaat",
+        "Power BI",
+        "Outlook",
+        "Teamwerk",
+        "Klantgericht werken"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_006": {
+    "error": null,
+    "truth": [
+      "Python",
+      "Safety procedures",
+      "Teamwork",
+      "Power BI"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "Power BI",
+        "Forklift"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Teamwork"
+      ],
+      "title": "Warehouse operator",
+      "found": [
+        "Python",
+        "Teamwork",
+        "Power BI"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "Power BI"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Teamwork"
+      ],
+      "title": "",
+      "found": [
+        "Python",
+        "Teamwork",
+        "Power BI"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_007": {
+    "error": null,
+    "truth": [
+      "Klantgericht werken",
+      "SQL",
+      "Python",
+      "Word"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "SQL",
+        "Word"
+      ],
+      "soft": [
+        "Oog voor detail",
+        "Initiatief",
+        "Klantgericht werken"
+      ],
+      "title": "",
+      "found": [
+        "Klantgericht werken",
+        "SQL",
+        "Python",
+        "Word"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "SQL",
+        "Word"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief",
+        "Klantgericht werken"
+      ],
+      "title": "N/A",
+      "found": [
+        "Klantgericht werken",
+        "SQL",
+        "Python",
+        "Word"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_008": {
+    "error": null,
+    "truth": [
+      "SAP",
+      "Planning",
+      "Outlook",
+      "Teamwork",
+      "Python",
+      "Power BI"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "Power BI",
+        "SAP",
+        "Outlook"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Teamwork"
+      ],
+      "title": "",
+      "found": [
+        "SAP",
+        "Outlook",
+        "Teamwork",
+        "Python",
+        "Power BI"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SAP",
+        "Python",
+        "Power BI",
+        "Outlook"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Teamwork"
+      ],
+      "title": "Warehouse operator",
+      "found": [
+        "SAP",
+        "Outlook",
+        "Teamwork",
+        "Python",
+        "Power BI"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_009": {
+    "error": null,
+    "truth": [
+      "Teamwerk",
+      "Excel",
+      "Planning",
+      "Power BI",
+      "Klantgericht werken",
+      "SQL"
+    ],
+    "orig": {
+      "hard": [
+        "Power BI",
+        "SQL",
+        "Excel",
+        "CRM"
+      ],
+      "soft": [
+        "Teamwerk",
+        "Klantgericht werken",
+        "Initiatief",
+        "Oog voor detail"
+      ],
+      "title": "N/A",
+      "found": [
+        "Teamwerk",
+        "Excel",
+        "Power BI",
+        "Klantgericht werken",
+        "SQL"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Power BI",
+        "SQL",
+        "Excel"
+      ],
+      "soft": [
+        "Teamwerk",
+        "Planning",
+        "Klantgericht werken",
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "Gemotiveerde medewerker",
+      "found": [
+        "Teamwerk",
+        "Excel",
+        "Planning",
+        "Power BI",
+        "Klantgericht werken",
+        "SQL"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_010": {
+    "error": null,
+    "truth": [
+      "Excel",
+      "Customer focus",
+      "Teamwork",
+      "SAP",
+      "Forklift licence"
+    ],
+    "orig": {
+      "hard": [
+        "Excel",
+        "SAP"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Customer focus",
+        "Teamwork"
+      ],
+      "title": "Accounting assistant",
+      "found": [
+        "Excel",
+        "Customer focus",
+        "Teamwork",
+        "SAP"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SAP",
+        "Excel"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative",
+        "Customer focus",
+        "Teamwork"
+      ],
+      "title": "",
+      "found": [
+        "Excel",
+        "Customer focus",
+        "Teamwork",
+        "SAP"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_011": {
+    "error": null,
+    "truth": [
+      "Excel",
+      "Outlook",
+      "Python",
+      "Power BI",
+      "Heftruckcertificaat",
+      "Planning"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "Power BI",
+        "Excel",
+        "Outlook",
+        "Heftruckcertificaat",
+        "Planning"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "",
+      "found": [
+        "Excel",
+        "Outlook",
+        "Python",
+        "Power BI",
+        "Heftruckcertificaat",
+        "Planning"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "Power BI",
+        "Excel",
+        "Outlook",
+        "Heftruckcertificaat",
+        "Heftruck",
+        "Planning"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "N/A",
+      "found": [
+        "Excel",
+        "Outlook",
+        "Python",
+        "Power BI",
+        "Heftruckcertificaat",
+        "Planning"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_012": {
+    "error": null,
+    "truth": [
+      "Forklift licence",
+      "Safety procedures",
+      "Planning",
+      "Python",
+      "SQL",
+      "Outlook"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "SQL",
+        "Outlook"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Planning"
+      ],
+      "title": "Accounting assistant",
+      "found": [
+        "Planning",
+        "Python",
+        "SQL",
+        "Outlook"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "SQL",
+        "Outlook"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative",
+        "Planning"
+      ],
+      "title": "",
+      "found": [
+        "Planning",
+        "Python",
+        "SQL",
+        "Outlook"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_013": {
+    "error": null,
+    "truth": [
+      "Excel",
+      "SAP",
+      "Heftruckcertificaat",
+      "Planning",
+      "SQL"
+    ],
+    "orig": {
+      "hard": [
+        "Excel",
+        "SAP",
+        "SQL",
+        "Planning"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "N/A",
+      "found": [
+        "Excel",
+        "SAP",
+        "Planning",
+        "SQL"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Excel",
+        "SAP",
+        "SQL",
+        "Planning"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "N/A",
+      "found": [
+        "Excel",
+        "SAP",
+        "Planning",
+        "SQL"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_014": {
+    "error": null,
+    "truth": [
+      "Teamwork",
+      "Customer focus",
+      "Outlook",
+      "Forklift licence",
+      "Word",
+      "Planning"
+    ],
+    "orig": {
+      "hard": [
+        "English",
+        "Dutch",
+        "Word"
+      ],
+      "soft": [
+        "Teamwork",
+        "Customer focus",
+        "Initiative",
+        "Eye for detail"
+      ],
+      "title": "Customer service agent",
+      "found": [
+        "Teamwork",
+        "Customer focus",
+        "Word"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "English",
+        "Dutch",
+        "Word"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Teamwork",
+        "Customer focus"
+      ],
+      "title": "",
+      "found": [
+        "Teamwork",
+        "Customer focus",
+        "Word"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_015": {
+    "error": null,
+    "truth": [
+      "Excel",
+      "Planning",
+      "Veiligheidsvoorschriften",
+      "SAP"
+    ],
+    "orig": {
+      "hard": [
+        "SAP",
+        "CRM",
+        "Excel"
+      ],
+      "soft": [
+        "Gemotiveerde medewerker",
+        "Oog voor detail",
+        "Initiatief"
+      ],
+      "title": "Klantendienstmedewerker",
+      "found": [
+        "Excel",
+        "SAP"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SAP",
+        "Excel",
+        "CRM"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief",
+        "Gemotiveerde medewerker"
+      ],
+      "title": "Klantendienstmedewerker",
+      "found": [
+        "Excel",
+        "SAP"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_016": {
+    "error": null,
+    "truth": [
+      "Planning",
+      "Teamwork",
+      "Forklift licence",
+      "Excel",
+      "SAP",
+      "Power BI"
+    ],
+    "orig": {
+      "hard": [
+        "Excel",
+        "SAP",
+        "Power BI",
+        "Forklift licence"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative",
+        "Teamwork"
+      ],
+      "title": "Maintenance technician",
+      "found": [
+        "Teamwork",
+        "Forklift licence",
+        "Excel",
+        "SAP",
+        "Power BI"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Excel",
+        "SAP",
+        "Power BI"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Teamwork"
+      ],
+      "title": "",
+      "found": [
+        "Teamwork",
+        "Excel",
+        "SAP",
+        "Power BI"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_017": {
+    "error": null,
+    "truth": [
+      "Heftruckcertificaat",
+      "SQL",
+      "SAP",
+      "Outlook",
+      "Veiligheidsvoorschriften",
+      "Python"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "SQL",
+        "SAP",
+        "Outlook",
+        "Heftruck"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "",
+      "found": [
+        "SQL",
+        "SAP",
+        "Outlook",
+        "Python"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "SQL",
+        "SAP",
+        "Outlook",
+        "Heftruck"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "",
+      "found": [
+        "SQL",
+        "SAP",
+        "Outlook",
+        "Python"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_018": {
+    "error": null,
+    "truth": [
+      "Outlook",
+      "Word",
+      "Planning",
+      "Teamwork",
+      "SQL"
+    ],
+    "orig": {
+      "hard": [
+        "SQL",
+        "Outlook",
+        "Word"
+      ],
+      "soft": [
+        "Eye for detail",
+        "Initiative",
+        "Teamwork"
+      ],
+      "title": "",
+      "found": [
+        "Outlook",
+        "Word",
+        "Teamwork",
+        "SQL"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SQL",
+        "Outlook",
+        "Word"
+      ],
+      "soft": [
+        "Eye for detail",
+        "Initiative",
+        "Teamwork"
+      ],
+      "title": "",
+      "found": [
+        "Outlook",
+        "Word",
+        "Teamwork",
+        "SQL"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_019": {
+    "error": null,
+    "truth": [
+      "Teamwerk",
+      "SAP",
+      "Klantgericht werken",
+      "Power BI",
+      "Excel"
+    ],
+    "orig": {
+      "hard": [
+        "SAP",
+        "Power BI",
+        "Excel"
+      ],
+      "soft": [
+        "Initiatief",
+        "Oog voor detail",
+        "Teamwerk",
+        "Klantgericht werken"
+      ],
+      "title": "Administratief medewerker",
+      "found": [
+        "Teamwerk",
+        "SAP",
+        "Klantgericht werken",
+        "Power BI",
+        "Excel"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SAP",
+        "Power BI",
+        "Excel"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief",
+        "Teamwerk",
+        "Klantgericht werken"
+      ],
+      "title": "Administratief medewerker",
+      "found": [
+        "Teamwerk",
+        "SAP",
+        "Klantgericht werken",
+        "Power BI",
+        "Excel"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_020": {
+    "error": null,
+    "truth": [
+      "SAP",
+      "Forklift licence",
+      "Outlook",
+      "Word"
+    ],
+    "orig": {
+      "hard": [
+        "SAP",
+        "Outlook",
+        "Word",
+        "CRM"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "Customer service agent",
+      "found": [
+        "SAP",
+        "Outlook",
+        "Word"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SAP",
+        "Forklift licence",
+        "Outlook",
+        "Word",
+        "CRM"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "Customer service agent",
+      "found": [
+        "SAP",
+        "Forklift licence",
+        "Outlook",
+        "Word"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_021": {
+    "error": null,
+    "truth": [
+      "Outlook",
+      "Klantgericht werken",
+      "SAP",
+      "SQL"
+    ],
+    "orig": {
+      "hard": [
+        "Outlook",
+        "SAP",
+        "SQL"
+      ],
+      "soft": [],
+      "title": "Motivated employee",
+      "found": [
+        "Outlook",
+        "SAP",
+        "SQL"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SAP",
+        "SQL",
+        "Nederlands",
+        "Duits",
+        "Frans"
+      ],
+      "soft": [
+        "Oog voor detail",
+        "Initiatief",
+        "Klantgericht werken"
+      ],
+      "title": "Gemotiveerde medewerker",
+      "found": [
+        "Klantgericht werken",
+        "SAP",
+        "SQL"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_022": {
+    "error": null,
+    "truth": [
+      "Forklift licence",
+      "Power BI",
+      "Excel",
+      "Safety procedures",
+      "Outlook"
+    ],
+    "orig": {
+      "hard": [
+        "Power BI",
+        "Excel",
+        "Outlook",
+        "CRM"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Planning",
+        "Training"
+      ],
+      "title": "",
+      "found": [
+        "Power BI",
+        "Excel",
+        "Outlook"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Power BI",
+        "Excel",
+        "Outlook",
+        "CRM"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative",
+        "planning"
+      ],
+      "title": "",
+      "found": [
+        "Power BI",
+        "Excel",
+        "Outlook"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_023": {
+    "error": null,
+    "truth": [
+      "Power BI",
+      "Klantgericht werken",
+      "Veiligheidsvoorschriften"
+    ],
+    "orig": {
+      "hard": [
+        "Power BI",
+        "Veiligheidsvoorschriften"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief",
+        "Klantgericht werken"
+      ],
+      "title": "Boekhoudkundig assistent",
+      "found": [
+        "Power BI",
+        "Klantgericht werken",
+        "Veiligheidsvoorschriften"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Power BI"
+      ],
+      "soft": [
+        "Oog voor detail",
+        "Initiatief",
+        "Klantgericht werken"
+      ],
+      "title": "N/A",
+      "found": [
+        "Power BI",
+        "Klantgericht werken"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_024": {
+    "error": null,
+    "truth": [
+      "Outlook",
+      "Excel",
+      "Safety procedures"
+    ],
+    "orig": {
+      "hard": [
+        "Outlook",
+        "Excel",
+        "Safety procedures"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "",
+      "found": [
+        "Outlook",
+        "Excel",
+        "Safety procedures"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Outlook",
+        "Excel",
+        "Safety procedures"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "",
+      "found": [
+        "Outlook",
+        "Excel",
+        "Safety procedures"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_025": {
+    "error": null,
+    "truth": [
+      "Klantgericht werken",
+      "SQL",
+      "Teamwerk"
+    ],
+    "orig": {
+      "hard": [
+        "SQL",
+        "CRM"
+      ],
+      "soft": [
+        "Oog voor detail",
+        "Initiatief",
+        "Klantgericht werken",
+        "Teamwerk"
+      ],
+      "title": "HR-assistent",
+      "found": [
+        "Klantgericht werken",
+        "SQL",
+        "Teamwerk"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SQL",
+        "CRM"
+      ],
+      "soft": [
+        "Oog voor detail",
+        "Initiatief",
+        "Klantgericht werken",
+        "Teamwerk"
+      ],
+      "title": "N/A",
+      "found": [
+        "Klantgericht werken",
+        "SQL",
+        "Teamwerk"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_026": {
+    "error": null,
+    "truth": [
+      "Customer focus",
+      "Planning",
+      "Forklift licence",
+      "Outlook",
+      "SQL",
+      "Teamwork"
+    ],
+    "orig": {
+      "hard": [
+        "SQL",
+        "Outlook"
+      ],
+      "soft": [
+        "Customer focus",
+        "Planning",
+        "Teamwork",
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "Accounting assistant",
+      "found": [
+        "Customer focus",
+        "Planning",
+        "Outlook",
+        "SQL",
+        "Teamwork"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SQL",
+        "Outlook"
+      ],
+      "soft": [
+        "Customer focus",
+        "Planning",
+        "Initiative",
+        "Teamwork"
+      ],
+      "title": "",
+      "found": [
+        "Customer focus",
+        "Planning",
+        "Outlook",
+        "SQL",
+        "Teamwork"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_027": {
+    "error": null,
+    "truth": [
+      "Heftruckcertificaat",
+      "SAP",
+      "Excel",
+      "Klantgericht werken",
+      "Veiligheidsvoorschriften"
+    ],
+    "orig": {
+      "hard": [
+        "SAP",
+        "Excel",
+        "Heftruckcertificaat"
+      ],
+      "soft": [
+        "Klantgericht werken",
+        "Oog voor detail",
+        "Initiatief"
+      ],
+      "title": "N/A",
+      "found": [
+        "Heftruckcertificaat",
+        "SAP",
+        "Excel",
+        "Klantgericht werken"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SAP",
+        "Excel",
+        "Heftruckcertificaat"
+      ],
+      "soft": [
+        "Oog voor detail",
+        "Initiatief",
+        "Klantgericht werken"
+      ],
+      "title": "Gemotiveerde medewerker",
+      "found": [
+        "Heftruckcertificaat",
+        "SAP",
+        "Excel",
+        "Klantgericht werken"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_028": {
+    "error": null,
+    "truth": [
+      "Outlook",
+      "SAP",
+      "Excel",
+      "Power BI",
+      "SQL",
+      "Python"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "SQL",
+        "Power BI",
+        "Excel",
+        "SAP",
+        "Outlook"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "Warehouse operator",
+      "found": [
+        "Outlook",
+        "SAP",
+        "Excel",
+        "Power BI",
+        "SQL",
+        "Python"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "SQL",
+        "Power BI",
+        "Excel",
+        "SAP",
+        "Outlook"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "",
+      "found": [
+        "Outlook",
+        "SAP",
+        "Excel",
+        "Power BI",
+        "SQL",
+        "Python"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_029": {
+    "error": null,
+    "truth": [
+      "Word",
+      "Veiligheidsvoorschriften",
+      "Power BI"
+    ],
+    "orig": {
+      "hard": [
+        "Power BI",
+        "Word"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "HR-assistent",
+      "found": [
+        "Word",
+        "Power BI"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Power BI"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "",
+      "found": [
+        "Power BI"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_030": {
+    "error": null,
+    "truth": [
+      "Word",
+      "Customer focus",
+      "Planning",
+      "Outlook"
+    ],
+    "orig": {
+      "hard": [
+        "Word",
+        "Outlook"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Customer focus",
+        "Planning"
+      ],
+      "title": "",
+      "found": [
+        "Word",
+        "Customer focus",
+        "Planning",
+        "Outlook"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Word",
+        "Outlook"
+      ],
+      "soft": [
+        "Eye for detail",
+        "Initiative",
+        "Customer focus",
+        "Planning"
+      ],
+      "title": "",
+      "found": [
+        "Word",
+        "Customer focus",
+        "Planning",
+        "Outlook"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_031": {
+    "error": null,
+    "truth": [
+      "Teamwerk",
+      "Outlook",
+      "Excel",
+      "SQL",
+      "Heftruckcertificaat",
+      "Python"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "SQL",
+        "Outlook",
+        "Excel",
+        "CRM"
+      ],
+      "soft": [
+        "Initiatief",
+        "Oog voor detail",
+        "Teamwerk"
+      ],
+      "title": "Klantendienstmedewerker",
+      "found": [
+        "Teamwerk",
+        "Outlook",
+        "Excel",
+        "SQL",
+        "Python"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "SQL",
+        "Outlook",
+        "Excel",
+        "CRM"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief",
+        "Teamwerk"
+      ],
+      "title": "Klantendienstmedewerker",
+      "found": [
+        "Teamwerk",
+        "Outlook",
+        "Excel",
+        "SQL",
+        "Python"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_032": {
+    "error": null,
+    "truth": [
+      "SAP",
+      "Power BI",
+      "Safety procedures",
+      "Teamwork"
+    ],
+    "orig": {
+      "hard": [
+        "SAP",
+        "Power BI",
+        "French",
+        "Dutch"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Teamwork"
+      ],
+      "title": "Administrative assistant",
+      "found": [
+        "SAP",
+        "Power BI",
+        "Teamwork"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SAP",
+        "Power BI",
+        "French",
+        "Dutch"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Teamwork"
+      ],
+      "title": "N/A",
+      "found": [
+        "SAP",
+        "Power BI",
+        "Teamwork"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_033": {
+    "error": null,
+    "truth": [
+      "Word",
+      "Python",
+      "Excel",
+      "Power BI",
+      "Outlook"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "Excel",
+        "Power BI",
+        "Outlook"
+      ],
+      "soft": [
+        "Gemotiveerde medewerker",
+        "Oog voor detail",
+        "Initiatief"
+      ],
+      "title": "N/A",
+      "found": [
+        "Python",
+        "Excel",
+        "Power BI",
+        "Outlook"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "Excel",
+        "Power BI",
+        "Outlook"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "N/A",
+      "found": [
+        "Python",
+        "Excel",
+        "Power BI",
+        "Outlook"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_034": {
+    "error": null,
+    "truth": [
+      "Power BI",
+      "SQL",
+      "Planning",
+      "Forklift licence",
+      "Customer focus",
+      "Word"
+    ],
+    "orig": {
+      "hard": [
+        "Power BI",
+        "SQL",
+        "Word"
+      ],
+      "soft": [
+        "Eye for detail",
+        "Initiative",
+        "Customer focus"
+      ],
+      "title": "HR Assistant",
+      "found": [
+        "Power BI",
+        "SQL",
+        "Customer focus",
+        "Word"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Power BI",
+        "SQL",
+        "Word"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative",
+        "Customer focus"
+      ],
+      "title": "",
+      "found": [
+        "Power BI",
+        "SQL",
+        "Customer focus",
+        "Word"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_035": {
+    "error": null,
+    "truth": [
+      "Python",
+      "Teamwerk",
+      "SAP",
+      "Outlook",
+      "Klantgericht werken",
+      "Excel"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "SAP",
+        "Outlook",
+        "Excel"
+      ],
+      "soft": [],
+      "title": "",
+      "found": [
+        "Python",
+        "SAP",
+        "Outlook",
+        "Excel"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "SAP",
+        "Outlook",
+        "Excel",
+        "Heftruck"
+      ],
+      "soft": [
+        "Initiatief",
+        "Oog voor detail",
+        "Teamwerk",
+        "Klantgericht werken"
+      ],
+      "title": "",
+      "found": [
+        "Python",
+        "Teamwerk",
+        "SAP",
+        "Outlook",
+        "Klantgericht werken",
+        "Excel"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_036": {
+    "error": null,
+    "truth": [
+      "Outlook",
+      "Forklift licence",
+      "Excel",
+      "Planning"
+    ],
+    "orig": {
+      "hard": [
+        "Outlook",
+        "Excel",
+        "Planning"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "Accounting assistant",
+      "found": [
+        "Outlook",
+        "Excel",
+        "Planning"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Excel",
+        "Outlook",
+        "Planning"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "",
+      "found": [
+        "Outlook",
+        "Excel",
+        "Planning"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_037": {
+    "error": null,
+    "truth": [
+      "Teamwerk",
+      "Word",
+      "Excel",
+      "Outlook"
+    ],
+    "orig": {
+      "hard": [
+        "Word",
+        "Excel",
+        "Outlook"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief",
+        "Teamwerk"
+      ],
+      "title": "Klantendienstmedewerker",
+      "found": [
+        "Teamwerk",
+        "Word",
+        "Excel",
+        "Outlook"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Word",
+        "Excel",
+        "Outlook"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief",
+        "Teamwerk"
+      ],
+      "title": "",
+      "found": [
+        "Teamwerk",
+        "Word",
+        "Excel",
+        "Outlook"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_038": {
+    "error": null,
+    "truth": [
+      "Forklift licence",
+      "Python",
+      "SQL"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "SQL",
+        "CRM"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "Customer service agent",
+      "found": [
+        "Python",
+        "SQL"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "SQL",
+        "CRM"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "N/A",
+      "found": [
+        "Python",
+        "SQL"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_039": {
+    "error": null,
+    "truth": [
+      "Word",
+      "Veiligheidsvoorschriften",
+      "SQL",
+      "Excel"
+    ],
+    "orig": {
+      "hard": [
+        "SQL",
+        "Word",
+        "Excel"
+      ],
+      "soft": [
+        "Gemotiveerde medewerker",
+        "Oog voor detail",
+        "Initiatief"
+      ],
+      "title": "Technicus onderhoud",
+      "found": [
+        "Word",
+        "SQL",
+        "Excel"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SQL",
+        "Excel"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief",
+        "vlot in plannen"
+      ],
+      "title": "Technicus onderhoud",
+      "found": [
+        "SQL",
+        "Excel"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_040": {
+    "error": null,
+    "truth": [
+      "Planning",
+      "Outlook",
+      "Safety procedures",
+      "SAP"
+    ],
+    "orig": {
+      "hard": [
+        "Outlook",
+        "SAP",
+        "Filing"
+      ],
+      "soft": [
+        "Eye for detail",
+        "Initiative",
+        "Customer service",
+        "Resolving complaints"
+      ],
+      "title": "Administrative assistant",
+      "found": [
+        "Outlook",
+        "SAP"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SAP",
+        "Outlook",
+        "Filing"
+      ],
+      "soft": [
+        "Eye for detail",
+        "Initiative",
+        "Customer service"
+      ],
+      "title": "",
+      "found": [
+        "Outlook",
+        "SAP"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_041": {
+    "error": null,
+    "truth": [
+      "SQL",
+      "Power BI",
+      "Excel",
+      "Outlook",
+      "Python",
+      "Klantgericht werken"
+    ],
+    "orig": {
+      "hard": [
+        "SQL",
+        "Power BI",
+        "Excel",
+        "Outlook",
+        "Python"
+      ],
+      "soft": [
+        "Oog voor detail",
+        "Initiatief",
+        "Klantgericht werken"
+      ],
+      "title": "",
+      "found": [
+        "SQL",
+        "Power BI",
+        "Excel",
+        "Outlook",
+        "Python",
+        "Klantgericht werken"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "SQL",
+        "Power BI",
+        "Excel",
+        "Outlook"
+      ],
+      "soft": [
+        "Oog voor detail",
+        "Initiatief",
+        "Klantgericht werken"
+      ],
+      "title": "Bachelor Toegepaste Informatica",
+      "found": [
+        "SQL",
+        "Power BI",
+        "Excel",
+        "Outlook",
+        "Python",
+        "Klantgericht werken"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_042": {
+    "error": null,
+    "truth": [
+      "Outlook",
+      "SQL",
+      "SAP",
+      "Teamwork",
+      "Forklift licence"
+    ],
+    "orig": {
+      "hard": [
+        "SQL",
+        "Outlook",
+        "SAP"
+      ],
+      "soft": [
+        "Initiative",
+        "Eye for detail",
+        "Teamwork"
+      ],
+      "title": "Administrative assistant",
+      "found": [
+        "Outlook",
+        "SQL",
+        "SAP",
+        "Teamwork"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SQL",
+        "Outlook",
+        "SAP"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative",
+        "Teamwork"
+      ],
+      "title": "",
+      "found": [
+        "Outlook",
+        "SQL",
+        "SAP",
+        "Teamwork"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_043": {
+    "error": null,
+    "truth": [
+      "Teamwerk",
+      "Python",
+      "Outlook",
+      "Power BI",
+      "SAP"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "Power BI",
+        "SAP",
+        "Outlook"
+      ],
+      "soft": [
+        "Initiatief",
+        "Oog voor detail",
+        "Teamwerk"
+      ],
+      "title": "Technicus onderhoud",
+      "found": [
+        "Teamwerk",
+        "Python",
+        "Outlook",
+        "Power BI",
+        "SAP"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "Power BI",
+        "SAP",
+        "Outlook"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief",
+        "Teamwerk"
+      ],
+      "title": "Technicus onderhoud",
+      "found": [
+        "Teamwerk",
+        "Python",
+        "Outlook",
+        "Power BI",
+        "SAP"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_044": {
+    "error": null,
+    "truth": [
+      "SQL",
+      "Power BI",
+      "Excel",
+      "Forklift licence",
+      "Safety procedures"
+    ],
+    "orig": {
+      "hard": [
+        "SQL",
+        "Power BI",
+        "Excel",
+        "Forklift licence",
+        "Safety procedures",
+        "Stock management",
+        "Order picking",
+        "Receiving and checking goods"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "Warehouse operator",
+      "found": [
+        "SQL",
+        "Power BI",
+        "Excel",
+        "Forklift licence",
+        "Safety procedures"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SQL",
+        "Power BI",
+        "Excel",
+        "Forklift licence",
+        "Safety procedures",
+        "Stock management",
+        "Order picking",
+        "Receiving and checking goods"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "Warehouse operator",
+      "found": [
+        "SQL",
+        "Power BI",
+        "Excel",
+        "Forklift licence",
+        "Safety procedures"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_045": {
+    "error": null,
+    "truth": [
+      "Word",
+      "Veiligheidsvoorschriften",
+      "Power BI",
+      "SQL",
+      "Outlook",
+      "Klantgericht werken"
+    ],
+    "orig": {
+      "hard": [
+        "Power BI",
+        "SQL",
+        "Outlook"
+      ],
+      "soft": [
+        "Oog voor detail",
+        "Initiatief",
+        "Klantgericht werken"
+      ],
+      "title": "Gemotiveerde medewerker",
+      "found": [
+        "Power BI",
+        "SQL",
+        "Outlook",
+        "Klantgericht werken"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Power BI",
+        "SQL",
+        "Outlook"
+      ],
+      "soft": [
+        "Klantgericht werken",
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "Boekhoudkundig assistent",
+      "found": [
+        "Power BI",
+        "SQL",
+        "Outlook",
+        "Klantgericht werken"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_046": {
+    "error": null,
+    "truth": [
+      "Power BI",
+      "SQL",
+      "Teamwork",
+      "Word"
+    ],
+    "orig": {
+      "hard": [
+        "Power BI",
+        "SQL",
+        "Word"
+      ],
+      "soft": [
+        "Eye for detail",
+        "Initiative",
+        "Teamwork",
+        "Planning"
+      ],
+      "title": "",
+      "found": [
+        "Power BI",
+        "SQL",
+        "Teamwork",
+        "Word"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Power BI",
+        "SQL",
+        "Word"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Good at planning",
+        "Teamwork"
+      ],
+      "title": "Customer service agent",
+      "found": [
+        "Power BI",
+        "SQL",
+        "Teamwork",
+        "Word"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_047": {
+    "error": null,
+    "truth": [
+      "Heftruckcertificaat",
+      "Teamwerk",
+      "Veiligheidsvoorschriften",
+      "Excel",
+      "Klantgericht werken",
+      "SQL"
+    ],
+    "orig": {
+      "hard": [
+        "SQL",
+        "Excel"
+      ],
+      "soft": [
+        "Teamwerk",
+        "Klantgericht werken"
+      ],
+      "title": "Technicus onderhoud",
+      "found": [
+        "Teamwerk",
+        "Excel",
+        "Klantgericht werken",
+        "SQL"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SQL",
+        "Excel"
+      ],
+      "soft": [
+        "Teamwerk",
+        "Klantgericht werken"
+      ],
+      "title": "N/A",
+      "found": [
+        "Teamwerk",
+        "Excel",
+        "Klantgericht werken",
+        "SQL"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_048": {
+    "error": null,
+    "truth": [
+      "Customer focus",
+      "Excel",
+      "Teamwork",
+      "Word"
+    ],
+    "orig": {
+      "hard": [
+        "Excel",
+        "Word"
+      ],
+      "soft": [
+        "Eye for detail",
+        "Initiative",
+        "Customer focus",
+        "Teamwork"
+      ],
+      "title": "",
+      "found": [
+        "Customer focus",
+        "Excel",
+        "Teamwork",
+        "Word"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Excel",
+        "Word"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative",
+        "Customer focus",
+        "Teamwork"
+      ],
+      "title": "",
+      "found": [
+        "Customer focus",
+        "Excel",
+        "Teamwork",
+        "Word"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_049": {
+    "error": null,
+    "truth": [
+      "Power BI",
+      "Outlook",
+      "Planning",
+      "SAP",
+      "Veiligheidsvoorschriften",
+      "Klantgericht werken"
+    ],
+    "orig": {
+      "hard": [
+        "Power BI",
+        "SAP",
+        "Outlook",
+        "Planning"
+      ],
+      "soft": [
+        "Oog voor detail",
+        "Initiatief",
+        "Klantgericht werken"
+      ],
+      "title": "",
+      "found": [
+        "Power BI",
+        "Outlook",
+        "Planning",
+        "SAP",
+        "Klantgericht werken"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Power BI",
+        "SAP",
+        "Outlook",
+        "Planning"
+      ],
+      "soft": [
+        "Oog voor detail",
+        "Initiatief",
+        "Klantgericht werken"
+      ],
+      "title": "HR-assistent",
+      "found": [
+        "Power BI",
+        "Outlook",
+        "Planning",
+        "SAP",
+        "Klantgericht werken"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_050": {
+    "error": null,
+    "truth": [
+      "Power BI",
+      "SQL",
+      "Word"
+    ],
+    "orig": {
+      "hard": [
+        "Power BI",
+        "SQL",
+        "Word"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "HR Assistant",
+      "found": [
+        "Power BI",
+        "SQL",
+        "Word"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Power BI",
+        "SQL",
+        "Word"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "HR assistant",
+      "found": [
+        "Power BI",
+        "SQL",
+        "Word"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_051": {
+    "error": null,
+    "truth": [
+      "Teamwerk",
+      "Word",
+      "SAP"
+    ],
+    "orig": {
+      "hard": [
+        "SAP",
+        "Word"
+      ],
+      "soft": [
+        "Teamwerk",
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "N/A",
+      "found": [
+        "Teamwerk",
+        "Word",
+        "SAP"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SAP",
+        "Word",
+        "Nederlands",
+        "Frans",
+        "Duits"
+      ],
+      "soft": [
+        "Teamwerk",
+        "Oog voor detail",
+        "Initiatief"
+      ],
+      "title": "Gemotiveerde medewerker",
+      "found": [
+        "Teamwerk",
+        "Word",
+        "SAP"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_052": {
+    "error": null,
+    "truth": [
+      "Planning",
+      "Excel",
+      "SQL"
+    ],
+    "orig": {
+      "hard": [
+        "SQL",
+        "CRM",
+        "Excel"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Planning"
+      ],
+      "title": "Customer service agent",
+      "found": [
+        "Planning",
+        "Excel",
+        "SQL"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SQL",
+        "Excel",
+        "CRM"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative",
+        "planning"
+      ],
+      "title": "N/A",
+      "found": [
+        "Planning",
+        "Excel",
+        "SQL"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_053": {
+    "error": null,
+    "truth": [
+      "SQL",
+      "Outlook",
+      "SAP",
+      "Heftruckcertificaat",
+      "Word"
+    ],
+    "orig": {
+      "hard": [
+        "SQL",
+        "Outlook",
+        "SAP",
+        "Word"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "Technicus onderhoud",
+      "found": [
+        "SQL",
+        "Outlook",
+        "SAP",
+        "Word"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SQL",
+        "Outlook",
+        "SAP",
+        "Word"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "",
+      "found": [
+        "SQL",
+        "Outlook",
+        "SAP",
+        "Word"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_054": {
+    "error": null,
+    "truth": [
+      "Word",
+      "Power BI",
+      "SQL"
+    ],
+    "orig": {
+      "hard": [
+        "Power BI",
+        "SQL",
+        "Word"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "Accounting assistant",
+      "found": [
+        "Word",
+        "Power BI",
+        "SQL"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Power BI",
+        "SQL",
+        "Word"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "",
+      "found": [
+        "Word",
+        "Power BI",
+        "SQL"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_055": {
+    "error": null,
+    "truth": [
+      "Veiligheidsvoorschriften",
+      "Power BI",
+      "Teamwerk",
+      "Planning",
+      "Excel",
+      "Word"
+    ],
+    "orig": {
+      "hard": [
+        "Power BI",
+        "Excel",
+        "Word",
+        "Planning"
+      ],
+      "soft": [
+        "Initiatief",
+        "Oog voor detail",
+        "Teamwerk"
+      ],
+      "title": "Technicus onderhoud",
+      "found": [
+        "Power BI",
+        "Teamwerk",
+        "Planning",
+        "Excel",
+        "Word"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Power BI",
+        "Excel",
+        "Word",
+        "Planning"
+      ],
+      "soft": [
+        "Initiatief",
+        "Oog voor detail",
+        "Teamwerk"
+      ],
+      "title": "Technicus onderhoud",
+      "found": [
+        "Power BI",
+        "Teamwerk",
+        "Planning",
+        "Excel",
+        "Word"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_056": {
+    "error": null,
+    "truth": [
+      "Python",
+      "Customer focus",
+      "Teamwork",
+      "Outlook"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "German",
+        "French",
+        "English"
+      ],
+      "soft": [
+        "Customer focus",
+        "Teamwork",
+        "Initiative",
+        "Eye for detail",
+        "Motivated"
+      ],
+      "title": "Warehouse operator",
+      "found": [
+        "Python",
+        "Customer focus",
+        "Teamwork"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "German",
+        "French",
+        "English",
+        "Forklift"
+      ],
+      "soft": [
+        "Customer focus",
+        "Teamwork",
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "Warehouse operator",
+      "found": [
+        "Python",
+        "Customer focus",
+        "Teamwork"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_057": {
+    "error": null,
+    "truth": [
+      "Planning",
+      "Word",
+      "Klantgericht werken",
+      "SQL",
+      "Heftruckcertificaat",
+      "Python"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "SQL",
+        "Word"
+      ],
+      "soft": [
+        "Klantgericht werken",
+        "Initiatief",
+        "Oog voor detail",
+        "Plannen"
+      ],
+      "title": "HR-assistent",
+      "found": [
+        "Word",
+        "Klantgericht werken",
+        "SQL",
+        "Python"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "SQL",
+        "Word"
+      ],
+      "soft": [
+        "Klantgericht werken",
+        "Oog voor detail",
+        "Initiatief",
+        "Vlot in plannen"
+      ],
+      "title": "HR-assistent",
+      "found": [
+        "Word",
+        "Klantgericht werken",
+        "SQL",
+        "Python"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_058": {
+    "error": null,
+    "truth": [
+      "Excel",
+      "Python",
+      "Power BI"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "Power BI",
+        "Excel",
+        "Forklift"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "",
+      "found": [
+        "Excel",
+        "Python",
+        "Power BI"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "Power BI",
+        "Excel"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative"
+      ],
+      "title": "",
+      "found": [
+        "Excel",
+        "Python",
+        "Power BI"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_059": {
+    "error": null,
+    "truth": [
+      "Klantgericht werken",
+      "Python",
+      "SAP",
+      "Teamwerk"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "SAP",
+        "Klantgericht werken",
+        "Teamwerk"
+      ],
+      "soft": [
+        "Initiatief",
+        "Oog voor detail",
+        "Klantgericht werken",
+        "Teamwerk"
+      ],
+      "title": "Klantendienstmedewerker",
+      "found": [
+        "Klantgericht werken",
+        "Python",
+        "SAP",
+        "Teamwerk"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "SAP",
+        "Klantgericht werken",
+        "Teamwerk"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief",
+        "Klantgericht werken",
+        "Teamwerk"
+      ],
+      "title": "Klantendienstmedewerker",
+      "found": [
+        "Klantgericht werken",
+        "Python",
+        "SAP",
+        "Teamwerk"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_060": {
+    "error": null,
+    "truth": [
+      "Teamwork",
+      "Safety procedures",
+      "Word",
+      "Planning",
+      "Forklift licence"
+    ],
+    "orig": {
+      "hard": [
+        "Word",
+        "Stock management",
+        "Order picking",
+        "Forklift"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Teamwork",
+        "Planning"
+      ],
+      "title": "",
+      "found": [
+        "Teamwork",
+        "Word",
+        "Planning",
+        "Forklift licence"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Forklift",
+        "Word"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Teamwork",
+        "Planning"
+      ],
+      "title": "",
+      "found": [
+        "Teamwork",
+        "Word",
+        "Planning",
+        "Forklift licence"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_061": {
+    "error": null,
+    "truth": [
+      "Teamwerk",
+      "Planning",
+      "Heftruckcertificaat",
+      "Excel",
+      "SQL"
+    ],
+    "orig": {
+      "hard": [
+        "SQL",
+        "Excel"
+      ],
+      "soft": [
+        "Initiatief",
+        "Oog voor detail",
+        "Teamwerk",
+        "Planning"
+      ],
+      "title": "Technicus onderhoud",
+      "found": [
+        "Teamwerk",
+        "Planning",
+        "Excel",
+        "SQL"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SQL",
+        "Excel"
+      ],
+      "soft": [
+        "Initiatief",
+        "Oog voor detail",
+        "Teamwerk",
+        "Planning"
+      ],
+      "title": "Technicus onderhoud",
+      "found": [
+        "Teamwerk",
+        "Planning",
+        "Excel",
+        "SQL"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_062": {
+    "error": null,
+    "truth": [
+      "Power BI",
+      "Safety procedures",
+      "Teamwork"
+    ],
+    "orig": {
+      "hard": [
+        "Power BI",
+        "English",
+        "German",
+        "Dutch"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Teamwork"
+      ],
+      "title": "Maintenance technician",
+      "found": [
+        "Power BI",
+        "Teamwork"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Power BI",
+        "English",
+        "German",
+        "Dutch"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Teamwork"
+      ],
+      "title": "Maintenance technician",
+      "found": [
+        "Power BI",
+        "Teamwork"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_063": {
+    "error": null,
+    "truth": [
+      "Klantgericht werken",
+      "Python",
+      "Excel"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "Excel"
+      ],
+      "soft": [
+        "Klantgericht werken",
+        "oog voor detail",
+        "initiatief",
+        "Gemotiveerde"
+      ],
+      "title": "Boekhoudkundig assistent",
+      "found": [
+        "Klantgericht werken",
+        "Python",
+        "Excel"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "Excel"
+      ],
+      "soft": [
+        "Klantgericht werken",
+        "Oog voor detail",
+        "Initiatief"
+      ],
+      "title": "Boekhoudkundig assistent",
+      "found": [
+        "Klantgericht werken",
+        "Python",
+        "Excel"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_064": {
+    "error": null,
+    "truth": [
+      "Excel",
+      "SAP",
+      "Planning",
+      "Word"
+    ],
+    "orig": {
+      "hard": [
+        "Excel",
+        "SAP",
+        "Planning",
+        "Word"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "",
+      "found": [
+        "Excel",
+        "SAP",
+        "Planning",
+        "Word"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Excel",
+        "SAP",
+        "Planning",
+        "Word"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "",
+      "found": [
+        "Excel",
+        "SAP",
+        "Planning",
+        "Word"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_065": {
+    "error": null,
+    "truth": [
+      "Outlook",
+      "Planning",
+      "Heftruckcertificaat",
+      "Power BI",
+      "Klantgericht werken",
+      "Veiligheidsvoorschriften"
+    ],
+    "orig": {
+      "hard": [
+        "Power BI",
+        "Outlook",
+        "Voorraadbeheer",
+        "Orderpicking",
+        "Heftruck",
+        "Administratie",
+        "Archivering"
+      ],
+      "soft": [
+        "Oog voor detail",
+        "Initiatief",
+        "Klantgericht werken"
+      ],
+      "title": "",
+      "found": [
+        "Outlook",
+        "Power BI",
+        "Klantgericht werken"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Power BI",
+        "Outlook",
+        "Heftruckcertificaat"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief",
+        "Klantgericht werken"
+      ],
+      "title": "",
+      "found": [
+        "Outlook",
+        "Heftruckcertificaat",
+        "Power BI",
+        "Klantgericht werken"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_066": {
+    "error": null,
+    "truth": [
+      "Python",
+      "Forklift licence",
+      "Safety procedures",
+      "SQL"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "SQL",
+        "Forklift licence"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative"
+      ],
+      "title": "HR assistant",
+      "found": [
+        "Python",
+        "Forklift licence",
+        "SQL"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "SQL",
+        "Forklift licence"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative"
+      ],
+      "title": "",
+      "found": [
+        "Python",
+        "Forklift licence",
+        "SQL"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_067": {
+    "error": null,
+    "truth": [
+      "SQL",
+      "Excel",
+      "Teamwerk",
+      "Power BI"
+    ],
+    "orig": {
+      "hard": [
+        "SQL",
+        "Excel",
+        "Power BI",
+        "Teamwerk"
+      ],
+      "soft": [
+        "Teamwerk"
+      ],
+      "title": "HR-assistent",
+      "found": [
+        "SQL",
+        "Excel",
+        "Teamwerk",
+        "Power BI"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SQL",
+        "Excel",
+        "Power BI",
+        "Teamwerk"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief",
+        "vlot in plannen",
+        "Teamwerk"
+      ],
+      "title": "HR-assistent",
+      "found": [
+        "SQL",
+        "Excel",
+        "Teamwerk",
+        "Power BI"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_068": {
+    "error": null,
+    "truth": [
+      "Teamwork",
+      "Outlook",
+      "SQL",
+      "Excel"
+    ],
+    "orig": {
+      "hard": [
+        "SQL",
+        "CRM",
+        "Excel",
+        "Outlook"
+      ],
+      "soft": [
+        "Teamwork",
+        "Initiative",
+        "Eye for detail",
+        "Motivated"
+      ],
+      "title": "Customer service agent",
+      "found": [
+        "Teamwork",
+        "Outlook",
+        "SQL",
+        "Excel"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SQL",
+        "Excel",
+        "Outlook",
+        "CRM"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Teamwork"
+      ],
+      "title": "N/A",
+      "found": [
+        "Teamwork",
+        "Outlook",
+        "SQL",
+        "Excel"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_069": {
+    "error": null,
+    "truth": [
+      "Heftruckcertificaat",
+      "Power BI",
+      "Word",
+      "Veiligheidsvoorschriften",
+      "Outlook"
+    ],
+    "orig": {
+      "hard": [
+        "Power BI",
+        "Word",
+        "Outlook",
+        "Heftruckcertificaat",
+        "Veiligheidsvoorschriften"
+      ],
+      "soft": [],
+      "title": "Motivated employee",
+      "found": [
+        "Heftruckcertificaat",
+        "Power BI",
+        "Word",
+        "Veiligheidsvoorschriften",
+        "Outlook"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Power BI",
+        "Word",
+        "Outlook",
+        "Heftruckcertificaat",
+        "Veiligheidsvoorschriften"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "Gemotiveerde medewerker",
+      "found": [
+        "Heftruckcertificaat",
+        "Power BI",
+        "Word",
+        "Veiligheidsvoorschriften",
+        "Outlook"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_070": {
+    "error": null,
+    "truth": [
+      "Forklift licence",
+      "Power BI",
+      "Customer focus",
+      "Planning",
+      "SQL"
+    ],
+    "orig": {
+      "hard": [
+        "Power BI",
+        "SQL",
+        "CRM"
+      ],
+      "soft": [
+        "Eye for detail",
+        "Initiative",
+        "Customer focus",
+        "Planning"
+      ],
+      "title": "Customer service agent",
+      "found": [
+        "Power BI",
+        "Customer focus",
+        "Planning",
+        "SQL"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Power BI",
+        "SQL",
+        "CRM"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative",
+        "Customer focus",
+        "Planning"
+      ],
+      "title": "",
+      "found": [
+        "Power BI",
+        "Customer focus",
+        "Planning",
+        "SQL"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_071": {
+    "error": null,
+    "truth": [
+      "Heftruckcertificaat",
+      "Python",
+      "SQL",
+      "Veiligheidsvoorschriften",
+      "Power BI"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "SQL",
+        "Power BI",
+        "Heftruckcertificaat"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "Technicus onderhoud",
+      "found": [
+        "Heftruckcertificaat",
+        "Python",
+        "SQL",
+        "Power BI"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "SQL",
+        "Power BI",
+        "Heftruckcertificaat"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "N/A",
+      "found": [
+        "Heftruckcertificaat",
+        "Python",
+        "SQL",
+        "Power BI"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_072": {
+    "error": null,
+    "truth": [
+      "Safety procedures",
+      "Power BI",
+      "SQL"
+    ],
+    "orig": {
+      "hard": [
+        "Power BI",
+        "SQL",
+        "Safety procedures"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative"
+      ],
+      "title": "HR assistant",
+      "found": [
+        "Safety procedures",
+        "Power BI",
+        "SQL"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Power BI",
+        "SQL"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative"
+      ],
+      "title": "",
+      "found": [
+        "Power BI",
+        "SQL"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_073": {
+    "error": null,
+    "truth": [
+      "Python",
+      "Excel",
+      "Klantgericht werken"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "Excel"
+      ],
+      "soft": [
+        "Oog voor detail",
+        "Initiatief",
+        "Klantgericht werken"
+      ],
+      "title": "Boekhoudkundig assistent",
+      "found": [
+        "Python",
+        "Excel",
+        "Klantgericht werken"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "Excel"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief",
+        "Klantgericht werken"
+      ],
+      "title": "Boekhoudkundig assistent",
+      "found": [
+        "Python",
+        "Excel",
+        "Klantgericht werken"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_074": {
+    "error": null,
+    "truth": [
+      "Power BI",
+      "Excel",
+      "SAP",
+      "Outlook"
+    ],
+    "orig": {
+      "hard": [
+        "Power BI",
+        "Excel",
+        "SAP",
+        "Outlook"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "HR assistant",
+      "found": [
+        "Power BI",
+        "Excel",
+        "SAP",
+        "Outlook"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Power BI",
+        "Excel",
+        "SAP",
+        "Outlook"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "N/A",
+      "found": [
+        "Power BI",
+        "Excel",
+        "SAP",
+        "Outlook"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_075": {
+    "error": null,
+    "truth": [
+      "Teamwerk",
+      "Heftruckcertificaat",
+      "SQL"
+    ],
+    "orig": {
+      "hard": [
+        "SQL",
+        "Duits",
+        "Frans"
+      ],
+      "soft": [
+        "Teamwerk",
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "Gemotiveerde medewerker",
+      "found": [
+        "Teamwerk",
+        "SQL"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SQL",
+        "Duits",
+        "Frans"
+      ],
+      "soft": [
+        "Teamwerk",
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "Gemotiveerde medewerker",
+      "found": [
+        "Teamwerk",
+        "SQL"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_076": {
+    "error": null,
+    "truth": [
+      "Forklift licence",
+      "Planning",
+      "Teamwork",
+      "Safety procedures",
+      "Power BI",
+      "Excel"
+    ],
+    "orig": {
+      "hard": [
+        "Power BI",
+        "Excel",
+        "Forklift licence"
+      ],
+      "soft": [
+        "Eye for detail",
+        "Initiative",
+        "Teamwork"
+      ],
+      "title": "Administrative assistant",
+      "found": [
+        "Forklift licence",
+        "Teamwork",
+        "Power BI",
+        "Excel"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Power BI",
+        "Excel",
+        "Forklift licence"
+      ],
+      "soft": [
+        "Eye for detail",
+        "Initiative",
+        "Teamwork"
+      ],
+      "title": "",
+      "found": [
+        "Forklift licence",
+        "Teamwork",
+        "Power BI",
+        "Excel"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_077": {
+    "error": null,
+    "truth": [
+      "SQL",
+      "Planning",
+      "Heftruckcertificaat",
+      "Python",
+      "Outlook",
+      "Teamwerk"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "SQL",
+        "CRM",
+        "Outlook",
+        "Planning"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief",
+        "Teamwerk"
+      ],
+      "title": "Klantendienstmedewerker",
+      "found": [
+        "SQL",
+        "Planning",
+        "Python",
+        "Outlook",
+        "Teamwerk"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "SQL",
+        "CRM",
+        "Outlook",
+        "Planning",
+        "Heftruckcertificaat"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief",
+        "Teamwerk"
+      ],
+      "title": "N/A",
+      "found": [
+        "SQL",
+        "Planning",
+        "Heftruckcertificaat",
+        "Python",
+        "Outlook",
+        "Teamwerk"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_078": {
+    "error": null,
+    "truth": [
+      "Planning",
+      "Excel",
+      "Customer focus",
+      "Teamwork",
+      "Python",
+      "SAP"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "SAP",
+        "Excel"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Planning",
+        "Customer focus",
+        "Teamwork"
+      ],
+      "title": "",
+      "found": [
+        "Planning",
+        "Excel",
+        "Customer focus",
+        "Teamwork",
+        "Python",
+        "SAP"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "SAP",
+        "Excel"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Planning",
+        "Customer focus",
+        "Teamwork"
+      ],
+      "title": "",
+      "found": [
+        "Planning",
+        "Excel",
+        "Customer focus",
+        "Teamwork",
+        "Python",
+        "SAP"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_079": {
+    "error": null,
+    "truth": [
+      "Outlook",
+      "Excel",
+      "Power BI",
+      "Klantgericht werken",
+      "SAP"
+    ],
+    "orig": {
+      "hard": [
+        "Outlook",
+        "Excel",
+        "Power BI",
+        "SAP"
+      ],
+      "soft": [
+        "Oog voor detail",
+        "Initiatief",
+        "Klantgericht werken"
+      ],
+      "title": "",
+      "found": [
+        "Outlook",
+        "Excel",
+        "Power BI",
+        "Klantgericht werken",
+        "SAP"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Outlook",
+        "Excel",
+        "Power BI",
+        "SAP"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief",
+        "Klantgericht werken"
+      ],
+      "title": "Boekhoudkundig assistent",
+      "found": [
+        "Outlook",
+        "Excel",
+        "Power BI",
+        "Klantgericht werken",
+        "SAP"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_080": {
+    "error": null,
+    "truth": [
+      "Word",
+      "SQL",
+      "Forklift licence"
+    ],
+    "orig": {
+      "hard": [
+        "SQL",
+        "CRM"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "Customer service agent",
+      "found": [
+        "SQL"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SQL",
+        "CRM"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "Customer service agent",
+      "found": [
+        "SQL"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_081": {
+    "error": null,
+    "truth": [
+      "Outlook",
+      "SAP",
+      "Python"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "Outlook",
+        "SAP"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "Gemotiveerde medewerker",
+      "found": [
+        "Outlook",
+        "SAP",
+        "Python"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "Outlook",
+        "SAP"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "Gemotiveerde medewerker",
+      "found": [
+        "Outlook",
+        "SAP",
+        "Python"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_082": {
+    "error": null,
+    "truth": [
+      "Python",
+      "Word",
+      "Outlook",
+      "Forklift licence",
+      "Power BI"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "Power BI",
+        "Word",
+        "Outlook",
+        "Forklift"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative"
+      ],
+      "title": "",
+      "found": [
+        "Python",
+        "Word",
+        "Outlook",
+        "Forklift licence",
+        "Power BI"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "Power BI",
+        "Word",
+        "Outlook",
+        "Forklift"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative"
+      ],
+      "title": "",
+      "found": [
+        "Python",
+        "Word",
+        "Outlook",
+        "Forklift licence",
+        "Power BI"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_083": {
+    "error": null,
+    "truth": [
+      "SAP",
+      "Heftruckcertificaat",
+      "Veiligheidsvoorschriften",
+      "Python"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "SAP",
+        "Heftruckcertificaat"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "",
+      "found": [
+        "SAP",
+        "Heftruckcertificaat",
+        "Python"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "SAP",
+        "Heftruckcertificaat"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "N/A",
+      "found": [
+        "SAP",
+        "Heftruckcertificaat",
+        "Python"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_084": {
+    "error": null,
+    "truth": [
+      "Outlook",
+      "Python",
+      "Power BI",
+      "Teamwork",
+      "Forklift licence"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "Power BI",
+        "Outlook",
+        "CRM",
+        "Forklift licence"
+      ],
+      "soft": [
+        "Initiative",
+        "Planning",
+        "Teamwork"
+      ],
+      "title": "Maintenance Technician",
+      "found": [
+        "Outlook",
+        "Python",
+        "Power BI",
+        "Teamwork",
+        "Forklift licence"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "Power BI",
+        "Outlook",
+        "CRM"
+      ],
+      "soft": [
+        "Eye for detail",
+        "Initiative",
+        "Planning",
+        "Teamwork"
+      ],
+      "title": "",
+      "found": [
+        "Outlook",
+        "Python",
+        "Power BI",
+        "Teamwork"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_085": {
+    "error": null,
+    "truth": [
+      "Klantgericht werken",
+      "SAP",
+      "Excel",
+      "Teamwerk",
+      "Veiligheidsvoorschriften",
+      "Power BI"
+    ],
+    "orig": {
+      "hard": [
+        "SAP",
+        "Excel",
+        "Power BI"
+      ],
+      "soft": [
+        "Oog voor detail",
+        "Initiatief",
+        "Klantgericht werken",
+        "Teamwerk"
+      ],
+      "title": "Administratief medewerker",
+      "found": [
+        "Klantgericht werken",
+        "SAP",
+        "Excel",
+        "Teamwerk",
+        "Power BI"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SAP",
+        "Excel",
+        "Power BI"
+      ],
+      "soft": [
+        "Oog voor detail",
+        "Initiatief",
+        "Klantgericht werken",
+        "Teamwerk"
+      ],
+      "title": "Administratief medewerker",
+      "found": [
+        "Klantgericht werken",
+        "SAP",
+        "Excel",
+        "Teamwerk",
+        "Power BI"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_086": {
+    "error": null,
+    "truth": [
+      "Forklift licence",
+      "Customer focus",
+      "Outlook",
+      "SAP",
+      "Excel"
+    ],
+    "orig": {
+      "hard": [
+        "SAP",
+        "Excel",
+        "Outlook",
+        "French",
+        "Dutch"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Customer focus"
+      ],
+      "title": "",
+      "found": [
+        "Customer focus",
+        "Outlook",
+        "SAP",
+        "Excel"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SAP",
+        "Excel",
+        "French",
+        "Dutch"
+      ],
+      "soft": [
+        "Customer focus",
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "",
+      "found": [
+        "Customer focus",
+        "SAP",
+        "Excel"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_087": {
+    "error": null,
+    "truth": [
+      "Veiligheidsvoorschriften",
+      "Excel",
+      "SAP"
+    ],
+    "orig": {
+      "hard": [
+        "Excel",
+        "SAP",
+        "CRM"
+      ],
+      "soft": [
+        "Gemotiveerde medewerker",
+        "Oog voor detail",
+        "Initiatief"
+      ],
+      "title": "Klantendienstmedewerker",
+      "found": [
+        "Excel",
+        "SAP"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Excel",
+        "SAP",
+        "CRM",
+        "Nederlands",
+        "Duits",
+        "Frans"
+      ],
+      "soft": [
+        "Gemotiveerde medewerker",
+        "Oog voor detail",
+        "Initiatief"
+      ],
+      "title": "Klantendienstmedewerker",
+      "found": [
+        "Excel",
+        "SAP"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_088": {
+    "error": null,
+    "truth": [
+      "Power BI",
+      "Forklift licence",
+      "SQL",
+      "Safety procedures"
+    ],
+    "orig": {
+      "hard": [
+        "Power BI",
+        "SQL",
+        "Forklift licence"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative"
+      ],
+      "title": "HR assistant",
+      "found": [
+        "Power BI",
+        "Forklift licence",
+        "SQL"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Power BI",
+        "SQL",
+        "Forklift licence"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative"
+      ],
+      "title": "",
+      "found": [
+        "Power BI",
+        "Forklift licence",
+        "SQL"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_089": {
+    "error": null,
+    "truth": [
+      "Heftruckcertificaat",
+      "Planning",
+      "Python",
+      "Word",
+      "SQL"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "SQL",
+        "Word",
+        "Heftruckcertificaat"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief",
+        "Planning"
+      ],
+      "title": "Administratief medewerker",
+      "found": [
+        "Heftruckcertificaat",
+        "Planning",
+        "Python",
+        "Word",
+        "SQL"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "SQL",
+        "Word",
+        "Heftruckcertificaat"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief",
+        "Planning"
+      ],
+      "title": "",
+      "found": [
+        "Heftruckcertificaat",
+        "Planning",
+        "Python",
+        "Word",
+        "SQL"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_090": {
+    "error": null,
+    "truth": [
+      "SQL",
+      "Customer focus",
+      "Teamwork",
+      "Planning"
+    ],
+    "orig": {
+      "hard": [
+        "SQL",
+        "Forklift"
+      ],
+      "soft": [
+        "Eye for detail",
+        "Initiative",
+        "Planning",
+        "Customer focus",
+        "Teamwork"
+      ],
+      "title": "",
+      "found": [
+        "SQL",
+        "Customer focus",
+        "Teamwork",
+        "Planning"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SQL",
+        "Forklift"
+      ],
+      "soft": [
+        "Eye for detail",
+        "Initiative",
+        "Planning",
+        "Customer focus",
+        "Teamwork"
+      ],
+      "title": "",
+      "found": [
+        "SQL",
+        "Customer focus",
+        "Teamwork",
+        "Planning"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_091": {
+    "error": null,
+    "truth": [
+      "Outlook",
+      "Python",
+      "Planning"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "Outlook",
+        "Planning"
+      ],
+      "soft": [],
+      "title": "N/A",
+      "found": [
+        "Outlook",
+        "Python",
+        "Planning"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "Outlook",
+        "Planning"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "Bachelor Toegepaste Informatica",
+      "found": [
+        "Outlook",
+        "Python",
+        "Planning"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_092": {
+    "error": null,
+    "truth": [
+      "Teamwork",
+      "Word",
+      "Customer focus",
+      "Planning",
+      "Power BI"
+    ],
+    "orig": {
+      "hard": [
+        "English",
+        "German",
+        "Word",
+        "Power BI"
+      ],
+      "soft": [
+        "Teamwork",
+        "Customer focus",
+        "Planning",
+        "Initiative"
+      ],
+      "title": "Maintenance technician",
+      "found": [
+        "Teamwork",
+        "Word",
+        "Customer focus",
+        "Planning",
+        "Power BI"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "English",
+        "German",
+        "Word",
+        "Power BI"
+      ],
+      "soft": [
+        "Teamwork",
+        "Customer focus",
+        "Planning",
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "",
+      "found": [
+        "Teamwork",
+        "Word",
+        "Customer focus",
+        "Planning",
+        "Power BI"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_093": {
+    "error": null,
+    "truth": [
+      "Outlook",
+      "Klantgericht werken",
+      "SQL",
+      "Word",
+      "Excel",
+      "Python"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "SQL",
+        "Word",
+        "Excel"
+      ],
+      "soft": [
+        "Oog voor detail",
+        "Initiatief",
+        "Klantgericht werken"
+      ],
+      "title": "Gemotiveerde medewerker",
+      "found": [
+        "Klantgericht werken",
+        "SQL",
+        "Word",
+        "Excel",
+        "Python"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "SQL",
+        "Word",
+        "Excel"
+      ],
+      "soft": [
+        "Oog voor detail",
+        "Initiatief",
+        "Klantgericht werken"
+      ],
+      "title": "N/A",
+      "found": [
+        "Klantgericht werken",
+        "SQL",
+        "Word",
+        "Excel",
+        "Python"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_094": {
+    "error": null,
+    "truth": [
+      "Customer focus",
+      "SQL",
+      "Outlook"
+    ],
+    "orig": {
+      "hard": [
+        "SQL",
+        "Outlook"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative",
+        "Customer focus",
+        "Resolving complaints",
+        "Delivered a training"
+      ],
+      "title": "",
+      "found": [
+        "Customer focus",
+        "SQL",
+        "Outlook"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SQL",
+        "Outlook"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative",
+        "Customer focus"
+      ],
+      "title": "",
+      "found": [
+        "Customer focus",
+        "SQL",
+        "Outlook"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_095": {
+    "error": null,
+    "truth": [
+      "Excel",
+      "Outlook",
+      "Klantgericht werken",
+      "Teamwerk",
+      "Power BI",
+      "Planning"
+    ],
+    "orig": {
+      "hard": [
+        "Excel",
+        "Outlook",
+        "Power BI",
+        "Voorraadbeheer",
+        "Orderpicking",
+        "Planning"
+      ],
+      "soft": [
+        "Oog voor detail",
+        "Initiatief",
+        "Klantgericht werken",
+        "Teamwerk"
+      ],
+      "title": "",
+      "found": [
+        "Excel",
+        "Outlook",
+        "Klantgericht werken",
+        "Teamwerk",
+        "Power BI",
+        "Planning"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Excel",
+        "Outlook",
+        "Power BI",
+        "Voorraadbeheer",
+        "Orderpicking",
+        "Heftruck besturen"
+      ],
+      "soft": [
+        "Oog voor detail",
+        "Initiatief",
+        "Klantgericht werken",
+        "Teamwerk"
+      ],
+      "title": "Magazijnier",
+      "found": [
+        "Excel",
+        "Outlook",
+        "Klantgericht werken",
+        "Teamwerk",
+        "Power BI"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_096": {
+    "error": null,
+    "truth": [
+      "Forklift licence",
+      "Python",
+      "Word",
+      "Power BI",
+      "Customer focus"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "Power BI",
+        "Word",
+        "Forklift"
+      ],
+      "soft": [
+        "Eye for detail",
+        "Initiative",
+        "Customer focus"
+      ],
+      "title": "Administrative assistant",
+      "found": [
+        "Forklift licence",
+        "Python",
+        "Word",
+        "Power BI",
+        "Customer focus"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "Power BI",
+        "Word",
+        "Forklift"
+      ],
+      "soft": [
+        "Eye for detail",
+        "Initiative",
+        "Customer focus"
+      ],
+      "title": "",
+      "found": [
+        "Forklift licence",
+        "Python",
+        "Word",
+        "Power BI",
+        "Customer focus"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_097": {
+    "error": null,
+    "truth": [
+      "Power BI",
+      "Klantgericht werken",
+      "Outlook"
+    ],
+    "orig": {
+      "hard": [
+        "Power BI",
+        "Outlook",
+        "CRM"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief",
+        "Klantgericht werken"
+      ],
+      "title": "",
+      "found": [
+        "Power BI",
+        "Klantgericht werken",
+        "Outlook"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Power BI",
+        "Outlook",
+        "CRM"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief",
+        "Klantgericht werken"
+      ],
+      "title": "N/A",
+      "found": [
+        "Power BI",
+        "Klantgericht werken",
+        "Outlook"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_098": {
+    "error": null,
+    "truth": [
+      "Word",
+      "Power BI",
+      "Forklift licence",
+      "Python",
+      "Planning",
+      "Customer focus"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "Power BI",
+        "Word",
+        "CRM"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Customer focus"
+      ],
+      "title": "Administrative assistant",
+      "found": [
+        "Word",
+        "Power BI",
+        "Python",
+        "Customer focus"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "Power BI",
+        "Word"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Customer focus"
+      ],
+      "title": "",
+      "found": [
+        "Word",
+        "Power BI",
+        "Python",
+        "Customer focus"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_099": {
+    "error": null,
+    "truth": [
+      "Word",
+      "Outlook",
+      "Heftruckcertificaat",
+      "Planning",
+      "SAP",
+      "Veiligheidsvoorschriften"
+    ],
+    "orig": {
+      "hard": [
+        "SAP",
+        "Outlook",
+        "CRM",
+        "Planning",
+        "Boekhoudkundig assistent",
+        "Personeelsadministratie"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "Gemotiveerde medewerker",
+      "found": [
+        "Outlook",
+        "Planning",
+        "SAP"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Word",
+        "Outlook",
+        "Heftruckcertificaat",
+        "SAP",
+        "CRM",
+        "Planning"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "Gemotiveerde medewerker",
+      "found": [
+        "Word",
+        "Outlook",
+        "Heftruckcertificaat",
+        "Planning",
+        "SAP"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_100": {
+    "error": null,
+    "truth": [
+      "Excel",
+      "Teamwork",
+      "Forklift licence"
+    ],
+    "orig": {
+      "hard": [
+        "Excel",
+        "Forklift"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Teamwork"
+      ],
+      "title": "Warehouse operator",
+      "found": [
+        "Excel",
+        "Teamwork",
+        "Forklift licence"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Excel",
+        "Forklift licence"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative",
+        "Teamwork"
+      ],
+      "title": "Warehouse operator",
+      "found": [
+        "Excel",
+        "Teamwork",
+        "Forklift licence"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_101": {
+    "error": null,
+    "truth": [
+      "Veiligheidsvoorschriften",
+      "Word",
+      "SQL",
+      "Planning"
+    ],
+    "orig": {
+      "hard": [
+        "SQL",
+        "Word",
+        "Planning"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "Administratief medewerker",
+      "found": [
+        "Word",
+        "SQL",
+        "Planning"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SQL",
+        "Word",
+        "Planning"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief",
+        "vlot in plannen"
+      ],
+      "title": "Administratief medewerker",
+      "found": [
+        "Word",
+        "SQL",
+        "Planning"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_102": {
+    "error": null,
+    "truth": [
+      "Word",
+      "Customer focus",
+      "Teamwork",
+      "Power BI",
+      "Forklift licence"
+    ],
+    "orig": {
+      "hard": [
+        "Word",
+        "Power BI",
+        "Customer focus",
+        "Teamwork"
+      ],
+      "soft": [
+        "Initiative",
+        "Eye for detail",
+        "Customer focus",
+        "Teamwork"
+      ],
+      "title": "Accounting assistant",
+      "found": [
+        "Word",
+        "Customer focus",
+        "Teamwork",
+        "Power BI"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Power BI",
+        "Word"
+      ],
+      "soft": [
+        "Customer focus",
+        "Teamwork",
+        "Initiative",
+        "Eye for detail"
+      ],
+      "title": "",
+      "found": [
+        "Word",
+        "Customer focus",
+        "Teamwork",
+        "Power BI"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_103": {
+    "error": null,
+    "truth": [
+      "Teamwerk",
+      "Veiligheidsvoorschriften",
+      "Planning"
+    ],
+    "orig": {
+      "hard": [
+        "Office Management",
+        "Teamwerk",
+        "Initiatief",
+        "Oog voor detail",
+        "Planning",
+        "Werving en selectie"
+      ],
+      "soft": [
+        "Teamwerk",
+        "Initiatief",
+        "Oog voor detail",
+        "Planning"
+      ],
+      "title": "HR-assistent",
+      "found": [
+        "Teamwerk",
+        "Planning"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Teamwerk",
+        "Initiatief",
+        "Oog voor detail"
+      ],
+      "soft": [
+        "Teamwerk",
+        "Initiatief",
+        "Oog voor detail"
+      ],
+      "title": "HR-assistent",
+      "found": [
+        "Teamwerk"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_104": {
+    "error": null,
+    "truth": [
+      "Python",
+      "Word",
+      "Excel"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "Word",
+        "Excel",
+        "CRM"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Resolving complaints"
+      ],
+      "title": "Warehouse operator",
+      "found": [
+        "Python",
+        "Word",
+        "Excel"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "Word",
+        "Excel",
+        "CRM"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "Warehouse operator",
+      "found": [
+        "Python",
+        "Word",
+        "Excel"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_105": {
+    "error": null,
+    "truth": [
+      "Klantgericht werken",
+      "SQL",
+      "Word"
+    ],
+    "orig": {
+      "hard": [
+        "SQL",
+        "CRM",
+        "Word"
+      ],
+      "soft": [
+        "Klantgericht werken",
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "Klantendienstmedewerker",
+      "found": [
+        "Klantgericht werken",
+        "SQL",
+        "Word"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SQL",
+        "CRM",
+        "Word"
+      ],
+      "soft": [
+        "Klantgericht werken",
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "Klantendienstmedewerker",
+      "found": [
+        "Klantgericht werken",
+        "SQL",
+        "Word"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_106": {
+    "error": null,
+    "truth": [
+      "SQL",
+      "Teamwork",
+      "Outlook",
+      "Forklift licence"
+    ],
+    "orig": {
+      "hard": [
+        "SQL",
+        "Outlook"
+      ],
+      "soft": [
+        "Initiative",
+        "Eye for detail",
+        "Teamwork"
+      ],
+      "title": "Administrative assistant",
+      "found": [
+        "SQL",
+        "Teamwork",
+        "Outlook"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SQL",
+        "Outlook"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative",
+        "Teamwork"
+      ],
+      "title": "",
+      "found": [
+        "SQL",
+        "Teamwork",
+        "Outlook"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_107": {
+    "error": null,
+    "truth": [
+      "Teamwerk",
+      "SAP",
+      "Heftruckcertificaat"
+    ],
+    "orig": {
+      "hard": [
+        "SAP",
+        "Heftruck"
+      ],
+      "soft": [
+        "Initiatief",
+        "Oog voor detail",
+        "Teamwerk"
+      ],
+      "title": "Magazijnier",
+      "found": [
+        "Teamwerk",
+        "SAP"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SAP",
+        "Heftruckcertificaat"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief",
+        "vlot in plannen",
+        "Teamwerk"
+      ],
+      "title": "",
+      "found": [
+        "Teamwerk",
+        "SAP",
+        "Heftruckcertificaat"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_108": {
+    "error": null,
+    "truth": [
+      "Python",
+      "Planning",
+      "Excel",
+      "Teamwork",
+      "Power BI",
+      "Outlook"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "Power BI",
+        "Excel",
+        "Outlook"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Teamwork"
+      ],
+      "title": "HR assistant",
+      "found": [
+        "Python",
+        "Excel",
+        "Teamwork",
+        "Power BI",
+        "Outlook"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "Power BI",
+        "Excel",
+        "Outlook"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Teamwork"
+      ],
+      "title": "",
+      "found": [
+        "Python",
+        "Excel",
+        "Teamwork",
+        "Power BI",
+        "Outlook"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_109": {
+    "error": null,
+    "truth": [
+      "Heftruckcertificaat",
+      "SQL",
+      "Klantgericht werken",
+      "Outlook"
+    ],
+    "orig": {
+      "hard": [
+        "SQL",
+        "Outlook",
+        "Heftruckcertificaat"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief",
+        "Klantgericht werken"
+      ],
+      "title": "HR-assistent",
+      "found": [
+        "Heftruckcertificaat",
+        "SQL",
+        "Klantgericht werken",
+        "Outlook"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SQL",
+        "Outlook"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief",
+        "Klantgericht werken"
+      ],
+      "title": "HR-assistent",
+      "found": [
+        "SQL",
+        "Klantgericht werken",
+        "Outlook"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_110": {
+    "error": null,
+    "truth": [
+      "Safety procedures",
+      "SQL",
+      "Outlook"
+    ],
+    "orig": {
+      "hard": [
+        "SQL",
+        "Outlook"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "HR assistant",
+      "found": [
+        "SQL",
+        "Outlook"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SQL",
+        "Outlook"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "HR assistant",
+      "found": [
+        "SQL",
+        "Outlook"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_111": {
+    "error": null,
+    "truth": [
+      "Outlook",
+      "Klantgericht werken",
+      "Teamwerk",
+      "Python",
+      "Excel",
+      "Veiligheidsvoorschriften"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "Excel",
+        "CRM"
+      ],
+      "soft": [
+        "Klantgericht werken",
+        "Teamwerk",
+        "Oog voor detail",
+        "Initiatief"
+      ],
+      "title": "N/A",
+      "found": [
+        "Klantgericht werken",
+        "Teamwerk",
+        "Python",
+        "Excel"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "Excel",
+        "CRM"
+      ],
+      "soft": [
+        "Oog voor detail",
+        "Initiatief",
+        "Klantgericht werken",
+        "Teamwerk"
+      ],
+      "title": "N/A",
+      "found": [
+        "Klantgericht werken",
+        "Teamwerk",
+        "Python",
+        "Excel"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_112": {
+    "error": null,
+    "truth": [
+      "Word",
+      "Power BI",
+      "Teamwork",
+      "Forklift licence",
+      "Python"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "Power BI",
+        "CRM",
+        "Forklift",
+        "Word"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Teamwork"
+      ],
+      "title": "Warehouse Operator",
+      "found": [
+        "Word",
+        "Power BI",
+        "Teamwork",
+        "Forklift licence",
+        "Python"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "Power BI",
+        "CRM",
+        "Forklift licence",
+        "Word"
+      ],
+      "soft": [
+        "Initiative",
+        "Eye for detail",
+        "Teamwork"
+      ],
+      "title": "",
+      "found": [
+        "Word",
+        "Power BI",
+        "Teamwork",
+        "Forklift licence",
+        "Python"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_113": {
+    "error": null,
+    "truth": [
+      "Teamwerk",
+      "Veiligheidsvoorschriften",
+      "Outlook",
+      "SQL",
+      "Power BI"
+    ],
+    "orig": {
+      "hard": [
+        "SQL",
+        "Power BI",
+        "Outlook"
+      ],
+      "soft": [],
+      "title": "N/A",
+      "found": [
+        "Outlook",
+        "SQL",
+        "Power BI"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SQL",
+        "Power BI",
+        "Outlook"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief",
+        "Teamwerk"
+      ],
+      "title": "Boekhoudkundig assistent",
+      "found": [
+        "Teamwerk",
+        "Outlook",
+        "SQL",
+        "Power BI"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_114": {
+    "error": null,
+    "truth": [
+      "Outlook",
+      "Safety procedures",
+      "Excel"
+    ],
+    "orig": {
+      "hard": [
+        "Outlook",
+        "Excel",
+        "Safety procedures"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "Maintenance technician",
+      "found": [
+        "Outlook",
+        "Safety procedures",
+        "Excel"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Excel",
+        "Outlook",
+        "Safety procedures"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "N/A",
+      "found": [
+        "Outlook",
+        "Safety procedures",
+        "Excel"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_115": {
+    "error": null,
+    "truth": [
+      "Heftruckcertificaat",
+      "Klantgericht werken",
+      "Outlook",
+      "Python",
+      "Excel",
+      "SAP"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "Outlook",
+        "Excel",
+        "SAP",
+        "CRM"
+      ],
+      "soft": [
+        "Klantgericht werken",
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "Administratief medewerker",
+      "found": [
+        "Klantgericht werken",
+        "Outlook",
+        "Python",
+        "Excel",
+        "SAP"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "Outlook",
+        "Excel",
+        "SAP",
+        "CRM"
+      ],
+      "soft": [
+        "Oog voor detail",
+        "Initiatief",
+        "Klantgericht werken"
+      ],
+      "title": "Administratief medewerker",
+      "found": [
+        "Klantgericht werken",
+        "Outlook",
+        "Python",
+        "Excel",
+        "SAP"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_116": {
+    "error": null,
+    "truth": [
+      "SQL",
+      "Power BI",
+      "Teamwork",
+      "Customer focus"
+    ],
+    "orig": {
+      "hard": [
+        "SQL",
+        "Power BI"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Teamwork",
+        "Customer focus"
+      ],
+      "title": "Accounting assistant",
+      "found": [
+        "SQL",
+        "Power BI",
+        "Teamwork",
+        "Customer focus"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SQL",
+        "Power BI"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Teamwork",
+        "Customer focus"
+      ],
+      "title": "Accounting assistant",
+      "found": [
+        "SQL",
+        "Power BI",
+        "Teamwork",
+        "Customer focus"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_117": {
+    "error": null,
+    "truth": [
+      "Power BI",
+      "Klantgericht werken",
+      "Outlook",
+      "Excel",
+      "Planning"
+    ],
+    "orig": {
+      "hard": [
+        "Power BI",
+        "Excel",
+        "CRM",
+        "Heftruck"
+      ],
+      "soft": [
+        "Klantgericht werken",
+        "Oog voor detail",
+        "Initiatief",
+        "Planning",
+        "Afhandelen van klachten"
+      ],
+      "title": "",
+      "found": [
+        "Power BI",
+        "Klantgericht werken",
+        "Excel",
+        "Planning"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Power BI",
+        "Outlook",
+        "Excel",
+        "Heftruck"
+      ],
+      "soft": [
+        "Klantgericht werken",
+        "Oog voor detail",
+        "Initiatief"
+      ],
+      "title": "N/A",
+      "found": [
+        "Power BI",
+        "Klantgericht werken",
+        "Outlook",
+        "Excel"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_118": {
+    "error": null,
+    "truth": [
+      "Teamwork",
+      "SAP",
+      "Excel",
+      "SQL"
+    ],
+    "orig": {
+      "hard": [
+        "SQL",
+        "SAP",
+        "Excel",
+        "CRM"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative",
+        "planning",
+        "Teamwork"
+      ],
+      "title": "",
+      "found": [
+        "Teamwork",
+        "SAP",
+        "Excel",
+        "SQL"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SQL",
+        "SAP",
+        "Excel"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative",
+        "planning",
+        "Teamwork"
+      ],
+      "title": "",
+      "found": [
+        "Teamwork",
+        "SAP",
+        "Excel",
+        "SQL"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_119": {
+    "error": null,
+    "truth": [
+      "Outlook",
+      "SQL",
+      "Klantgericht werken"
+    ],
+    "orig": {
+      "hard": [
+        "SQL",
+        "Outlook"
+      ],
+      "soft": [
+        "Oog voor detail",
+        "Initiatief",
+        "Klantgericht werken"
+      ],
+      "title": "N/A",
+      "found": [
+        "Outlook",
+        "SQL",
+        "Klantgericht werken"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SQL",
+        "Outlook"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief",
+        "Klantgericht werken"
+      ],
+      "title": "",
+      "found": [
+        "Outlook",
+        "SQL",
+        "Klantgericht werken"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_120": {
+    "error": null,
+    "truth": [
+      "Outlook",
+      "Teamwork",
+      "SQL"
+    ],
+    "orig": {
+      "hard": [
+        "SQL",
+        "Outlook"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Good at planning",
+        "Teamwork"
+      ],
+      "title": "Administrative assistant",
+      "found": [
+        "Outlook",
+        "Teamwork",
+        "SQL"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SQL",
+        "Outlook"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative",
+        "planning",
+        "Teamwork"
+      ],
+      "title": "",
+      "found": [
+        "Outlook",
+        "Teamwork",
+        "SQL"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_121": {
+    "error": null,
+    "truth": [
+      "SQL",
+      "Teamwerk",
+      "Python"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "SQL",
+        "Heftruck"
+      ],
+      "soft": [
+        "Initiatief",
+        "Oog voor detail",
+        "Teamwerk"
+      ],
+      "title": "",
+      "found": [
+        "SQL",
+        "Teamwerk",
+        "Python"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "SQL"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief",
+        "Teamwerk"
+      ],
+      "title": "",
+      "found": [
+        "SQL",
+        "Teamwerk",
+        "Python"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_122": {
+    "error": null,
+    "truth": [
+      "SAP",
+      "SQL",
+      "Safety procedures",
+      "Excel"
+    ],
+    "orig": {
+      "hard": [
+        "SAP",
+        "SQL",
+        "Excel"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "",
+      "found": [
+        "SAP",
+        "SQL",
+        "Excel"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SAP",
+        "SQL",
+        "Excel"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "",
+      "found": [
+        "SAP",
+        "SQL",
+        "Excel"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_123": {
+    "error": null,
+    "truth": [
+      "Python",
+      "Outlook",
+      "Veiligheidsvoorschriften",
+      "Teamwerk"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "Outlook"
+      ],
+      "soft": [
+        "Gemotiveerde medewerker",
+        "Oog voor detail",
+        "Initiatief",
+        "Teamwerk"
+      ],
+      "title": "Magazijnier",
+      "found": [
+        "Python",
+        "Outlook",
+        "Teamwerk"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "Outlook",
+        "Duits",
+        "Nederlands"
+      ],
+      "soft": [
+        "Oog voor detail",
+        "Initiatief",
+        "Vlot in plannen",
+        "Teamwerk"
+      ],
+      "title": "Gemotiveerde medewerker",
+      "found": [
+        "Python",
+        "Outlook",
+        "Teamwerk"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_124": {
+    "error": null,
+    "truth": [
+      "SAP",
+      "Forklift licence",
+      "Teamwork",
+      "Customer focus",
+      "Power BI"
+    ],
+    "orig": {
+      "hard": [
+        "SAP",
+        "Power BI",
+        "Teamwork",
+        "Customer focus"
+      ],
+      "soft": [
+        "Initiative",
+        "Teamwork",
+        "Customer focus"
+      ],
+      "title": "Accounting assistant",
+      "found": [
+        "SAP",
+        "Teamwork",
+        "Customer focus",
+        "Power BI"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SAP",
+        "Power BI"
+      ],
+      "soft": [
+        "Teamwork",
+        "Customer focus",
+        "Initiative",
+        "Eye for detail"
+      ],
+      "title": "",
+      "found": [
+        "SAP",
+        "Teamwork",
+        "Customer focus",
+        "Power BI"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_125": {
+    "error": null,
+    "truth": [
+      "Power BI",
+      "Heftruckcertificaat",
+      "SAP",
+      "Python",
+      "SQL",
+      "Veiligheidsvoorschriften"
+    ],
+    "orig": {
+      "hard": [
+        "Power BI",
+        "SAP",
+        "Python",
+        "SQL",
+        "Heftruckcertificaat"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "Administratief medewerker",
+      "found": [
+        "Power BI",
+        "Heftruckcertificaat",
+        "SAP",
+        "Python",
+        "SQL"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Power BI",
+        "SAP",
+        "Python",
+        "SQL",
+        "Heftruckcertificaat"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "",
+      "found": [
+        "Power BI",
+        "Heftruckcertificaat",
+        "SAP",
+        "Python",
+        "SQL"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_126": {
+    "error": null,
+    "truth": [
+      "Python",
+      "Safety procedures",
+      "Customer focus",
+      "SAP"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "SAP",
+        "Forklift"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Customer focus"
+      ],
+      "title": "",
+      "found": [
+        "Python",
+        "Customer focus",
+        "SAP"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "SAP"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative",
+        "Customer focus"
+      ],
+      "title": "",
+      "found": [
+        "Python",
+        "Customer focus",
+        "SAP"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_127": {
+    "error": null,
+    "truth": [
+      "Outlook",
+      "Veiligheidsvoorschriften",
+      "Planning",
+      "Python",
+      "Klantgericht werken"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "Outlook",
+        "Planning"
+      ],
+      "soft": [
+        "Oog voor detail",
+        "Initiatief",
+        "Klantgericht werken"
+      ],
+      "title": "",
+      "found": [
+        "Outlook",
+        "Planning",
+        "Python",
+        "Klantgericht werken"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "Outlook"
+      ],
+      "soft": [
+        "Oog voor detail",
+        "Initiatief",
+        "Klantgericht werken"
+      ],
+      "title": "",
+      "found": [
+        "Outlook",
+        "Python",
+        "Klantgericht werken"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_128": {
+    "error": null,
+    "truth": [
+      "Outlook",
+      "Power BI",
+      "Customer focus",
+      "Excel",
+      "Safety procedures"
+    ],
+    "orig": {
+      "hard": [
+        "Outlook",
+        "Power BI",
+        "Excel"
+      ],
+      "soft": [
+        "Customer focus",
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "Customer service agent",
+      "found": [
+        "Outlook",
+        "Power BI",
+        "Customer focus",
+        "Excel"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Outlook",
+        "Power BI",
+        "Excel"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Customer focus"
+      ],
+      "title": "N/A",
+      "found": [
+        "Outlook",
+        "Power BI",
+        "Customer focus",
+        "Excel"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_129": {
+    "error": null,
+    "truth": [
+      "Heftruckcertificaat",
+      "Power BI",
+      "Outlook"
+    ],
+    "orig": {
+      "hard": [
+        "Power BI",
+        "Outlook",
+        "Heftruckcertificaat"
+      ],
+      "soft": [
+        "Gemotiveerde medewerker",
+        "Oog voor detail",
+        "Initiatief"
+      ],
+      "title": "Magazijnier",
+      "found": [
+        "Heftruckcertificaat",
+        "Power BI",
+        "Outlook"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Power BI",
+        "Outlook",
+        "Heftruckcertificaat"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "Gemotiveerde medewerker",
+      "found": [
+        "Heftruckcertificaat",
+        "Power BI",
+        "Outlook"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_130": {
+    "error": null,
+    "truth": [
+      "Outlook",
+      "Customer focus",
+      "Forklift licence",
+      "SQL",
+      "Planning",
+      "Safety procedures"
+    ],
+    "orig": {
+      "hard": [
+        "SQL",
+        "CRM",
+        "Outlook"
+      ],
+      "soft": [
+        "Customer focus",
+        "Initiative",
+        "Eye for detail"
+      ],
+      "title": "Customer service agent",
+      "found": [
+        "Outlook",
+        "Customer focus",
+        "SQL"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SQL",
+        "CRM",
+        "Outlook"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative",
+        "Customer focus",
+        "Planning"
+      ],
+      "title": "",
+      "found": [
+        "Outlook",
+        "Customer focus",
+        "SQL",
+        "Planning"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_131": {
+    "error": null,
+    "truth": [
+      "Excel",
+      "SAP",
+      "Python"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "Excel",
+        "SAP"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "Administratief medewerker",
+      "found": [
+        "Excel",
+        "SAP",
+        "Python"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "Excel",
+        "SAP"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "",
+      "found": [
+        "Excel",
+        "SAP",
+        "Python"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_132": {
+    "error": null,
+    "truth": [
+      "Forklift licence",
+      "Planning",
+      "Excel",
+      "Teamwork"
+    ],
+    "orig": {
+      "hard": [
+        "Excel",
+        "Forklift licence"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Teamwork"
+      ],
+      "title": "",
+      "found": [
+        "Forklift licence",
+        "Excel",
+        "Teamwork"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Excel",
+        "Planning"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Teamwork"
+      ],
+      "title": "",
+      "found": [
+        "Planning",
+        "Excel",
+        "Teamwork"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_133": {
+    "error": null,
+    "truth": [
+      "Teamwerk",
+      "Heftruckcertificaat",
+      "Veiligheidsvoorschriften",
+      "Word",
+      "Python"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "Heftruckcertificaat"
+      ],
+      "soft": [
+        "Initiatief",
+        "Oog voor detail",
+        "Teamwerk"
+      ],
+      "title": "HR-assistent",
+      "found": [
+        "Teamwerk",
+        "Heftruckcertificaat",
+        "Python"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "Heftruckcertificaat"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief",
+        "Teamwerk"
+      ],
+      "title": "HR-assistent",
+      "found": [
+        "Teamwerk",
+        "Heftruckcertificaat",
+        "Python"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_134": {
+    "error": null,
+    "truth": [
+      "Word",
+      "Teamwork",
+      "Customer focus",
+      "SQL"
+    ],
+    "orig": {
+      "hard": [
+        "SQL",
+        "Spanish",
+        "Dutch",
+        "English"
+      ],
+      "soft": [
+        "Teamwork",
+        "Customer focus",
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "Administrative assistant",
+      "found": [
+        "Teamwork",
+        "Customer focus",
+        "SQL"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SQL",
+        "Dutch",
+        "English"
+      ],
+      "soft": [
+        "Teamwork",
+        "Customer focus",
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "Administrative assistant",
+      "found": [
+        "Teamwork",
+        "Customer focus",
+        "SQL"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_135": {
+    "error": null,
+    "truth": [
+      "Outlook",
+      "Heftruckcertificaat",
+      "Word"
+    ],
+    "orig": {
+      "hard": [
+        "Outlook",
+        "Word"
+      ],
+      "soft": [
+        "Gemotiveerde medewerker",
+        "Oog voor detail",
+        "Initiatief"
+      ],
+      "title": "Technicus onderhoud",
+      "found": [
+        "Outlook",
+        "Word"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Duits (basis)",
+        "Nederlands (basis)",
+        "Engels (moedertaal)",
+        "Heftruckcertificaat"
+      ],
+      "soft": [
+        "Gemotiveerde medewerker",
+        "Oog voor detail",
+        "Initiatief"
+      ],
+      "title": "Technicus onderhoud",
+      "found": [
+        "Heftruckcertificaat"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_136": {
+    "error": null,
+    "truth": [
+      "Power BI",
+      "Forklift licence",
+      "Word",
+      "Teamwork",
+      "Customer focus",
+      "Python"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "Power BI",
+        "Word",
+        "Forklift licence"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Teamwork",
+        "Customer focus"
+      ],
+      "title": "",
+      "found": [
+        "Power BI",
+        "Forklift licence",
+        "Word",
+        "Teamwork",
+        "Customer focus",
+        "Python"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "Power BI",
+        "Word",
+        "Forklift licence"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Teamwork",
+        "Customer focus"
+      ],
+      "title": "",
+      "found": [
+        "Power BI",
+        "Forklift licence",
+        "Word",
+        "Teamwork",
+        "Customer focus",
+        "Python"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_137": {
+    "error": null,
+    "truth": [
+      "SAP",
+      "Klantgericht werken",
+      "Word",
+      "Heftruckcertificaat"
+    ],
+    "orig": {
+      "hard": [
+        "SAP",
+        "Word"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief",
+        "Klantgericht werken"
+      ],
+      "title": "Boekhoudkundig assistent",
+      "found": [
+        "SAP",
+        "Klantgericht werken",
+        "Word"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SAP",
+        "Word"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief",
+        "Klantgericht werken"
+      ],
+      "title": "Boekhoudkundig assistent",
+      "found": [
+        "SAP",
+        "Klantgericht werken",
+        "Word"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_138": {
+    "error": null,
+    "truth": [
+      "SQL",
+      "SAP",
+      "Customer focus",
+      "Word"
+    ],
+    "orig": {
+      "hard": [
+        "SQL",
+        "SAP",
+        "Word"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative",
+        "Customer focus"
+      ],
+      "title": "N/A",
+      "found": [
+        "SQL",
+        "SAP",
+        "Customer focus",
+        "Word"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SQL",
+        "SAP",
+        "Word"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative",
+        "Customer focus"
+      ],
+      "title": "",
+      "found": [
+        "SQL",
+        "SAP",
+        "Customer focus",
+        "Word"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_139": {
+    "error": null,
+    "truth": [
+      "Excel",
+      "SAP",
+      "Outlook",
+      "Veiligheidsvoorschriften"
+    ],
+    "orig": {
+      "hard": [
+        "Excel",
+        "SAP",
+        "Outlook",
+        "Technisch secundair Elektromechanica"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "Bachelor Toegepaste Informatica",
+      "found": [
+        "Excel",
+        "SAP",
+        "Outlook"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Excel",
+        "SAP",
+        "Outlook",
+        "Elektromechanica"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief",
+        "vlot in plannen"
+      ],
+      "title": "Bachelor Toegepaste Informatica",
+      "found": [
+        "Excel",
+        "SAP",
+        "Outlook"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_140": {
+    "error": null,
+    "truth": [
+      "Forklift licence",
+      "Python",
+      "Safety procedures",
+      "Planning"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "Planning"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "",
+      "found": [
+        "Python",
+        "Planning"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "Forklift licence"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "N/A",
+      "found": [
+        "Forklift licence",
+        "Python"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_141": {
+    "error": null,
+    "truth": [
+      "Power BI",
+      "Klantgericht werken",
+      "SQL"
+    ],
+    "orig": {
+      "hard": [
+        "Power BI",
+        "SQL",
+        "CRM"
+      ],
+      "soft": [
+        "Klantgericht werken",
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "Klantendienstmedewerker",
+      "found": [
+        "Power BI",
+        "Klantgericht werken",
+        "SQL"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Power BI",
+        "SQL",
+        "CRM"
+      ],
+      "soft": [
+        "Klantgericht werken",
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "Klantendienstmedewerker",
+      "found": [
+        "Power BI",
+        "Klantgericht werken",
+        "SQL"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_142": {
+    "error": null,
+    "truth": [
+      "SAP",
+      "Word",
+      "Planning",
+      "Customer focus",
+      "SQL"
+    ],
+    "orig": {
+      "hard": [
+        "SAP",
+        "Word",
+        "Planning",
+        "SQL"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative",
+        "Customer focus"
+      ],
+      "title": "Accounting assistant",
+      "found": [
+        "SAP",
+        "Word",
+        "Planning",
+        "Customer focus",
+        "SQL"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SQL",
+        "SAP",
+        "Word"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative",
+        "Customer focus"
+      ],
+      "title": "N/A",
+      "found": [
+        "SAP",
+        "Word",
+        "Customer focus",
+        "SQL"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_143": {
+    "error": null,
+    "truth": [
+      "Outlook",
+      "Power BI",
+      "SQL",
+      "Excel",
+      "SAP"
+    ],
+    "orig": {
+      "hard": [
+        "Power BI",
+        "SQL",
+        "Excel",
+        "SAP",
+        "Outlook"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "",
+      "found": [
+        "Outlook",
+        "Power BI",
+        "SQL",
+        "Excel",
+        "SAP"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Power BI",
+        "SQL",
+        "Excel",
+        "SAP",
+        "Outlook"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "",
+      "found": [
+        "Outlook",
+        "Power BI",
+        "SQL",
+        "Excel",
+        "SAP"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_144": {
+    "error": null,
+    "truth": [
+      "Customer focus",
+      "SAP",
+      "SQL",
+      "Excel",
+      "Teamwork",
+      "Power BI"
+    ],
+    "orig": {
+      "hard": [
+        "SQL",
+        "Power BI",
+        "Excel",
+        "SAP"
+      ],
+      "soft": [
+        "Customer focus",
+        "Teamwork",
+        "Initiative",
+        "Eye for detail"
+      ],
+      "title": "HR assistant",
+      "found": [
+        "Customer focus",
+        "SAP",
+        "SQL",
+        "Excel",
+        "Teamwork",
+        "Power BI"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SQL",
+        "Power BI",
+        "Excel",
+        "SAP"
+      ],
+      "soft": [
+        "Customer focus",
+        "Teamwork",
+        "Initiative",
+        "Eye for detail"
+      ],
+      "title": "N/A",
+      "found": [
+        "Customer focus",
+        "SAP",
+        "SQL",
+        "Excel",
+        "Teamwork",
+        "Power BI"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_145": {
+    "error": null,
+    "truth": [
+      "Planning",
+      "Outlook",
+      "SAP"
+    ],
+    "orig": {
+      "hard": [
+        "Outlook",
+        "SAP",
+        "Planning"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "Technicus onderhoud",
+      "found": [
+        "Planning",
+        "Outlook",
+        "SAP"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Outlook",
+        "SAP",
+        "Planning"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "Technicus onderhoud",
+      "found": [
+        "Planning",
+        "Outlook",
+        "SAP"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_146": {
+    "error": null,
+    "truth": [
+      "SAP",
+      "Outlook",
+      "Excel",
+      "Safety procedures"
+    ],
+    "orig": {
+      "hard": [
+        "SAP",
+        "Outlook",
+        "Excel",
+        "Safety procedures"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "Accounting assistant",
+      "found": [
+        "SAP",
+        "Outlook",
+        "Excel",
+        "Safety procedures"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SAP",
+        "Outlook",
+        "Excel",
+        "Safety procedures"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "Accounting assistant",
+      "found": [
+        "SAP",
+        "Outlook",
+        "Excel",
+        "Safety procedures"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_147": {
+    "error": null,
+    "truth": [
+      "Excel",
+      "SQL",
+      "Klantgericht werken"
+    ],
+    "orig": {
+      "hard": [
+        "SQL",
+        "Excel"
+      ],
+      "soft": [
+        "Klantgericht werken",
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "Administratief medewerker",
+      "found": [
+        "Excel",
+        "SQL",
+        "Klantgericht werken"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Excel",
+        "SQL"
+      ],
+      "soft": [
+        "Klantgericht werken",
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "Gemotiveerde medewerker",
+      "found": [
+        "Excel",
+        "SQL",
+        "Klantgericht werken"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_148": {
+    "error": null,
+    "truth": [
+      "Excel",
+      "Power BI",
+      "Python"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "Power BI",
+        "Excel"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "",
+      "found": [
+        "Excel",
+        "Power BI",
+        "Python"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "Power BI",
+        "Excel"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative"
+      ],
+      "title": "N/A",
+      "found": [
+        "Excel",
+        "Power BI",
+        "Python"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_149": {
+    "error": null,
+    "truth": [
+      "Veiligheidsvoorschriften",
+      "Planning",
+      "Excel"
+    ],
+    "orig": {
+      "hard": [
+        "Excel",
+        "Oog voor detail",
+        "Initiatief"
+      ],
+      "soft": [
+        "Oog voor detail",
+        "Initiatief"
+      ],
+      "title": "Medewerker",
+      "found": [
+        "Excel"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Excel"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "",
+      "found": [
+        "Excel"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_150": {
+    "error": null,
+    "truth": [
+      "Planning",
+      "Word",
+      "Forklift licence",
+      "SQL",
+      "Power BI",
+      "Excel"
+    ],
+    "orig": {
+      "hard": [
+        "SQL",
+        "Power BI",
+        "Excel",
+        "Word",
+        "Forklift licence"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative"
+      ],
+      "title": "",
+      "found": [
+        "Word",
+        "Forklift licence",
+        "SQL",
+        "Power BI",
+        "Excel"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SQL",
+        "Power BI",
+        "Excel",
+        "Word",
+        "Forklift licence"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative"
+      ],
+      "title": "",
+      "found": [
+        "Word",
+        "Forklift licence",
+        "SQL",
+        "Power BI",
+        "Excel"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_151": {
+    "error": null,
+    "truth": [
+      "Planning",
+      "SQL",
+      "SAP",
+      "Power BI"
+    ],
+    "orig": {
+      "hard": [
+        "SQL",
+        "SAP",
+        "Power BI",
+        "CRM"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief",
+        "Planning"
+      ],
+      "title": "Klantendienstmedewerker",
+      "found": [
+        "Planning",
+        "SQL",
+        "SAP",
+        "Power BI"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SQL",
+        "SAP",
+        "Power BI",
+        "CRM"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "Klantendienstmedewerker",
+      "found": [
+        "SQL",
+        "SAP",
+        "Power BI"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_152": {
+    "error": null,
+    "truth": [
+      "Python",
+      "Safety procedures",
+      "SQL",
+      "Teamwork",
+      "Power BI"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "SQL",
+        "Power BI",
+        "German",
+        "French",
+        "English"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Teamwork"
+      ],
+      "title": "Accounting assistant",
+      "found": [
+        "Python",
+        "SQL",
+        "Teamwork",
+        "Power BI"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "SQL",
+        "Power BI"
+      ],
+      "soft": [
+        "Teamwork",
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "N/A",
+      "found": [
+        "Python",
+        "SQL",
+        "Teamwork",
+        "Power BI"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_153": {
+    "error": null,
+    "truth": [
+      "Power BI",
+      "Klantgericht werken",
+      "Heftruckcertificaat",
+      "Outlook",
+      "Excel"
+    ],
+    "orig": {
+      "hard": [
+        "Power BI",
+        "Excel",
+        "Outlook",
+        "Heftruckcertificaat"
+      ],
+      "soft": [
+        "Klantgericht werken",
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "Boekhoudkundig assistent",
+      "found": [
+        "Power BI",
+        "Klantgericht werken",
+        "Heftruckcertificaat",
+        "Outlook",
+        "Excel"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Power BI",
+        "Excel",
+        "Outlook",
+        "Heftruckcertificaat"
+      ],
+      "soft": [
+        "Klantgericht werken",
+        "oog voor detail",
+        "initiatief",
+        "vlot in plannen"
+      ],
+      "title": "Gemotiveerde medewerker",
+      "found": [
+        "Power BI",
+        "Klantgericht werken",
+        "Heftruckcertificaat",
+        "Outlook",
+        "Excel"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_154": {
+    "error": null,
+    "truth": [
+      "Excel",
+      "Power BI",
+      "Outlook"
+    ],
+    "orig": {
+      "hard": [
+        "Excel",
+        "Power BI",
+        "Outlook"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative",
+        "planning"
+      ],
+      "title": "Maintenance technician",
+      "found": [
+        "Excel",
+        "Power BI",
+        "Outlook"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Excel",
+        "Power BI",
+        "Outlook"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative",
+        "planning"
+      ],
+      "title": "",
+      "found": [
+        "Excel",
+        "Power BI",
+        "Outlook"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_155": {
+    "error": null,
+    "truth": [
+      "Excel",
+      "Teamwerk",
+      "Planning",
+      "SAP",
+      "Python"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "Excel",
+        "SAP",
+        "Teamwerk",
+        "Planning"
+      ],
+      "soft": [
+        "Teamwerk",
+        "Planning",
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "Administratief medewerker",
+      "found": [
+        "Excel",
+        "Teamwerk",
+        "Planning",
+        "SAP",
+        "Python"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "Excel",
+        "SAP"
+      ],
+      "soft": [
+        "Initiatief",
+        "Oog voor detail",
+        "Teamwerk",
+        "Planning"
+      ],
+      "title": "Administratief medewerker",
+      "found": [
+        "Excel",
+        "Teamwerk",
+        "Planning",
+        "SAP",
+        "Python"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_156": {
+    "error": null,
+    "truth": [
+      "Forklift licence",
+      "Customer focus",
+      "Teamwork",
+      "SQL",
+      "Word",
+      "SAP"
+    ],
+    "orig": {
+      "hard": [
+        "SQL",
+        "CRM",
+        "SAP",
+        "Word"
+      ],
+      "soft": [
+        "Customer focus",
+        "Teamwork",
+        "Initiative",
+        "Eye for detail"
+      ],
+      "title": "",
+      "found": [
+        "Customer focus",
+        "Teamwork",
+        "SQL",
+        "Word",
+        "SAP"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SQL",
+        "CRM",
+        "SAP",
+        "Word"
+      ],
+      "soft": [
+        "Customer focus",
+        "Teamwork",
+        "Initiative",
+        "Eye for detail"
+      ],
+      "title": "",
+      "found": [
+        "Customer focus",
+        "Teamwork",
+        "SQL",
+        "Word",
+        "SAP"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_157": {
+    "error": null,
+    "truth": [
+      "SQL",
+      "Teamwerk",
+      "Outlook",
+      "Heftruckcertificaat"
+    ],
+    "orig": {
+      "hard": [
+        "SQL",
+        "Outlook"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief",
+        "Teamwerk"
+      ],
+      "title": "Technicus onderhoud",
+      "found": [
+        "SQL",
+        "Teamwerk",
+        "Outlook"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SQL",
+        "Outlook"
+      ],
+      "soft": [
+        "Initiatief",
+        "Oog voor detail",
+        "Teamwerk"
+      ],
+      "title": "N/A",
+      "found": [
+        "SQL",
+        "Teamwerk",
+        "Outlook"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_158": {
+    "error": null,
+    "truth": [
+      "Python",
+      "Outlook",
+      "Forklift licence",
+      "SQL",
+      "Word",
+      "SAP"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "SQL",
+        "Outlook",
+        "Word",
+        "SAP",
+        "German",
+        "Dutch"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "Accounting assistant",
+      "found": [
+        "Python",
+        "Outlook",
+        "SQL",
+        "Word",
+        "SAP"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "SQL",
+        "Outlook",
+        "Word",
+        "SAP",
+        "German",
+        "Dutch"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "N/A",
+      "found": [
+        "Python",
+        "Outlook",
+        "SQL",
+        "Word",
+        "SAP"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_159": {
+    "error": null,
+    "truth": [
+      "SQL",
+      "Veiligheidsvoorschriften",
+      "SAP",
+      "Klantgericht werken"
+    ],
+    "orig": {
+      "hard": [
+        "SQL",
+        "SAP",
+        "Veiligheidsvoorschriften"
+      ],
+      "soft": [
+        "Oog voor detail",
+        "Initiatief",
+        "Klantgericht werken"
+      ],
+      "title": "Gemotiveerde medewerker",
+      "found": [
+        "SQL",
+        "Veiligheidsvoorschriften",
+        "SAP",
+        "Klantgericht werken"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SQL",
+        "SAP"
+      ],
+      "soft": [
+        "Gemotiveerde medewerker",
+        "Oog voor detail",
+        "Initiatief",
+        "Klantgericht werken"
+      ],
+      "title": "N/A",
+      "found": [
+        "SQL",
+        "SAP",
+        "Klantgericht werken"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_160": {
+    "error": null,
+    "truth": [
+      "Power BI",
+      "SQL",
+      "Planning",
+      "SAP",
+      "Teamwork",
+      "Outlook"
+    ],
+    "orig": {
+      "hard": [
+        "Power BI",
+        "SQL",
+        "SAP",
+        "Outlook"
+      ],
+      "soft": [
+        "Eye for detail",
+        "Initiative",
+        "Teamwork"
+      ],
+      "title": "Administrative Assistant",
+      "found": [
+        "Power BI",
+        "SQL",
+        "SAP",
+        "Teamwork",
+        "Outlook"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Power BI",
+        "SQL",
+        "SAP",
+        "Outlook"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Teamwork"
+      ],
+      "title": "",
+      "found": [
+        "Power BI",
+        "SQL",
+        "SAP",
+        "Teamwork",
+        "Outlook"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_161": {
+    "error": null,
+    "truth": [
+      "Planning",
+      "SQL",
+      "Excel",
+      "Klantgericht werken"
+    ],
+    "orig": {
+      "hard": [
+        "SQL",
+        "Excel",
+        "CRM"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief",
+        "Klantgericht werken"
+      ],
+      "title": "HR-assistent",
+      "found": [
+        "SQL",
+        "Excel",
+        "Klantgericht werken"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SQL",
+        "Excel",
+        "CRM"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief",
+        "Klantgericht werken"
+      ],
+      "title": "",
+      "found": [
+        "SQL",
+        "Excel",
+        "Klantgericht werken"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_162": {
+    "error": null,
+    "truth": [
+      "Outlook",
+      "Planning",
+      "Python"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "Outlook"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "",
+      "found": [
+        "Outlook",
+        "Python"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "Outlook"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative"
+      ],
+      "title": "",
+      "found": [
+        "Outlook",
+        "Python"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_163": {
+    "error": null,
+    "truth": [
+      "Heftruckcertificaat",
+      "Excel",
+      "Word"
+    ],
+    "orig": {
+      "hard": [
+        "Excel",
+        "Word",
+        "Heftruck"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "",
+      "found": [
+        "Excel",
+        "Word"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Excel",
+        "Word",
+        "Heftruckcertificaat"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "Technicus onderhoud",
+      "found": [
+        "Heftruckcertificaat",
+        "Excel",
+        "Word"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_164": {
+    "error": null,
+    "truth": [
+      "Excel",
+      "Python",
+      "Teamwork",
+      "Planning",
+      "SQL"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "SQL",
+        "Excel"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Teamwork",
+        "Planning"
+      ],
+      "title": "Maintenance technician",
+      "found": [
+        "Excel",
+        "Python",
+        "Teamwork",
+        "Planning",
+        "SQL"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "SQL",
+        "Excel"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Teamwork",
+        "Planning"
+      ],
+      "title": "",
+      "found": [
+        "Excel",
+        "Python",
+        "Teamwork",
+        "Planning",
+        "SQL"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_165": {
+    "error": null,
+    "truth": [
+      "Outlook",
+      "SQL",
+      "Python"
+    ],
+    "orig": {
+      "hard": [
+        "SQL",
+        "Python",
+        "Outlook"
+      ],
+      "soft": [],
+      "title": "Motivated employee",
+      "found": [
+        "Outlook",
+        "SQL",
+        "Python"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SQL",
+        "Python",
+        "Outlook"
+      ],
+      "soft": [
+        "Gemotiveerde medewerker",
+        "Oog voor detail",
+        "Initiatief"
+      ],
+      "title": "Administratief medewerker",
+      "found": [
+        "Outlook",
+        "SQL",
+        "Python"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_166": {
+    "error": null,
+    "truth": [
+      "Power BI",
+      "Word",
+      "Teamwork",
+      "SAP"
+    ],
+    "orig": {
+      "hard": [
+        "Power BI",
+        "Word",
+        "SAP"
+      ],
+      "soft": [
+        "Eye for detail",
+        "Initiative",
+        "Teamwork"
+      ],
+      "title": "",
+      "found": [
+        "Power BI",
+        "Word",
+        "Teamwork",
+        "SAP"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Power BI",
+        "Word",
+        "SAP"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative",
+        "Teamwork"
+      ],
+      "title": "",
+      "found": [
+        "Power BI",
+        "Word",
+        "Teamwork",
+        "SAP"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_167": {
+    "error": null,
+    "truth": [
+      "Outlook",
+      "Teamwerk",
+      "SQL",
+      "Word",
+      "Veiligheidsvoorschriften",
+      "Python"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "SQL",
+        "Outlook",
+        "Word"
+      ],
+      "soft": [
+        "Initiatief",
+        "Oog voor detail",
+        "Teamwerk"
+      ],
+      "title": "N/A",
+      "found": [
+        "Outlook",
+        "Teamwerk",
+        "SQL",
+        "Word",
+        "Python"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "SQL",
+        "Outlook",
+        "Word"
+      ],
+      "soft": [
+        "Initiatief",
+        "Oog voor detail",
+        "Teamwerk"
+      ],
+      "title": "N/A",
+      "found": [
+        "Outlook",
+        "Teamwerk",
+        "SQL",
+        "Word",
+        "Python"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_168": {
+    "error": null,
+    "truth": [
+      "Customer focus",
+      "Teamwork",
+      "Outlook"
+    ],
+    "orig": {
+      "hard": [
+        "Outlook"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Customer focus",
+        "Teamwork"
+      ],
+      "title": "HR assistant",
+      "found": [
+        "Customer focus",
+        "Teamwork",
+        "Outlook"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "German",
+        "Dutch",
+        "English",
+        "Outlook"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Customer focus",
+        "Teamwork"
+      ],
+      "title": "",
+      "found": [
+        "Customer focus",
+        "Teamwork",
+        "Outlook"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_169": {
+    "error": null,
+    "truth": [
+      "Heftruckcertificaat",
+      "Klantgericht werken",
+      "SQL",
+      "Excel",
+      "Planning"
+    ],
+    "orig": {
+      "hard": [
+        "SQL",
+        "Excel",
+        "Heftruckcertificaat"
+      ],
+      "soft": [
+        "Oog voor detail",
+        "Initiatief",
+        "Klantgericht werken"
+      ],
+      "title": "Magazijnier",
+      "found": [
+        "Heftruckcertificaat",
+        "Klantgericht werken",
+        "SQL",
+        "Excel"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SQL",
+        "Excel",
+        "Heftruckcertificaat"
+      ],
+      "soft": [
+        "Oog voor detail",
+        "Initiatief",
+        "Klantgericht werken"
+      ],
+      "title": "Magazijnier",
+      "found": [
+        "Heftruckcertificaat",
+        "Klantgericht werken",
+        "SQL",
+        "Excel"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_170": {
+    "error": null,
+    "truth": [
+      "SAP",
+      "Safety procedures",
+      "Forklift licence"
+    ],
+    "orig": {
+      "hard": [
+        "SAP",
+        "English",
+        "French",
+        "German"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Planning"
+      ],
+      "title": "HR assistant",
+      "found": [
+        "SAP"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SAP",
+        "English",
+        "French",
+        "German"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "HR assistant",
+      "found": [
+        "SAP"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_171": {
+    "error": null,
+    "truth": [
+      "Veiligheidsvoorschriften",
+      "Outlook",
+      "SQL"
+    ],
+    "orig": {
+      "hard": [
+        "Outlook",
+        "SQL"
+      ],
+      "soft": [
+        "Oog voor detail",
+        "Initiatief"
+      ],
+      "title": "Gemotiveerde medewerker",
+      "found": [
+        "Outlook",
+        "SQL"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SQL",
+        "Outlook",
+        "Engels",
+        "Nederlands"
+      ],
+      "soft": [
+        "Gemotiveerde medewerker",
+        "Oog voor detail",
+        "Initiatief"
+      ],
+      "title": "Boekhoudkundig assistent",
+      "found": [
+        "Outlook",
+        "SQL"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_172": {
+    "error": null,
+    "truth": [
+      "Customer focus",
+      "Safety procedures",
+      "Outlook",
+      "Power BI"
+    ],
+    "orig": {
+      "hard": [
+        "Outlook",
+        "Power BI",
+        "Stock management",
+        "Order picking"
+      ],
+      "soft": [
+        "Eye for detail",
+        "Initiative",
+        "Customer focus"
+      ],
+      "title": "Administrative assistant",
+      "found": [
+        "Customer focus",
+        "Outlook",
+        "Power BI"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Outlook",
+        "Power BI"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative",
+        "Customer focus"
+      ],
+      "title": "Administrative assistant",
+      "found": [
+        "Customer focus",
+        "Outlook",
+        "Power BI"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_173": {
+    "error": null,
+    "truth": [
+      "Heftruckcertificaat",
+      "Veiligheidsvoorschriften",
+      "Outlook",
+      "Teamwerk",
+      "Word",
+      "Python"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "Outlook",
+        "Word",
+        "Heftruckcertificaat"
+      ],
+      "soft": [
+        "Teamwerk",
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "",
+      "found": [
+        "Heftruckcertificaat",
+        "Outlook",
+        "Teamwerk",
+        "Word",
+        "Python"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "Outlook",
+        "Word"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief",
+        "Teamwerk"
+      ],
+      "title": "",
+      "found": [
+        "Outlook",
+        "Teamwerk",
+        "Word",
+        "Python"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_174": {
+    "error": null,
+    "truth": [
+      "Customer focus",
+      "Forklift licence",
+      "Excel"
+    ],
+    "orig": {
+      "hard": [
+        "Excel",
+        "Forklift licence"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative",
+        "Customer focus"
+      ],
+      "title": "Warehouse operator",
+      "found": [
+        "Customer focus",
+        "Forklift licence",
+        "Excel"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Excel",
+        "Forklift licence"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative",
+        "Customer focus"
+      ],
+      "title": "",
+      "found": [
+        "Customer focus",
+        "Forklift licence",
+        "Excel"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_175": {
+    "error": null,
+    "truth": [
+      "Excel",
+      "Word",
+      "Planning",
+      "Klantgericht werken",
+      "Python",
+      "Veiligheidsvoorschriften"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "Excel",
+        "Word",
+        "CRM"
+      ],
+      "soft": [
+        "Oog voor detail",
+        "Initiatief",
+        "Klantgericht werken"
+      ],
+      "title": "Boekhoudkundig assistent",
+      "found": [
+        "Excel",
+        "Word",
+        "Klantgericht werken",
+        "Python"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "Excel",
+        "Word",
+        "CRM"
+      ],
+      "soft": [
+        "Oog voor detail",
+        "Initiatief",
+        "Klantgericht werken"
+      ],
+      "title": "Boekhoudkundig assistent",
+      "found": [
+        "Excel",
+        "Word",
+        "Klantgericht werken",
+        "Python"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_176": {
+    "error": null,
+    "truth": [
+      "SQL",
+      "Python",
+      "Forklift licence"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "SQL",
+        "CRM",
+        "Forklift licence"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "Customer Service Agent",
+      "found": [
+        "SQL",
+        "Python",
+        "Forklift licence"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SQL",
+        "Python",
+        "CRM"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "Customer service agent",
+      "found": [
+        "SQL",
+        "Python"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_177": {
+    "error": null,
+    "truth": [
+      "Excel",
+      "Power BI",
+      "SAP"
+    ],
+    "orig": {
+      "hard": [
+        "Excel",
+        "Power BI",
+        "SAP"
+      ],
+      "soft": [
+        "Gemotiveerde medewerker",
+        "Oog voor detail",
+        "Initiatief"
+      ],
+      "title": "Technicus onderhoud",
+      "found": [
+        "Excel",
+        "Power BI",
+        "SAP"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Excel",
+        "Power BI",
+        "SAP"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "Gemotiveerde medewerker",
+      "found": [
+        "Excel",
+        "Power BI",
+        "SAP"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_178": {
+    "error": null,
+    "truth": [
+      "Word",
+      "Forklift licence",
+      "SAP",
+      "Python"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "SAP",
+        "Word",
+        "Forklift licence"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative"
+      ],
+      "title": "",
+      "found": [
+        "Word",
+        "Forklift licence",
+        "SAP",
+        "Python"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "SAP",
+        "Word",
+        "Forklift licence"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative"
+      ],
+      "title": "",
+      "found": [
+        "Word",
+        "Forklift licence",
+        "SAP",
+        "Python"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_179": {
+    "error": null,
+    "truth": [
+      "Excel",
+      "Word",
+      "Outlook"
+    ],
+    "orig": {
+      "hard": [
+        "Excel",
+        "Word",
+        "Outlook"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "Bachelor Toegepaste Informatica",
+      "found": [
+        "Excel",
+        "Word",
+        "Outlook"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Excel",
+        "Word",
+        "Outlook"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "",
+      "found": [
+        "Excel",
+        "Word",
+        "Outlook"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_180": {
+    "error": null,
+    "truth": [
+      "Word",
+      "Python",
+      "SQL",
+      "Customer focus",
+      "SAP",
+      "Teamwork"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "SQL",
+        "SAP",
+        "Word"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Customer focus",
+        "Teamwork"
+      ],
+      "title": "Administrative assistant",
+      "found": [
+        "Word",
+        "Python",
+        "SQL",
+        "Customer focus",
+        "SAP",
+        "Teamwork"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "SQL",
+        "SAP",
+        "Word"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative",
+        "Customer focus",
+        "Teamwork"
+      ],
+      "title": "",
+      "found": [
+        "Word",
+        "Python",
+        "SQL",
+        "Customer focus",
+        "SAP",
+        "Teamwork"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_181": {
+    "error": null,
+    "truth": [
+      "Heftruckcertificaat",
+      "Power BI",
+      "Python",
+      "Word",
+      "Teamwerk",
+      "Planning"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "Power BI",
+        "Word",
+        "CRM"
+      ],
+      "soft": [
+        "Planning"
+      ],
+      "title": "N/A",
+      "found": [
+        "Power BI",
+        "Python",
+        "Word",
+        "Planning"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "Power BI",
+        "Word",
+        "CRM"
+      ],
+      "soft": [
+        "Initiatief",
+        "Oog voor detail",
+        "Teamwerk",
+        "Planning"
+      ],
+      "title": "Bachelor Toegepaste Informatica",
+      "found": [
+        "Power BI",
+        "Python",
+        "Word",
+        "Teamwerk",
+        "Planning"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_182": {
+    "error": null,
+    "truth": [
+      "Power BI",
+      "Safety procedures",
+      "Customer focus",
+      "SAP",
+      "Teamwork",
+      "Planning"
+    ],
+    "orig": {
+      "hard": [
+        "Power BI",
+        "SAP",
+        "French",
+        "German",
+        "Dutch"
+      ],
+      "soft": [
+        "Customer focus",
+        "Teamwork",
+        "Planning",
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "Maintenance technician",
+      "found": [
+        "Power BI",
+        "Customer focus",
+        "SAP",
+        "Teamwork",
+        "Planning"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Power BI",
+        "SAP",
+        "Machine maintenance",
+        "Checklists"
+      ],
+      "soft": [
+        "Customer focus",
+        "Teamwork",
+        "Planning",
+        "Motivated",
+        "Eye for detail",
+        "Initiative"
+      ],
+      "title": "Maintenance technician",
+      "found": [
+        "Power BI",
+        "Customer focus",
+        "SAP",
+        "Teamwork",
+        "Planning"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_183": {
+    "error": null,
+    "truth": [
+      "Python",
+      "Power BI",
+      "Heftruckcertificaat",
+      "Veiligheidsvoorschriften"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "Power BI",
+        "Heftruckcertificaat"
+      ],
+      "soft": [
+        "Gemotiveerde medewerker",
+        "Oog voor detail",
+        "Initiatief"
+      ],
+      "title": "",
+      "found": [
+        "Python",
+        "Power BI",
+        "Heftruckcertificaat"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "Power BI",
+        "Heftruckcertificaat"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "Gemotiveerde medewerker",
+      "found": [
+        "Python",
+        "Power BI",
+        "Heftruckcertificaat"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_184": {
+    "error": null,
+    "truth": [
+      "Outlook",
+      "Teamwork",
+      "SAP"
+    ],
+    "orig": {
+      "hard": [
+        "Outlook",
+        "SAP",
+        "Teamwork"
+      ],
+      "soft": [
+        "Teamwork"
+      ],
+      "title": "Administrative assistant",
+      "found": [
+        "Outlook",
+        "Teamwork",
+        "SAP"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Outlook",
+        "SAP"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Teamwork"
+      ],
+      "title": "",
+      "found": [
+        "Outlook",
+        "Teamwork",
+        "SAP"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_185": {
+    "error": null,
+    "truth": [
+      "Excel",
+      "Veiligheidsvoorschriften",
+      "SQL"
+    ],
+    "orig": {
+      "hard": [
+        "SQL",
+        "Excel",
+        "CRM"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "Technicus onderhoud",
+      "found": [
+        "Excel",
+        "SQL"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SQL",
+        "Excel",
+        "CRM"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "N/A",
+      "found": [
+        "Excel",
+        "SQL"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_186": {
+    "error": null,
+    "truth": [
+      "Safety procedures",
+      "Excel",
+      "Word"
+    ],
+    "orig": {
+      "hard": [
+        "Excel",
+        "Word"
+      ],
+      "soft": [
+        "Initiative",
+        "Planning"
+      ],
+      "title": "Accounting assistant",
+      "found": [
+        "Excel",
+        "Word"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Excel",
+        "Word"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative"
+      ],
+      "title": "",
+      "found": [
+        "Excel",
+        "Word"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_187": {
+    "error": null,
+    "truth": [
+      "Heftruckcertificaat",
+      "Teamwerk",
+      "Klantgericht werken",
+      "SQL",
+      "Word"
+    ],
+    "orig": {
+      "hard": [
+        "SQL",
+        "Word"
+      ],
+      "soft": [
+        "Teamwerk",
+        "Klantgericht werken",
+        "Initiatief",
+        "Oog voor detail"
+      ],
+      "title": "Bachelor Toegepaste Informatica",
+      "found": [
+        "Teamwerk",
+        "Klantgericht werken",
+        "SQL",
+        "Word"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SQL",
+        "Word"
+      ],
+      "soft": [
+        "Teamwerk",
+        "Klantgericht werken",
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "Bachelor Toegepaste Informatica",
+      "found": [
+        "Teamwerk",
+        "Klantgericht werken",
+        "SQL",
+        "Word"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_188": {
+    "error": null,
+    "truth": [
+      "Power BI",
+      "SAP",
+      "Teamwork",
+      "Outlook"
+    ],
+    "orig": {
+      "hard": [
+        "Power BI",
+        "SAP",
+        "Outlook",
+        "CRM"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Teamwork"
+      ],
+      "title": "HR Assistant",
+      "found": [
+        "Power BI",
+        "SAP",
+        "Teamwork",
+        "Outlook"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Power BI",
+        "SAP",
+        "English",
+        "German",
+        "Dutch",
+        "Outlook",
+        "CRM"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Teamwork"
+      ],
+      "title": "N/A",
+      "found": [
+        "Power BI",
+        "SAP",
+        "Teamwork",
+        "Outlook"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_189": {
+    "error": null,
+    "truth": [
+      "Teamwerk",
+      "Outlook",
+      "Veiligheidsvoorschriften",
+      "Heftruckcertificaat",
+      "Word",
+      "SAP"
+    ],
+    "orig": {
+      "hard": [
+        "Outlook",
+        "Word",
+        "SAP",
+        "CRM"
+      ],
+      "soft": [],
+      "title": "Motivated employee",
+      "found": [
+        "Outlook",
+        "Word",
+        "SAP"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Outlook",
+        "Word",
+        "SAP",
+        "CRM",
+        "Heftruckcertificaat"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief",
+        "Teamwerk"
+      ],
+      "title": "Gemotiveerde medewerker",
+      "found": [
+        "Teamwerk",
+        "Outlook",
+        "Heftruckcertificaat",
+        "Word",
+        "SAP"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_190": {
+    "error": null,
+    "truth": [
+      "Python",
+      "Outlook",
+      "SQL"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "SQL",
+        "Outlook"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative"
+      ],
+      "title": "Administrative assistant",
+      "found": [
+        "Python",
+        "Outlook",
+        "SQL"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "SQL",
+        "Outlook"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative"
+      ],
+      "title": "",
+      "found": [
+        "Python",
+        "Outlook",
+        "SQL"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_191": {
+    "error": null,
+    "truth": [
+      "Heftruckcertificaat",
+      "Klantgericht werken",
+      "Veiligheidsvoorschriften"
+    ],
+    "orig": {
+      "hard": [
+        "Heftruckcertificaat"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief",
+        "Klantgericht werken"
+      ],
+      "title": "Boekhoudkundig assistent",
+      "found": [
+        "Heftruckcertificaat",
+        "Klantgericht werken"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Heftruckcertificaat"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief",
+        "Klantgericht werken"
+      ],
+      "title": "Boekhoudkundig assistent",
+      "found": [
+        "Heftruckcertificaat",
+        "Klantgericht werken"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_192": {
+    "error": null,
+    "truth": [
+      "Word",
+      "SQL",
+      "Safety procedures",
+      "Teamwork",
+      "Power BI"
+    ],
+    "orig": {
+      "hard": [
+        "SQL",
+        "Power BI",
+        "Word"
+      ],
+      "soft": [
+        "Initiative",
+        "Eye for detail",
+        "Teamwork"
+      ],
+      "title": "Accounting assistant",
+      "found": [
+        "Word",
+        "SQL",
+        "Teamwork",
+        "Power BI"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SQL",
+        "Power BI",
+        "Word"
+      ],
+      "soft": [
+        "Initiative",
+        "Eye for detail",
+        "Teamwork"
+      ],
+      "title": "",
+      "found": [
+        "Word",
+        "SQL",
+        "Teamwork",
+        "Power BI"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_193": {
+    "error": null,
+    "truth": [
+      "Python",
+      "Word",
+      "Planning",
+      "Excel",
+      "Veiligheidsvoorschriften"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "Planning"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "",
+      "found": [
+        "Python",
+        "Planning"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "Word",
+        "Excel"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "",
+      "found": [
+        "Python",
+        "Word",
+        "Excel"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_194": {
+    "error": null,
+    "truth": [
+      "Planning",
+      "Excel",
+      "Teamwork",
+      "Outlook",
+      "SQL",
+      "Safety procedures"
+    ],
+    "orig": {
+      "hard": [
+        "SQL",
+        "Excel",
+        "Outlook"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Teamwork"
+      ],
+      "title": "Customer service agent",
+      "found": [
+        "Excel",
+        "Teamwork",
+        "Outlook",
+        "SQL"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SQL",
+        "Excel",
+        "Outlook",
+        "CRM"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Teamwork"
+      ],
+      "title": "N/A",
+      "found": [
+        "Excel",
+        "Teamwork",
+        "Outlook",
+        "SQL"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_195": {
+    "error": null,
+    "truth": [
+      "Word",
+      "Klantgericht werken",
+      "SAP"
+    ],
+    "orig": {
+      "hard": [
+        "SAP"
+      ],
+      "soft": [
+        "Klantgericht werken",
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "Technicus onderhoud",
+      "found": [
+        "Klantgericht werken",
+        "SAP"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SAP",
+        "Engels",
+        "Nederlands",
+        "Duits"
+      ],
+      "soft": [
+        "Klantgericht werken",
+        "Oog voor detail",
+        "Initiatief"
+      ],
+      "title": "Gemotiveerde medewerker",
+      "found": [
+        "Klantgericht werken",
+        "SAP"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_196": {
+    "error": null,
+    "truth": [
+      "Python",
+      "Teamwork",
+      "Excel",
+      "Customer focus"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "Excel"
+      ],
+      "soft": [
+        "Initiative",
+        "Teamwork",
+        "Customer focus"
+      ],
+      "title": "",
+      "found": [
+        "Python",
+        "Teamwork",
+        "Excel",
+        "Customer focus"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Python",
+        "Excel"
+      ],
+      "soft": [
+        "Teamwork",
+        "Customer focus"
+      ],
+      "title": "",
+      "found": [
+        "Python",
+        "Teamwork",
+        "Excel",
+        "Customer focus"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_197": {
+    "error": null,
+    "truth": [
+      "Planning",
+      "SAP",
+      "Excel",
+      "Heftruckcertificaat"
+    ],
+    "orig": {
+      "hard": [
+        "SAP",
+        "Excel",
+        "Heftruck"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "",
+      "found": [
+        "SAP",
+        "Excel"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SAP",
+        "Excel",
+        "Heftruckcertificaat"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "N/A",
+      "found": [
+        "SAP",
+        "Excel",
+        "Heftruckcertificaat"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_198": {
+    "error": null,
+    "truth": [
+      "SQL",
+      "Power BI",
+      "Safety procedures",
+      "Word"
+    ],
+    "orig": {
+      "hard": [
+        "SQL",
+        "Power BI",
+        "Word"
+      ],
+      "soft": [
+        "Initiative",
+        "Planning"
+      ],
+      "title": "Warehouse operator",
+      "found": [
+        "SQL",
+        "Power BI",
+        "Word"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SQL",
+        "Power BI",
+        "Word"
+      ],
+      "soft": [
+        "eye for detail",
+        "initiative",
+        "planning"
+      ],
+      "title": "",
+      "found": [
+        "SQL",
+        "Power BI",
+        "Word"
+      ],
+      "title_ok": false,
+      "error": null
+    }
+  },
+  "cv_199": {
+    "error": null,
+    "truth": [
+      "SAP",
+      "Python",
+      "Veiligheidsvoorschriften",
+      "Outlook",
+      "Planning",
+      "Power BI"
+    ],
+    "orig": {
+      "hard": [
+        "Python",
+        "SAP",
+        "Outlook",
+        "Power BI",
+        "Planning"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "N/A",
+      "found": [
+        "SAP",
+        "Python",
+        "Outlook",
+        "Planning",
+        "Power BI"
+      ],
+      "title_ok": false,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "SAP",
+        "Python",
+        "Outlook",
+        "Power BI",
+        "Planning"
+      ],
+      "soft": [
+        "oog voor detail",
+        "initiatief"
+      ],
+      "title": "Boekhoudkundig assistent",
+      "found": [
+        "SAP",
+        "Python",
+        "Outlook",
+        "Planning",
+        "Power BI"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  },
+  "cv_200": {
+    "error": null,
+    "truth": [
+      "Planning",
+      "Outlook",
+      "Customer focus"
+    ],
+    "orig": {
+      "hard": [
+        "Outlook",
+        "German",
+        "Dutch"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Customer focus"
+      ],
+      "title": "Administrative assistant",
+      "found": [
+        "Outlook",
+        "Customer focus"
+      ],
+      "title_ok": true,
+      "error": null
+    },
+    "san": {
+      "hard": [
+        "Outlook",
+        "Planning",
+        "German (intermediate)",
+        "Dutch (native)"
+      ],
+      "soft": [
+        "Motivated",
+        "Eye for detail",
+        "Initiative",
+        "Customer focus"
+      ],
+      "title": "Administrative assistant",
+      "found": [
+        "Planning",
+        "Outlook",
+        "Customer focus"
+      ],
+      "title_ok": true,
+      "error": null
+    }
+  }
+}
